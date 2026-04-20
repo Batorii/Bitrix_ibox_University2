@@ -1,0 +1,54 @@
+/* region Common */
+.ithive_mobile_navigation_container {
+    background-color: #EEF1F3;
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+    height: fit-content;
+    min-height: 52px;
+    padding: 10px 0 0 0;
+    z-index: 100;
+}
+.navigation > .prev,
+.navigation > .next {
+    display: flex;
+    width: 100%;
+}
+.align_items_end {
+    align-items: end;
+}
+.description > .label {
+    font-size: 10px;
+    line-height: 14px;
+    color: #8C9399;
+}
+.description > .name {
+    font-size: 16px;
+    line-height: 22px;
+    color: #1E1D1D;
+}
+.next > .arrow {
+    margin: 0 15px 0 auto;
+    content: url("data:image/svg+xml;charset=UTF-8,%3csvg width='9' height='14' viewBox='0 0 9 14' fill='none' xmlns='http://www.w3.org/2000/svg'%3e%3cpath d='M1 1L7 7L1 13' stroke='%23A2A7AD' stroke-width='1.5' stroke-linecap='round'/%3e%3c/svg%3e ");
+}
+.link > a {
+    font-size: 16px;
+    line-height: 22px;
+    color: #1E1D1D;
+}
+.prev > .description,
+.next > .description {
+    font-family: 'Open Sans', serif;
+    font-style: normal;
+    font-weight: 400;
+    width: 88%;
+}
+.next > .icon,
+.prev > .icon {
+    margin: 0 15px 0 15px;
+}
+div.ithive_mobile_navigation_container div.icon {
+    margin: auto;
+    padding: 0 10px 0 10px;
+}
+/* endregion */

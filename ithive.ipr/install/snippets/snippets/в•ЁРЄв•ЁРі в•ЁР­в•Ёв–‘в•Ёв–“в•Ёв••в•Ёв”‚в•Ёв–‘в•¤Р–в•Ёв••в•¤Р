@@ -1,0 +1,64 @@
+ <div class="ikr-snippet">
+        <div class="header">
+            <h3>Навигация по странице 2</h3>
+        </div>
+        <div class="navigation">
+
+            <a href="#" class="button-1">
+                <div class="icon">
+                    <img src="/bitrix/images/ithive.ipr/snippets/navigation/icon-2.png">
+                </div>
+                <div class="text ipr-snippets-color">
+                    Категория 1 (длинное название)
+                </div>
+            </a>
+            <a href="#" class="button-1">
+                <div class="icon">
+                    <img src="/bitrix/images/ithive.ipr/snippets/navigation/icon-2.png">
+                </div>
+                <div class="text ipr-snippets-color">
+                    Категория 2 (длинное название более чем в 2 строки)
+                </div>
+            </a>
+            <a href="#" class="button-1">
+                <div class="icon">
+                    <img src="/bitrix/images/ithive.ipr/snippets/navigation/icon-2.png">
+                </div>
+                <div class="text ipr-snippets-color">
+                    Категория 3
+                </div>
+            </a>
+            <a href="#" class="button-1">
+                <div class="icon">
+                    <img src="/bitrix/images/ithive.ipr/snippets/navigation/icon-2.png">
+                </div>
+                <div class="text ipr-snippets-color">
+                    Категория 4
+                </div>
+            </a>
+            <a href="#" class="button-1">
+                <div class="icon">
+                    <img src="/bitrix/images/ithive.ipr/snippets/navigation/icon-2.png">
+                </div>
+                <div class="text ipr-snippets-color">
+                    Категория 1 (длинное название)
+                </div>
+            </a>
+            <a href="#" class="button-1">
+                <div class="icon">
+                    <img src="/bitrix/images/ithive.ipr/snippets/navigation/icon-2.png">
+                </div>
+                <div class="text ipr-snippets-color">
+                    Категория 2 (длинное название более чем в 2 строки)
+                </div>
+            </a>
+            <a href="#" class="button-1">
+                <div class="icon">
+                    <img src="/bitrix/images/ithive.ipr/snippets/navigation/icon-2.png">
+                </div>
+                <div class="text ipr-snippets-color">
+                    Категория 3
+                </div>
+            </a>
+        </div>
+    </div>

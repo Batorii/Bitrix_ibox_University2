@@ -1,0 +1,13 @@
+#life-news-comments-block .feed-comments-block {
+    margin-left: 0;
+}
+
+.back-to-list {
+    position: relative;
+    font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+    font-weight: bold;
+    text-transform: uppercase;
+    color: #535C69;
+    font-size: 14px;
+    text-decoration: none;
+}

@@ -1,0 +1,271 @@
+:root {
+  --complete-color: #525c69;
+  --complete-dop-color: #838383;
+  --complete-yellow: #ffa900;
+  --complete-red: #e92f2a;
+  --complete-green: #9dcf00;
+  --complete-white: #ffffff;
+  --complete-border: #eef2f4;
+  --complete-text: #535c69;
+  --complete-input: #2066b0;
+}
+
+.ui-page-slider-workarea {
+  min-height: calc(100vh - 75px);
+}
+
+.ui-page-slider-padding {
+  padding-bottom: 0 !important;
+}
+
+.ui-side-panel-wrap-workarea {
+  padding: 0;
+  border-radius: 0;
+  background-color: transparent;
+}
+
+.ipr-complete {
+  padding-bottom: 79px;
+  padding-left: 10px;
+  height: 100%;
+}
+
+.sogl_res-adm {
+  background-color: var(--complete-white);
+}
+
+.ipr-complete * {
+  box-sizing: border-box;
+  margin: 0;
+  font-size: 14px;
+  line-height: 140%;
+}
+
+/* BLOCK USERS */
+.ipr-complete-users {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+  padding: 20px;
+  background-color: var(--complete-white);
+}
+
+.ipr-complete-sotr {
+  display: grid;
+  grid-template-columns: 40px auto;
+  gap: 10px;
+}
+
+.ipr-complete-users-title {
+  grid-column: 1/3;
+  color: var(--complete-color);
+}
+
+.ipr-complete-users .feed-user-avatar,
+.ipr-complete-users i {
+  width: 40px;
+  height: 40px;
+}
+
+.ipr-complete-users .feed-workday-user-name {
+  font-weight: 600;
+}
+
+.ipr-complete-position {
+  font-size: 13px;
+  color: var(--complete-dop-color);
+}
+
+/* TABLES */
+.ipr-complete-info {
+  margin-bottom: 20px;
+}
+
+.ipr-complete-info-title {
+  margin: 20px 0 10px;
+  padding-left: 15px;
+}
+
+.ipr-complete-info-table {
+  width: 100%;
+}
+
+.ipr-complete-info-thead {
+  border-bottom: 3px solid var(--complete-border);
+}
+
+.ipr-complete-info-th,
+.ipr-complete-info-td {
+  color: var(--complete-text);
+  background-color: var(--complete-white);
+}
+
+.ipr-complete-info-th {
+  padding: 15px 20px 15px 0;
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 135%;
+  white-space: nowrap;
+}
+
+.ipr-complete-info-td {
+  padding: 10px 20px 10px 0;
+}
+
+.ipr-complete-info-th:first-child,
+.ipr-complete-info-td:first-child {
+  padding-left: 15px;
+}
+
+.ipr-complete-info-th:last-child,
+.ipr-complete-info-td:last-child {
+  padding-right: 15px;;
+}
+
+.competence-icon-block.others div {
+  font-size: 10px;
+  line-height: 8px;
+}
+
+/* ADDITIONAL */
+.ipr-complete-block {
+  display: grid;
+  gap: 15px;
+  padding: 20px;
+  background-color: var(--complete-white);
+}
+
+.ipr-complete-additional {
+  display: grid;
+  grid-template-columns: 22px auto;
+  gap: 10px;
+  padding: 20px;
+  border: 2px solid;
+  border-radius: 10px;
+  background-color: var(--complete-white);
+}
+
+.ipr-complete-additional::before {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: -2px;
+  border: 2px solid;
+  border-radius: 50%;
+  width: 22px;
+  height: 22px;
+  font-size: 19px;
+  font-weight: 700;
+  line-height: 100%;
+  content: "!";
+}
+
+.ipr-complete-additional-yellow {
+  border-color: var(--complete-yellow);
+}
+
+.ipr-complete-additional-yellow::before {
+  border-color: var(--complete-yellow);
+  color: var(--complete-yellow);
+}
+
+.ipr-complete-additional-red {
+  border-color: var(--complete-red);
+}
+
+.ipr-complete-additional-red::before {
+  border-color: var(--complete-red);
+  color: var(--complete-red);
+}
+
+.ipr-complete-additional-green {
+  border-color: var(--complete-green);
+}
+
+.ipr-complete-additional-green::before {
+  border-color: var(--complete-green);
+  color: var(--complete-green);
+}
+
+.ipr-complete-additional-content > .ipr-complete-additional-list {
+  display: grid;
+  gap: 10px;
+}
+
+.ipr-complete-additional-text:not(:only-child) {
+  margin-bottom: 10px;
+}
+
+.ipr-complete-additional-list {
+  padding-left: 25px;
+  list-style-type: disc;
+}
+
+.ipr-complete-additional-list-item::marker {
+  font-size: 12px;
+}
+
+/* ADDITIONAL ADM | HR */
+.ipr-complete-additional-adm {
+  display: block;
+  margin-bottom: 5px;
+  padding: 0;
+  border: none;
+}
+
+.ipr-complete-additional-adm::before {
+  display: none;
+}
+
+.ipr-complete-additional-adm .ipr-complete-additional-list {
+  display: grid;
+  gap: 10px;
+}
+
+.ipr-complete-additional-adm label {
+  display: grid;
+  grid-template-columns: 18px auto;
+  gap: 8px;
+  margin-left: -20px;
+  font-weight: 400;
+  cursor: pointer;
+}
+
+#label_profile_settings,
+#label_next_program {
+  margin-bottom: 10px;
+}
+
+.ipr-complete-additional-adm input {
+  display: block;
+  margin: 0;
+  border: 1px solid var(--complete-input);
+  border-radius: 2px;
+  width: 18px;
+  height: 18px;
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  appearance: none;
+  background: var(--complete-white);
+  cursor: pointer;
+}
+
+.ipr-complete-additional-adm input:checked {
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='18' height='18' viewBox='0 0 18 18' fill='none'%3E%3Crect width='18' height='18' rx='2' fill='%232066B0'/%3E%3Cpath fill-rule='evenodd' clip-rule='evenodd' d='M12.341 5.5912C12.4984 5.43513 12.711 5.34729 12.9327 5.34668C13.1544 5.34607 13.3674 5.43273 13.5257 5.58793C13.684 5.74313 13.7748 5.95439 13.7786 6.17605C13.7824 6.39771 13.6988 6.61195 13.5459 6.77245L9.05487 12.3862C8.97769 12.4693 8.88453 12.5361 8.78097 12.5824C8.67741 12.6287 8.56558 12.6536 8.45216 12.6557C8.33874 12.6578 8.22605 12.637 8.12085 12.5946C8.01565 12.5521 7.92009 12.4889 7.83988 12.4087L4.86425 9.43195C4.78135 9.3547 4.71486 9.26155 4.66875 9.15805C4.62263 9.05455 4.59783 8.94283 4.59583 8.82954C4.59384 8.71625 4.61468 8.60371 4.65711 8.49865C4.69955 8.39359 4.76271 8.29815 4.84283 8.21803C4.92295 8.13791 5.01839 8.07475 5.12345 8.03231C5.22851 7.98987 5.34105 7.96903 5.45434 7.97103C5.56763 7.97303 5.67936 7.99783 5.78286 8.04395C5.88635 8.09006 5.97951 8.15655 6.05675 8.23945L8.4125 10.5941L12.3196 5.61595C12.3266 5.60723 12.3341 5.59897 12.3421 5.5912H12.341Z' fill='white'/%3E%3C/svg%3E") center no-repeat;
+}
+
+.ipr-complete-additional-adm input:focus,
+.ipr-complete-additional-adm input:active {
+  outline: none;
+}
+
+/* BUTTONS */
+.ipr-complete-buttons {
+  position: fixed;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  padding: 20px;
+  background: var(--complete-white);
+  box-shadow: 0px 1px 14px 0px rgba(0, 0, 0, 0.09);
+}

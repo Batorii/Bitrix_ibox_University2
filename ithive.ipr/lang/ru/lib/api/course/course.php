@@ -1,0 +1,11 @@
+<?php
+$MESS["API_COURSE_COURSE_HOUR1"] = "час";
+$MESS["API_COURSE_COURSE_HOUR2"] = "часа";
+$MESS["API_COURSE_COURSE_HOUR3"] = "часов";
+
+$MESS["API_COURSE_COURSE_MINUTE1"] = "минута";
+$MESS["API_COURSE_COURSE_MINUTE2"] = "минуты";
+$MESS["API_COURSE_COURSE_MINUTE3"] = "минут";
+
+$MESS["API_COURSE_TOTAL_TESTS"] = 'Итоговые тесты (#COUNT#)';
+

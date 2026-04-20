@@ -1,0 +1,21 @@
+<?php
+$MESS["ITHIVE_LEARNING_NOT_FILE"] = "Переданный путь не является путём к файлу.";
+$MESS["ITHIVE_LEARNING_NOT_TAR_GZ"] = "Загруженный файл не является архивом формата tar.gz.";
+$MESS["ITHIVE_LEARNING_ERROR_UNPACK"] = "При распаковке архива произошла ошибка.";
+$MESS["ITHIVE_LEARNING_MANIFEST_NOT_FOUND"] = "Отсутствует файл манифеста.";
+$MESS["ITHIVE_LEARNING_BAD_NAME"] = "Не введено название.";
+$MESS["ITHIVE_LEARNING_RES1"] = "Отсутствует файл с информацией о курсе.";
+$MESS["ITHIVE_LEARNING_NOT_PATH"] = "Отсутствует временная папка с курсом.";
+$MESS["ITHIVE_LEARNING_NOT_INFO"] = "Файл манифеста не соответствует требованиям или ошибочно установлен флаг SCORM.";
+$MESS["ITHIVE_LEARNING_NOT_RESOURCES"] = "Не найдены ресурсы, связанные с элементами курса.";
+$MESS["ITHIVE_LEARNING_NOT_SITE"] = "Неверный сайт.";
+$MESS["ITHIVE_LEARNING_NOT_LANDING"] = "Не обнаружен архив «Сайты 24».";
+$MESS["ITHIVE_LEARNING_ERROR_MODULE"] = "<b>Внимание!</b> Для импорта текущего курса необходимы установленные модули «Сайты 24» и «Rest». Без них продолжить операцию невозможно. Установите модули и повторите операцию.";
+$MESS["ITHIVE_LEARNING_ERROR_MODULE_LEARNING"] = "<b>Внимание!</b> Для импорта курса необходим установленный модуль «Обучение». Без него продолжить операцию невозможно. Установите модуль и повторите операцию.";
+$MESS["ITHIVE_LEARNING_NOT_MANIFEST_LANDING"] = "Манифест «Сайты 24» не найден.";
+$MESS["ITHIVE_LEARNING_EMPTY_MANIFEST_LANDING"] = "Файл манифеста «Сайты 24» пуст.";
+$MESS["ITHIVE_LEARNING_INCORRECT_MANIFEST_LANDING"] = "Загружен неверный файл манифеста «Сайты 24».";
+$MESS["ITHIVE_LEARNING_ERROR_IMPORT"] = "Неудачная попытка импортирования.";
+$MESS["ITHIVE_LEARNING_DELETE_FOLDER_LANDING"] = "Папка с сайтом24 не обнаружена.";
+$MESS["ITHIVE_LEARNING_ERROR_STRUCTURE"] = "Нарушена структура xml-файла.";
+$MESS["ITHIVE_LEARNING_AUTHORIZE_ERROR"] = "Ошибка авторизации.";

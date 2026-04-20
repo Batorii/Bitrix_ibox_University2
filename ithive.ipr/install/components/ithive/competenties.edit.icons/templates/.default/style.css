@@ -1,0 +1,28 @@
+.ipr-footer-fixed {
+    box-shadow: 0px 1px 14px rgb(0 0 0 / 9%);
+    overflow: hidden;
+    position: fixed;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    z-index: 999;
+    padding: 15px;
+    background: #fff;
+    text-align: left;
+    margin: 15px 0 0;
+}
+
+#icons_grid .icon_col .wrapper
+{
+    display: inline-block;
+    padding: 5px;
+    margin-top: -5px;
+    margin-bottom: -5px;
+}
+
+#icons_grid .icon_col.selected .wrapper
+{
+    background-color: #2066B0;
+    color: #FFF;
+    border-radius: 4px;
+}

@@ -1,0 +1,80 @@
+:root {
+    --iprPchColor: #b1b6bb;
+    --iprPchColorHover: #80868e;
+}
+
+.pagetitle-container:not([id*="search"]),
+.calendar-interface-toolbar {
+    display: none !important;
+}
+
+.bitrix24-default-theme .main-ui-filter-theme-muted.main-ui-filter-default-applied:not(.main-ui-filter-search--showed),
+.main-ui-filter-theme-muted.main-ui-filter-default-applied:not(.main-ui-filter-search--showed) {
+    border-color: transparent !important;
+    background-color: #ffffff !important;
+}
+
+.main-ui-filter-search-filter::-webkit-input-placeholder {
+    color: var(--iprPchColor) !important;
+}
+
+.main-ui-filter-search-filter:hover::-webkit-input-placeholder {
+    color: var(--iprPchColorHover) !important;
+}
+
+.pagetitle-wrap-filter-opened .main-ui-filter-search-filter:hover::-webkit-input-placeholder {
+    color: var(--iprPchColor) !important;
+}
+
+.main-ui-filter-search-filter::-moz-placeholder {
+    color: var(--iprPchColor) !important;
+    opacity: 1;
+}
+
+.main-ui-filter-search-filter:hover::-moz-placeholder {
+    color: var(--iprPchColorHover) !important;
+}
+
+.pagetitle-wrap-filter-opened .main-ui-filter-search-filter:hover::-moz-placeholder {
+    color: var(--iprPchColor) !important;
+}
+
+.main-ui-filter-search-filter:-ms-input-placeholder {
+    color: var(--iprPchColor) !important;
+}
+
+.main-ui-filter-search-filter:hover:-ms-input-placeholder {
+    color: var(--iprPchColorHover) !important;
+}
+
+.pagetitle-wrap-filter-opened .main-ui-filter-search-filter:hover:-ms-input-placeholder {
+    color: var(--iprPchColor) !important;
+}
+
+.main-ui-filter-search-filter:-moz-placeholder {
+    color: var(--iprPchColor) !important;
+    opacity: 1;
+}
+
+.main-ui-filter-search-filter:hover:-moz-placeholder {
+    color: var(--iprPchColorHover) !important;
+}
+
+.pagetitle-wrap-filter-opened .main-ui-filter-search-filter:hover:-moz-placeholder {
+    color: var(--iprPchColor) !important;
+}
+
+#ithive-calendar-preloader {
+    position: absolute;
+    z-index: 5;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    opacity: 1;
+    background-color: #ffffff;
+}
+
+.calendar-main-container {
+    opacity: 0;
+}

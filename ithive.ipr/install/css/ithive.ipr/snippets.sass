@@ -1,0 +1,702 @@
+$ipr-snippets-color: #16BDBC
+$color-2: #535C69
+$color-3: #F5F5F9
+$color-4: #FFFFFF
+$color-5: #FFFFFF
+$color-6: #E5E5E5
+$color-7: #C4C4C4
+
+$font-size-1: 24px
+$font-size-2: 22px
+$font-size-3: 20px
+$font-size-4: 18px
+$font-size-5: 16px
+
+
+$font-family: "Open Sans"
+@mixin icons-img-none
+  img
+    display: none
+
+.ikr-snippet
+  margin: 40px
+  box-sizing: border-box
+  color: $color-2
+  font-family: $font-family
+
+  h3
+    font-size: $font-size-1
+  .content p, .content-text p
+    font-size: $font-size-5
+    line-height: 33px
+  p
+    font-size: $font-size-5
+    line-height: 33px
+  a
+    .icon-time
+      @include icons-img-none
+      width: 48px
+      height: 48px
+      background-image: url("data:image/svg+xml,%3Csvg width='48' height='48' viewBox='0 0 48 48' fill='none' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M24 48C19.2533 48 14.6131 46.5924 10.6663 43.9553C6.71954 41.3181 3.6434 37.5698 1.8269 33.1844C0.0103987 28.799 -0.464881 23.9734 0.461164 19.3178C1.38721 14.6623 3.67299 10.3859 7.02945 7.02945C10.3859 3.67299 14.6623 1.38721 19.3178 0.461164C23.9734 -0.464881 28.799 0.0103987 33.1844 1.8269C37.5698 3.6434 41.3181 6.71954 43.9553 10.6663C46.5924 14.6131 48 19.2533 48 24C48 30.3652 45.4714 36.4697 40.9706 40.9706C36.4697 45.4714 30.3652 48 24 48ZM24 3.42858C19.9314 3.42858 15.9541 4.63507 12.5711 6.89549C9.18818 9.15591 6.55149 12.3687 4.99449 16.1277C3.43749 19.8866 3.0301 24.0228 3.82386 28.0133C4.61761 32.0038 6.57685 35.6692 9.45381 38.5462C12.3308 41.4232 15.9963 43.3824 19.9867 44.1762C23.9772 44.9699 28.1134 44.5625 31.8723 43.0055C35.6313 41.4485 38.8441 38.8118 41.1045 35.4289C43.3649 32.0459 44.5714 28.0687 44.5714 24C44.5714 18.5441 42.4041 13.3117 38.5462 9.45381C34.6883 5.59592 29.4559 3.42858 24 3.42858Z' fill='%2316BDBC'/%3E%3Cpath d='M33.0778 33.0765C32.4099 33.7444 31.3272 33.7444 30.6594 33.0765L22.8715 25.2886C22.4964 24.9136 22.2857 24.4049 22.2857 23.8744V10.2857C22.2857 9.33895 23.0532 8.57144 24 8.57144V8.57144C24.9468 8.57144 25.7143 9.33895 25.7143 10.2857V22.4527C25.7143 22.9825 25.9245 23.4906 26.2987 23.8655L33.079 30.6594C33.7456 31.3274 33.7451 32.4092 33.0778 33.0765V33.0765Z' fill='%2316BDBC'/%3E%3C/svg%3E%0A")
+
+    .icon-play
+      @include icons-img-none
+      width: 80px
+      height: 80px
+      background-image: url("data:image/svg+xml,%3Csvg width='80' height='80' viewBox='0 0 80 80' fill='none' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M49.298 44.3559C48.9172 44.3609 48.5452 44.2432 48.2389 44.021C47.9327 43.7987 47.7091 43.4841 47.6024 43.1253C47.4957 42.7664 47.5117 42.3832 47.6481 42.0341C47.7844 41.6851 48.0335 41.3895 48.3573 41.1926C49.9425 40.2215 51.2443 38.8639 52.1361 37.2522C53.0278 35.6404 53.479 33.8294 53.4457 31.9957C53.4123 30.1619 52.8956 28.3679 51.9459 26.7883C50.9961 25.2088 49.6458 23.8977 48.0263 22.9827C47.8181 22.8758 47.6341 22.7287 47.4853 22.5502C47.3366 22.3717 47.2261 22.1655 47.1607 21.944C47.0952 21.7225 47.0761 21.4904 47.1044 21.2614C47.1327 21.0325 47.208 20.8116 47.3255 20.6119C47.4431 20.4123 47.6006 20.238 47.7886 20.0997C47.9766 19.9613 48.1911 19.8617 48.4193 19.8068C48.6475 19.752 48.8847 19.743 49.1165 19.7804C49.3484 19.8179 49.5701 19.9009 49.7684 20.0246C51.9005 21.2381 53.677 22.9718 54.9255 25.0575C56.174 27.1433 56.8522 29.5103 56.8943 31.929C56.9363 34.3478 56.3409 36.7361 55.1656 38.8625C53.9903 40.9888 52.2752 42.781 50.1865 44.0652C49.9229 44.2399 49.6156 44.3404 49.298 44.3559Z' fill='%2316BDBC'/%3E%3Cpath d='M53.148 54.4953C52.7579 54.4931 52.3799 54.3623 52.0745 54.1241C51.7691 53.8859 51.554 53.554 51.4636 53.1815C51.3733 52.8091 51.4129 52.4176 51.5762 52.0699C51.7394 51.7221 52.0169 51.4383 52.3641 51.2637C56.0186 49.4963 59.0915 46.7536 61.2303 43.3503C63.3692 39.9469 64.4872 36.0207 64.4563 32.0221C64.4254 28.0235 63.2467 24.1145 61.0555 20.7434C58.8643 17.3723 55.7493 14.6757 52.0679 12.9629C51.8555 12.8692 51.6644 12.7347 51.5059 12.5673C51.3474 12.3999 51.2247 12.203 51.145 11.9882C51.0654 11.7734 51.0304 11.5452 51.0422 11.3169C51.054 11.0887 51.1122 10.865 51.2136 10.6593C51.3149 10.4535 51.4572 10.2698 51.6322 10.1189C51.8071 9.96804 52.011 9.85313 52.232 9.78097C52.4529 9.7088 52.6864 9.68084 52.9185 9.69875C53.1506 9.71665 53.3768 9.78005 53.5835 9.88519C57.8597 11.8666 61.4803 14.9909 64.03 18.8997C66.5797 22.8085 67.9553 27.3435 67.9989 31.9846C68.0426 36.6257 66.7525 41.1849 64.2768 45.1392C61.801 49.0935 58.2398 52.2829 54.0016 54.3414C53.7349 54.4626 53.4412 54.5155 53.148 54.4953Z' fill='%2316BDBC'/%3E%3Cpath d='M39.8733 56C39.4136 56.0004 38.9583 55.9114 38.5337 55.7383C38.1092 55.5651 37.7237 55.3112 37.3996 54.9912L24.4385 42.2186H15.4842C14.5601 42.2186 13.6739 41.8583 13.0205 41.2169C12.3671 40.5756 12 39.7058 12 38.7988V25.12C12 24.213 12.3671 23.3432 13.0205 22.7019C13.6739 22.0606 14.5601 21.7003 15.4842 21.7003H24.5778L37.3473 9.06446C37.8284 8.56734 38.4507 8.22366 39.1334 8.07803C39.816 7.9324 40.5275 7.99153 41.1755 8.24777C41.8234 8.50401 42.378 8.9455 42.7671 9.51496C43.1562 10.0844 43.3619 10.7555 43.3575 11.4412V52.4777C43.3575 53.1557 43.1521 53.8185 42.7675 54.3817C42.3829 54.945 41.8363 55.3833 41.1973 55.6409C40.7846 55.8457 40.3346 55.9677 39.8733 56ZM15.4842 25.12V38.7988H25.1701C25.4006 38.7998 25.6286 38.8456 25.841 38.9337C26.0533 39.0217 26.2457 39.1502 26.407 39.3118L39.8733 52.5803V11.4412L26.5464 24.607C26.3851 24.7686 26.1926 24.8971 25.9803 24.9852C25.768 25.0732 25.54 25.1191 25.3095 25.12H15.4842Z' fill='%2316BDBC'/%3E%3Crect x='0.5' y='0.5' width='79' height='79' rx='5.5' stroke='%23CFD1D5'/%3E%3Cpath d='M18.6462 68.6192L13.0788 71.9005C12.6063 72.1787 12 71.8419 12 71.2811V64.7184C12 64.1585 12.6055 63.8208 13.0788 64.0999L18.6462 67.3812C18.7537 67.4435 18.843 67.5336 18.9051 67.6423C18.9673 67.751 19 67.8745 19 68.0002C19 68.1259 18.9673 68.2494 18.9051 68.3581C18.843 68.4668 18.7537 68.5569 18.6462 68.6192Z' fill='%23535C69'/%3E%3Crect x='23' y='67' width='45' height='2' rx='1' fill='%23CFD1D5'/%3E%3Ccircle cx='25' cy='68' r='2' fill='%2316BDBC'/%3E%3C/svg%3E%0A")
+
+    .icon-play:hover
+      @include icons-img-none
+      width: 80px
+      height: 80px
+      background-image: url("data:image/svg+xml,%3Csvg width='80' height='80' viewBox='0 0 80 80' fill='none' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M49.298 44.3559C48.9172 44.3609 48.5452 44.2432 48.2389 44.021C47.9327 43.7987 47.7091 43.4841 47.6024 43.1253C47.4957 42.7664 47.5117 42.3832 47.6481 42.0341C47.7844 41.6851 48.0335 41.3895 48.3573 41.1926C49.9425 40.2215 51.2443 38.8639 52.1361 37.2522C53.0278 35.6404 53.479 33.8294 53.4457 31.9957C53.4123 30.1619 52.8956 28.3679 51.9459 26.7883C50.9961 25.2088 49.6458 23.8977 48.0263 22.9827C47.8181 22.8758 47.6341 22.7287 47.4853 22.5502C47.3366 22.3717 47.2261 22.1655 47.1607 21.944C47.0952 21.7225 47.0761 21.4904 47.1044 21.2614C47.1327 21.0325 47.208 20.8116 47.3255 20.6119C47.4431 20.4123 47.6006 20.238 47.7886 20.0997C47.9766 19.9613 48.1911 19.8617 48.4193 19.8068C48.6475 19.752 48.8847 19.743 49.1165 19.7804C49.3484 19.8179 49.5701 19.9009 49.7684 20.0246C51.9005 21.2381 53.677 22.9718 54.9255 25.0575C56.174 27.1433 56.8522 29.5103 56.8943 31.929C56.9363 34.3478 56.3409 36.7361 55.1656 38.8625C53.9903 40.9888 52.2752 42.781 50.1865 44.0652C49.9229 44.2399 49.6156 44.3404 49.298 44.3559Z' fill='%2316BDBC'/%3E%3Cpath d='M53.148 54.4953C52.7579 54.4931 52.3799 54.3623 52.0745 54.1241C51.7691 53.8859 51.554 53.554 51.4636 53.1815C51.3733 52.8091 51.4129 52.4176 51.5762 52.0699C51.7394 51.7221 52.0169 51.4383 52.3641 51.2637C56.0186 49.4963 59.0915 46.7536 61.2303 43.3503C63.3692 39.9469 64.4872 36.0207 64.4563 32.0221C64.4254 28.0235 63.2467 24.1145 61.0555 20.7434C58.8643 17.3723 55.7493 14.6757 52.0679 12.9629C51.8555 12.8692 51.6644 12.7347 51.5059 12.5673C51.3474 12.3999 51.2247 12.203 51.145 11.9882C51.0654 11.7734 51.0304 11.5452 51.0422 11.3169C51.054 11.0887 51.1122 10.865 51.2136 10.6593C51.3149 10.4535 51.4572 10.2698 51.6322 10.1189C51.8071 9.96804 52.011 9.85313 52.232 9.78097C52.4529 9.7088 52.6864 9.68084 52.9185 9.69875C53.1506 9.71665 53.3768 9.78005 53.5835 9.88519C57.8597 11.8666 61.4803 14.9909 64.03 18.8997C66.5797 22.8085 67.9553 27.3435 67.9989 31.9846C68.0426 36.6257 66.7525 41.1849 64.2768 45.1392C61.801 49.0935 58.2398 52.2829 54.0016 54.3414C53.7349 54.4626 53.4412 54.5155 53.148 54.4953Z' fill='%2316BDBC'/%3E%3Cpath d='M39.8733 56C39.4136 56.0004 38.9583 55.9114 38.5337 55.7383C38.1092 55.5651 37.7237 55.3112 37.3996 54.9912L24.4385 42.2186H15.4842C14.5601 42.2186 13.6739 41.8583 13.0205 41.2169C12.3671 40.5756 12 39.7058 12 38.7988V25.12C12 24.213 12.3671 23.3432 13.0205 22.7019C13.6739 22.0606 14.5601 21.7003 15.4842 21.7003H24.5778L37.3473 9.06446C37.8284 8.56734 38.4507 8.22366 39.1334 8.07803C39.816 7.9324 40.5275 7.99153 41.1755 8.24777C41.8234 8.50401 42.378 8.9455 42.7671 9.51496C43.1562 10.0844 43.3619 10.7555 43.3575 11.4412V52.4777C43.3575 53.1557 43.1521 53.8185 42.7675 54.3817C42.3829 54.945 41.8363 55.3833 41.1973 55.6409C40.7846 55.8457 40.3346 55.9677 39.8733 56ZM15.4842 25.12V38.7988H25.1701C25.4006 38.7998 25.6286 38.8456 25.841 38.9337C26.0533 39.0217 26.2457 39.1502 26.407 39.3118L39.8733 52.5803V11.4412L26.5464 24.607C26.3851 24.7686 26.1926 24.8971 25.9803 24.9852C25.768 25.0732 25.54 25.1191 25.3095 25.12H15.4842Z' fill='%2316BDBC'/%3E%3Crect x='0.5' y='0.5' width='79' height='79' rx='5.5' stroke='%23535C69'/%3E%3Cpath d='M18.6462 68.6192L13.0788 71.9005C12.6063 72.1787 12 71.8419 12 71.2811V64.7184C12 64.1585 12.6055 63.8208 13.0788 64.0999L18.6462 67.3812C18.7537 67.4435 18.843 67.5336 18.9051 67.6423C18.9673 67.751 19 67.8745 19 68.0002C19 68.1259 18.9673 68.2494 18.9051 68.3581C18.843 68.4668 18.7537 68.5569 18.6462 68.6192Z' fill='%2316BDBC'/%3E%3Crect x='23' y='67' width='45' height='2' rx='1' fill='%23CFD1D5'/%3E%3Ccircle cx='25' cy='68' r='2' fill='%2316BDBC'/%3E%3C/svg%3E%0A")
+
+    .icon-play:active
+      @include icons-img-none
+      width: 80px
+      height: 80px
+      background-image: url("data:image/svg+xml,%3Csvg width='80' height='80' viewBox='0 0 80 80' fill='none' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M49.298 44.3559C48.9172 44.3609 48.5452 44.2432 48.2389 44.021C47.9327 43.7987 47.7091 43.4841 47.6024 43.1253C47.4957 42.7664 47.5117 42.3832 47.6481 42.0341C47.7844 41.6851 48.0335 41.3895 48.3573 41.1926C49.9425 40.2215 51.2443 38.8639 52.1361 37.2522C53.0278 35.6404 53.479 33.8294 53.4457 31.9957C53.4123 30.1619 52.8956 28.3679 51.9459 26.7883C50.9961 25.2088 49.6458 23.8977 48.0263 22.9827C47.8181 22.8758 47.6341 22.7287 47.4853 22.5502C47.3366 22.3717 47.2261 22.1655 47.1607 21.944C47.0952 21.7225 47.0761 21.4904 47.1044 21.2614C47.1327 21.0325 47.208 20.8116 47.3255 20.6119C47.4431 20.4123 47.6006 20.238 47.7886 20.0997C47.9766 19.9613 48.1911 19.8617 48.4193 19.8068C48.6475 19.752 48.8847 19.743 49.1165 19.7804C49.3484 19.8179 49.5701 19.9009 49.7684 20.0246C51.9005 21.2381 53.677 22.9718 54.9255 25.0575C56.174 27.1433 56.8522 29.5103 56.8943 31.929C56.9363 34.3478 56.3409 36.7361 55.1656 38.8625C53.9903 40.9888 52.2752 42.781 50.1865 44.0652C49.9229 44.2399 49.6156 44.3404 49.298 44.3559Z' fill='%2316BDBC'/%3E%3Cpath d='M53.148 54.4953C52.7579 54.4931 52.3799 54.3623 52.0745 54.1241C51.7691 53.8859 51.554 53.554 51.4636 53.1815C51.3733 52.8091 51.4129 52.4176 51.5762 52.0699C51.7394 51.7221 52.0169 51.4383 52.3641 51.2637C56.0186 49.4963 59.0915 46.7536 61.2303 43.3503C63.3692 39.9469 64.4872 36.0207 64.4563 32.0221C64.4254 28.0235 63.2467 24.1145 61.0555 20.7434C58.8643 17.3723 55.7493 14.6757 52.0679 12.9629C51.8555 12.8692 51.6644 12.7347 51.5059 12.5673C51.3474 12.3999 51.2247 12.203 51.145 11.9882C51.0654 11.7734 51.0304 11.5452 51.0422 11.3169C51.054 11.0887 51.1122 10.865 51.2136 10.6593C51.3149 10.4535 51.4572 10.2698 51.6322 10.1189C51.8071 9.96804 52.011 9.85313 52.232 9.78097C52.4529 9.7088 52.6864 9.68084 52.9185 9.69875C53.1506 9.71665 53.3768 9.78005 53.5835 9.88519C57.8597 11.8666 61.4803 14.9909 64.03 18.8997C66.5797 22.8085 67.9553 27.3435 67.9989 31.9846C68.0426 36.6257 66.7525 41.1849 64.2768 45.1392C61.801 49.0935 58.2398 52.2829 54.0016 54.3414C53.7349 54.4626 53.4412 54.5155 53.148 54.4953Z' fill='%2316BDBC'/%3E%3Cpath d='M39.8733 56C39.4136 56.0004 38.9583 55.9114 38.5337 55.7383C38.1092 55.5651 37.7237 55.3112 37.3996 54.9912L24.4385 42.2186H15.4842C14.5601 42.2186 13.6739 41.8583 13.0205 41.2169C12.3671 40.5756 12 39.7058 12 38.7988V25.12C12 24.213 12.3671 23.3432 13.0205 22.7019C13.6739 22.0606 14.5601 21.7003 15.4842 21.7003H24.5778L37.3473 9.06446C37.8284 8.56734 38.4507 8.22366 39.1334 8.07803C39.816 7.9324 40.5275 7.99153 41.1755 8.24777C41.8234 8.50401 42.378 8.9455 42.7671 9.51496C43.1562 10.0844 43.3619 10.7555 43.3575 11.4412V52.4777C43.3575 53.1557 43.1521 53.8185 42.7675 54.3817C42.3829 54.945 41.8363 55.3833 41.1973 55.6409C40.7846 55.8457 40.3346 55.9677 39.8733 56ZM15.4842 25.12V38.7988H25.1701C25.4006 38.7998 25.6286 38.8456 25.841 38.9337C26.0533 39.0217 26.2457 39.1502 26.407 39.3118L39.8733 52.5803V11.4412L26.5464 24.607C26.3851 24.7686 26.1926 24.8971 25.9803 24.9852C25.768 25.0732 25.54 25.1191 25.3095 25.12H15.4842Z' fill='%2316BDBC'/%3E%3Crect x='0.5' y='0.5' width='79' height='79' rx='5.5' stroke='%23535C69'/%3E%3Crect x='23' y='67' width='45' height='2' rx='1' fill='%23CFD1D5'/%3E%3Crect x='23' y='67' width='9' height='2' rx='1' fill='%2316BDBC'/%3E%3Ccircle cx='32' cy='68' r='2' fill='%2316BDBC'/%3E%3Crect x='12' y='64' width='2' height='8' rx='1' fill='%23535C69'/%3E%3Crect x='17' y='64' width='2' height='8' rx='1' fill='%23535C69'/%3E%3C/svg%3E%0A")
+
+    .icon-list
+      @include icons-img-none
+      width: 37px
+      height: 48px
+      background-image: url("data:image/svg+xml,%3Csvg width='37' height='48' viewBox='0 0 37 48' fill='none' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M15.1364 31.1657L9.09864 25.0114L6.72727 27.4286L15.1364 36L30.2727 20.5714L27.9014 18.1371L15.1364 31.1657Z' fill='%2316BDBC'/%3E%3Cpath d='M33.6364 5.14286H28.5909V3.42857C28.5909 2.51926 28.2365 1.64719 27.6057 1.00421C26.9749 0.361223 26.1194 0 25.2273 0H11.7727C10.8806 0 10.0251 0.361223 9.39428 1.00421C8.76347 1.64719 8.40909 2.51926 8.40909 3.42857V5.14286H3.36364C2.47154 5.14286 1.61599 5.50408 0.985186 6.14706C0.354382 6.79004 0 7.66212 0 8.57143V44.5714C0 45.4807 0.354382 46.3528 0.985186 46.9958C1.61599 47.6388 2.47154 48 3.36364 48H33.6364C34.5285 48 35.384 47.6388 36.0148 46.9958C36.6456 46.3528 37 45.4807 37 44.5714V8.57143C37 7.66212 36.6456 6.79004 36.0148 6.14706C35.384 5.50408 34.5285 5.14286 33.6364 5.14286ZM11.7727 3.42857H25.2273V10.2857H11.7727V3.42857ZM33.6364 44.5714H3.36364V8.57143H8.40909V13.7143H28.5909V8.57143H33.6364V44.5714Z' fill='%2316BDBC'/%3E%3C/svg%3E%0A")
+
+    .icon-comment
+      @include icons-img-none
+      width: 48px
+      height: 48px
+      background-image: url("data:image/svg+xml,%3Csvg width='48' height='48' viewBox='0 0 48 48' fill='none' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M34.8 28.8C36.7848 28.8 38.4 27.1848 38.4 25.2V3.6C38.4 1.6152 36.7848 0 34.8 0H3.6C1.6152 0 0 1.6152 0 3.6V38.4L12.7992 28.8H34.8ZM11.2008 24L4.8 28.8V4.8H33.6V24H11.2008Z' fill='%2316BDBC'/%3E%3Cpath d='M44.4 14.4H43.2V28.8024C43.2 31.4424 41.0568 33.5856 38.424 33.6H14.4V34.8C14.4 36.7848 16.0152 38.4 18 38.4H35.2008L48 48V18C48 16.0152 46.3848 14.4 44.4 14.4Z' fill='%2316BDBC'/%3E%3C/svg%3E%0A")
+
+    .icon-pdf
+      @include icons-img-none
+      width: 32px
+      height: 40px
+      background-image: url("data:image/svg+xml,%3Csvg width='32' height='41' viewBox='0 0 32 41' fill='none' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M28 41H4C2.93913 41 1.92172 40.5786 1.17157 39.8284C0.421427 39.0783 0 38.0609 0 37V5.00001C0 3.93914 0.421427 2.92172 1.17157 2.17158C1.92172 1.42143 2.93913 1.00001 4 1.00001H18C18.0179 0.997659 18.0361 0.997659 18.054 1.00001H18.066C18.0849 1.00591 18.1043 1.00993 18.124 1.01201C18.3 1.02401 18.474 1.058 18.642 1.114H18.726C18.7629 1.13984 18.7977 1.1686 18.83 1.2C19.0479 1.29689 19.2464 1.43241 19.416 1.6L31.416 13.6C31.5836 13.7696 31.7192 13.9681 31.816 14.186C31.8334 14.2293 31.8488 14.2733 31.862 14.318L31.882 14.374C31.938 14.54 31.97 14.714 31.98 14.89C31.9817 14.9099 31.9865 14.9295 31.994 14.948V14.96C31.9972 14.9731 31.9992 14.9865 32 15V37C32 38.0609 31.5786 39.0783 30.8284 39.8284C30.0783 40.5786 29.0609 41 28 41ZM20.848 25V35H22.728V30.92H25.648V29.244H22.728V26.682H26V25H20.848ZM13.448 25V35H15.86C16.3596 35.0247 16.8583 34.9369 17.3194 34.743C17.7805 34.5492 18.1922 34.2542 18.524 33.88C19.2138 32.9998 19.5593 31.8985 19.496 30.782V29.162C19.5425 28.0572 19.1873 26.973 18.496 26.11C17.846 25.37 16.896 24.962 15.91 25H13.448ZM6 25V35H7.88V31.482H9.132C9.968 31.528 10.784 31.218 11.38 30.63C11.9478 29.9946 12.2424 29.1611 12.2 28.31C12.2371 27.4385 11.9427 26.5852 11.376 25.922C11.0992 25.615 10.7578 25.3731 10.3764 25.2137C9.99495 25.0543 9.58296 24.9813 9.17 25H6ZM18 5.00001V15H28L18 5.00001ZM15.892 33.324H15.328V26.682H16.012C16.251 26.6679 16.4898 26.714 16.7064 26.816C16.923 26.918 17.1106 27.0728 17.252 27.266C17.546 27.872 17.672 28.546 17.616 29.218V30.956C17.66 31.596 17.522 32.236 17.216 32.798C17.0545 32.9865 16.8496 33.1329 16.619 33.2245C16.3883 33.3161 16.1388 33.3503 15.892 33.324ZM9.17 29.8H7.878V26.682H9.188C9.34888 26.6837 9.50668 26.7263 9.64661 26.8057C9.78654 26.8851 9.90401 26.9988 9.988 27.136C10.204 27.494 10.308 27.906 10.288 28.324C10.3131 28.713 10.2098 29.0994 9.994 29.424C9.89593 29.5471 9.77019 29.6453 9.62701 29.7106C9.48383 29.776 9.32725 29.8066 9.17 29.8Z' fill='%2316BDBC'/%3E%3C/svg%3E%0A")
+
+
+@mixin text
+  margin-top: 10px
+  h3, h4
+    font-weight: bold
+    font-style: normal
+    margin: 0
+    padding-top: 10px
+  p
+    font-style: normal
+    margin: 0
+    padding: 10px 0
+
+@mixin background
+  background-color: $color-3
+
+@mixin border($color, $type, $radius)
+  border: 1px $type $color
+  border-radius: $radius
+
+.ikr-snippet .header
+  border-bottom: 1px solid $color-6
+
+.text-1
+  @include text
+  text-align: center
+
+.text-2
+  @include text
+  @include border($color-7, dashed, 10px)
+  padding: 10px 30px
+  text-align: center
+
+.text-3
+  @include text
+  text-align: left
+
+.text-4
+  @include text
+  @include border($color-7, dashed, 10px)
+  padding: 10px 30px
+  text-align: left
+
+.text-5
+  @include text
+  @include background
+  @include border($color-3, solid, 10px)
+  padding: 10px 30px
+  text-align: left
+
+@mixin image-wrap
+  display: flex
+  align-items: center
+  justify-content: center
+  overflow: hidden
+  img
+    flex-grow: 1
+    flex-shrink: 0
+    width: 100%
+
+
+.text-image-1
+  display: flex
+  align-items: flex-start
+
+  .image-1
+    @include image-wrap
+    @include border(rgba(255, 255, 255, .4), solid, 10px)
+    padding: 10px 30px
+    flex-basis: 40%
+    flex-grow: 0
+    flex-shrink: 0
+
+  .text-3
+    flex-grow: 1
+
+
+.text-image-2
+  @extend .text-image-1
+  flex-direction: row-reverse
+
+.text-image-3
+  @extend .text-image-1
+
+  .image-1
+    flex-basis: 20%
+
+
+.text-image-4
+  @extend .text-image-3
+  flex-direction: row-reverse
+
+
+p.text-border
+  @include border($ipr-snippets-color, solid, 6px)
+  padding: 10px 30px
+
+
+
+
+
+.accordion
+  margin-top: 10px
+
+.accordion-item
+  margin-top: 10px
+  @include background
+  @include border($color-3, solid, 6px)
+  input
+    display: none
+
+  input:checked ~ label::before
+    margin-top: 12px
+    margin-right: 10px
+
+  input:checked ~ label > div.accordion-icon
+    transform: rotate(180deg)
+    transition: 0.5s
+
+  input ~ label > div.accordion-icon
+    transform: rotate(0deg)
+    transition: 0.5s
+
+  .accordion-text
+    padding-left: 45px
+    padding-right: 45px
+    height: 0
+    overflow: hidden
+    transition: max-height 0.5s
+
+  input:checked ~ div.accordion-text
+    height: auto
+
+  label
+    padding: 17px
+    display: flex
+    .accordion-icon
+      @include image-wrap
+      flex-basis: 10px
+
+    .accordion-header
+      font-weight: bold
+      font-style: normal
+      margin-left: 17px
+      font-size: $font-size-5
+      flex-grow: 1
+
+
+
+
+
+
+
+
+
+.quote
+  display: flex
+  margin-top: 10px
+  align-items: flex-start
+  .image
+    @include image-wrap
+    flex-basis: 313px
+    flex-shrink: 0
+    margin-right: 20px
+  .content
+    flex-direction: column
+    .info
+      flex-direction: column
+      .name
+        font-size: $font-size-3
+        color: $ipr-snippets-color
+        font-weight: bold
+      .post
+        font-size: $font-size-5
+    .text
+      @include background
+      display: flex
+      flex-direction: row
+      align-items: flex-start
+      margin-top: 10px
+      @include border($color-3, solid, 10px)
+      div
+        margin: 10px
+      .icon
+        margin-top: 30px
+        //@include image-wrap
+        flex-basis: 50px
+        flex-shrink: 0
+
+
+
+.quote-2
+  display: flex
+  margin-top: 10px
+  align-items: flex-start
+  flex-direction: column
+
+  .text
+    @include background
+    display: flex
+    flex-direction: row
+    align-items: flex-start
+    margin-top: 10px
+    @include border($color-3, solid, 10px)
+    div
+      margin: 10px
+    .icon
+      margin-top: 30px
+      //@include image-wrap
+      flex-basis: 50px
+      flex-shrink: 0
+
+  .content
+    margin-top: 10px
+    display: flex
+    flex-direction: row
+    .info
+      flex-direction: column
+      .name
+        font-size: $font-size-3
+        color: $ipr-snippets-color
+        font-weight: bold
+      .post
+        font-size: $font-size-5
+    .image
+      @include image-wrap
+      flex-basis: 80px
+      flex-shrink: 0
+      margin-right: 20px
+
+
+.quote-3
+  display: flex
+  margin-top: 10px
+  align-items: flex-start
+  flex-direction: column
+
+  .text
+    @include background
+    display: flex
+    flex-direction: row
+    align-items: flex-start
+    margin-top: 10px
+    @include border($color-3, solid, 10px)
+    div
+      margin: 10px
+    .icon
+      margin-top: 40px
+      //@include image-wrap
+      flex-basis: 50px
+      flex-shrink: 0
+    .content-text
+      div
+        margin: 0
+      .content
+        display: flex
+        flex-direction: row
+        .info
+          flex-direction: column
+          .name
+            font-size: $font-size-3
+            color: $ipr-snippets-color
+            font-weight: bold
+          .post
+            font-size: $font-size-5
+        .image
+          @include image-wrap
+          flex-basis: 80px
+          flex-shrink: 0
+          margin-right: 20px
+
+
+.slider-1
+  display: flex
+  align-items: center
+  overflow: hidden
+  .next
+    @include background
+    @include border($color-3, solid, 6px)
+    @include image-wrap
+    flex-basis: 40px
+    flex-shrink: 0
+    flex-grow: 0
+    height: 70px
+    margin: 5px
+    img
+      flex-grow: 0
+      width: auto
+
+  .slides
+    height: 100%
+    flex-grow: 1
+    display: flex
+    justify-content: flex-start
+    flex-wrap: nowrap
+    overflow: hidden
+    align-items: stretch
+    .slide
+      @include image-wrap
+      flex-basis: 23%
+      flex-shrink: 0
+      overflow: hidden
+      margin: 1%
+      border-radius: 10px
+
+.slider-2
+  @extend .slider-1
+  .slides
+    .slide
+      flex-basis: 31%
+
+
+.slider-3
+  @extend .slider-1
+  .slides
+    .slide
+      flex-basis: 48%
+
+.slider-4
+  @extend .slider-1
+  height: 300px
+  .slides
+    .slide
+      flex-basis: 98%
+
+
+.glossary-1
+  margin-top: 5px
+  display: flex
+  flex-direction: row
+  flex-wrap: wrap
+  justify-content: space-between
+  align-items: center
+  div
+    margin: 1%
+  div:nth-child(2n+1)
+    @include text
+    font-weight: bold
+    flex-basis: 28%
+  div:nth-child(2n+2)
+    @include text
+    flex-basis: 68%
+
+
+.glossary-2
+  margin-top: 5px
+  display: flex
+  flex-direction: row
+  flex-wrap: wrap
+  justify-content: space-between
+  align-items: center
+  div
+    display: flex
+    flex-direction: row
+    justify-content: flex-start
+    div
+      @include text
+      margin: 1%
+      //flex-basis: 50px
+
+    .icon
+      flex-basis: 70px
+      flex-shrink: 0
+      background-image: url("/bitrix/images/ithive.ipr/snippets/glossary/1.png")
+      background-size: contain
+      background-position: center
+      background-repeat: no-repeat
+
+    div:nth-child(3n+2)
+      font-weight: bold
+
+.glossary-3
+  margin-top: 5px
+  border-collapse: collapse
+  tbody
+    tr
+      padding: 5px
+      @include border($color-6,solid,4px)
+      td
+        padding: 10px
+        @include text
+      td:nth-child(2n+1)
+        font-weight: bold
+    tr:nth-child(2n)
+      @include background
+
+.glossary-4
+  margin-top: 5px
+  border-collapse: collapse
+  tbody
+    tr
+      @include border($color-6,solid,4px)
+      td
+        //padding: 10px
+        @include text
+        div
+          margin: 10px
+      td:nth-child(2n+1)
+        font-weight: bold
+        display: flex
+        align-items: center
+        .icon
+          @include image-wrap
+          flex-basis: 50px
+          height: 50px
+          flex-grow: 0
+          flex-shrink: 0
+          background-image: url("/bitrix/images/ithive.ipr/snippets/glossary/1.png")
+          background-size: contain
+          background-position: center
+          background-repeat: no-repeat
+    tr:nth-child(2n)
+      @include background
+
+.glossary-5
+  margin-top: 5px
+  border-collapse: collapse
+  tr
+    @include border($color-6,solid,4px)
+    th, td
+      padding: 10px
+  tr:first-child
+    @include background
+    th
+      @include text
+      font-weight: bold
+      text-align: left
+
+
+
+.glossary-6
+  margin-top: 5px
+  display: flex
+  flex-direction: row
+  //flex-wrap: wrap
+  justify-content: space-between
+  align-items: flex-start
+  .icon
+    margin: 10px
+    flex-basis: 70px
+    height: 70px
+    flex-shrink: 0
+    background-image: url("/bitrix/images/ithive.ipr/snippets/glossary/1.png")
+    background-size: contain
+    background-position: center
+    background-repeat: no-repeat
+
+.gallery
+  margin-top: 5px
+  display: grid
+  .slide
+    @include image-wrap
+    border-radius: 6px
+
+
+.gallery-1
+  @extend .gallery
+
+.gallery-2
+  @extend .gallery
+  grid-template-columns: repeat(2, 1fr)
+  grid-gap: 15px
+
+
+.gallery-3
+  @extend .gallery
+  grid-template-columns: repeat(2, 1fr)
+  grid-gap: 15px
+  div:first-child
+    grid-row: 1/3
+
+
+.gallery-4
+  @extend .gallery
+  grid-template-columns: repeat(4, 1fr)
+  grid-gap: 15px
+  div:first-child
+    grid-row: 1/3
+    grid-column: 1/3
+
+.button
+  width: 270px
+  display: flex
+  align-items: center
+  overflow: hidden
+  .icon
+    @include image-wrap
+    padding: 5px
+    max-width: 70px
+    max-height: 70px
+  .text
+    padding: 5px
+    color: $color-2
+    font-weight: bold
+    font-size: $font-size-5
+
+
+.button-1
+  @extend .button
+  border: rgba(83, 92, 105, 0.28) solid 1px
+  border-radius: 6px
+
+.button-2
+  @extend .button-1
+
+.button-2:hover
+  @extend .button-1
+  border: $ipr-snippets-color solid 1px
+  .text
+    color: $ipr-snippets-color
+
+.button-3
+  @extend .button-1
+  width: fit-content
+
+.button-3:hover
+  @extend .button-1
+  width: fit-content
+  border: $ipr-snippets-color solid 1px
+  .text
+    color: $ipr-snippets-color
+
+.button-4
+  @extend .button-1
+
+  .icon-1
+    @include image-wrap
+    padding: 5px
+    max-width: 70px
+  .icon-2
+    @include image-wrap
+    padding: 5px
+    max-width: 70px
+    display: none
+    background-color: $ipr-snippets-color
+  width: fit-content
+  border-radius: 50px
+  border-color: $ipr-snippets-color
+
+.button-4:hover
+  @extend .button-1
+  width: fit-content
+  border: $ipr-snippets-color solid 1px
+  border-radius: 50px
+
+  .icon-1
+    display: none
+  .icon-2
+    display: flex
+  .text
+    color: $ipr-snippets-color
+
+
+.button-5
+  @extend .button
+  width: fit-content
+  .icon
+    max-width: 50px
+  .text
+    padding: 5px
+    color: $color-2
+    font-weight: normal
+    font-size: $font-size-5
+  border: none
+
+
+.navigation
+  display: flex
+  flex-wrap: wrap
+  a
+    margin-right: 5px
+    margin-bottom: 5px
+
+.left-border-blue
+  padding-left: 20px
+  border-left: 3px solid #6ed5f7
+  max-width: 960px
+
+.left-border-gray
+  padding-left: 20px
+  border-left: 3px solid #C4C4C4
+  max-width: 960px
+
+.padding-10
+  padding: 10px
+
+.padding-20
+  padding: 20px
+
+.padding-top10-bot10
+  padding-top: 10px
+  padding-bottom: 10px
+
+.margin-5-0
+  margin: 5px 0
+
+.background-gray
+  background-color: #f4f4f4
+
+.color-gray
+  color: #c4c4c4
+
+.font-rem-0-85
+  font-size: 0.85rem
+
+.font-rem-0-9
+  font-size: 0.9rem
+
+.font-rem-0-95
+  font-size: 0.95rem
+
+.font-rem-1-03
+  font-size: 1.03rem
+
+.font-rem-1-05
+  font-size: 1.05rem
+
+.monospace
+  font-family: monospace
+
+.uppercase
+  text-transform: uppercase
+
+.my-style
+  background-color: seagreen

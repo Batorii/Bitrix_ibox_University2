@@ -1,0 +1,405 @@
+.competencies-block{
+    width: 100%;
+    box-sizing: border-box;
+    display: flex;
+}
+
+.competencies-section{
+    width: 100%;
+}
+
+.competencies-section-header{
+    width: 100%;
+    height: 58px;
+    line-height: 58px;
+    padding-left: 30px;
+    font-family: Open Sans;
+    font-style: normal;
+    font-weight: bold;
+    font-size: 15px;
+    color: #333333;
+    box-sizing: border-box;
+    background-color: #ffffff;
+    position: relative;
+    overflow: hidden;
+    display: -webkit-box;
+    -webkit-line-clamp: 1;
+    -webkit-box-orient: vertical;
+}
+
+.competencies-section-header.child{
+    width: 100%;
+    height: 36px;
+    line-height: 36px;
+    padding-left: 45px;
+    font-family: Open Sans;
+    font-style: normal;
+    font-size: 13px;
+    color: #414141;;
+    box-sizing: border-box;
+    background-color: #ffffff;
+}
+
+.competencies-section-header:hover{
+    cursor: pointer;
+    background-color: #F6F7F7;
+}
+
+.subsection-competencies-element{
+    width: 100%;
+    min-height: 36px;
+    height: fit-content;
+    line-height: 19px;
+    padding-left: 10px;
+    box-sizing: border-box;
+    background-color: #ffffff;
+    display: flex;
+    align-items: center;
+    margin-bottom: 1px;
+}
+
+.subsection-competencies-element > div {
+    display: flex;
+    align-items: center;
+    width: 100%;
+}
+
+.subsection-competencies-element a{
+    font-family: "Segoe UI";
+    font-style: normal;
+    font-weight: normal;
+    font-size: 14px;
+    margin-right: auto;
+}
+
+.competencies-list-block{
+    width: 80%;
+    margin-right: 20px;
+}
+
+.subsection-competencies-block{
+    margin-left: 30px;
+}
+
+.icon-for-competencies-header{
+    width: 14px;
+    height: 14px;
+    background-image: url("/bitrix/css/ithive.ipr/images/tree_open.png");
+    position: absolute;
+    left: 10px;
+    top: 22px;
+}
+
+.competencies-section-header.opened .icon-for-competencies-header{
+    width: 14px;
+    height: 14px;
+    background-image: url("/bitrix/css/ithive.ipr/images/tree_close.png");
+    position: absolute;
+    left: 10px;
+    top: 22px;
+}
+
+.icon-for-competencies-header.subsection-icon{
+    width: 14px;
+    height: 14px;
+    background-image: url("/bitrix/css/ithive.ipr/images/tree_open.png");
+    position: absolute;
+    left: 19px;
+    top: 11px;
+}
+
+.competencies-section-header.opened .icon-for-competencies-header.subsection-icon{
+    width: 14px;
+    height: 14px;
+    background-image: url("/bitrix/css/ithive.ipr/images/tree_close.png");
+    position: absolute;
+    left: 19px;
+    top: 11px;
+}
+
+.top-text{
+    font-family: Open Sans;
+    font-style: normal;
+    font-weight: normal;
+    font-size: 14px;
+    line-height: 20px;
+    color: #8C8C8C;
+    margin-bottom: 15px;
+}
+
+.main-block-competencies{
+    display: flex;
+    width: 100%;
+}
+
+.my-competencies{
+    width: 350px;
+    color: #525C69;
+}
+
+.my-competencies > div {
+    margin-bottom: 20px;
+}
+
+.my-competencies .intranet-user-profile-column-block{
+    border:  1px solid #EBF0F3;
+    box-sizing: border-box;
+    border-radius: 4px;
+}
+
+.competenties-group-name {
+    font-family: "OpenSans-Regular",Helvetica,Arial,sans-serif;
+    font-size: 14px;
+}
+
+.competenties-name {
+    margin-left: 10px;
+}
+
+.intranet-user-profile-column-block-title{
+    font-family: Open Sans;
+    font-style: normal;
+    font-weight: normal;
+    font-size: 16px;
+    line-height: 22px;
+    color: #525C69;
+    padding-bottom: 15px;
+}
+
+.ipr-competencies__name {
+    position: relative;
+    border: 1px solid var(--icon-border);
+    border-radius: 66.6667px;
+    display: inline-flex !important;
+    justify-content: center;
+    align-items: center;
+    padding: 1px;
+    min-width: 20px;
+    min-height: 20px;
+    font-weight: 700;
+    font-size: 10.6667px;
+    line-height: 15px;
+    color: var(--icon-border);
+    text-transform: uppercase;
+    background-color: var(--white);
+    margin-right: 8px;
+}
+
+.competence-description-item {
+    display: flex;
+    margin-top: 15px;
+}
+
+.competence-description-item:first-child {
+    margin-top: 0;
+}
+
+.icon-desc-cur-user {
+    width: 19px;
+    height: 10px;
+    margin-right: 3px;
+    background-image: url("data:image/svg+xml,%3Csvg width='19' height='11' viewBox='0 0 19 11' fill='none' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M7.46484 10H6.23975L3.73242 5.91211L1.18701 10H0.0380859L3.12939 5.16309L0.253906 0.719727H1.45361L3.77051 4.42041L6.1001 0.719727H7.24268L4.37354 5.14404L7.46484 10ZM8.46777 9.33984C8.46777 9.04362 8.53971 8.83415 8.68359 8.71143C8.82747 8.58447 9.00309 8.521 9.21045 8.521C9.42627 8.521 9.60824 8.58447 9.75635 8.71143C9.90446 8.83415 9.97852 9.04362 9.97852 9.33984C9.97852 9.63184 9.90446 9.84554 9.75635 9.98096C9.60824 10.1121 9.42627 10.1777 9.21045 10.1777C9.00309 10.1777 8.82747 10.1121 8.68359 9.98096C8.53971 9.84554 8.46777 9.63184 8.46777 9.33984ZM18.3955 10H17.1704L14.6631 5.91211L12.1177 10H10.9688L14.0601 5.16309L11.1846 0.719727H12.3843L14.7012 4.42041L17.0308 0.719727H18.1733L15.3042 5.14404L18.3955 10Z' fill='%238E99A6'/%3E%3C/svg%3E%0A");
+}
+
+.icon-user-score {
+    color: #8E99A6;
+    font-size: 13px;
+    align-self: center;
+}
+
+.icon-user-not-comp {
+    min-width: 22px;
+    width: 22px;
+    height: 22px;
+    background-image: url("data:image/svg+xml,%3Csvg width='22' height='22' viewBox='0 0 22 22' fill='none' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M16.9295 4.56338C17.2384 4.27909 17.6494 4.12193 18.0759 4.12505C18.5024 4.12817 18.9109 4.29133 19.2153 4.5801C19.5197 4.86887 19.6962 5.26067 19.7074 5.67282C19.7187 6.08497 19.5639 6.48523 19.2757 6.78915L10.5266 17.3669C10.3762 17.5235 10.1946 17.6492 9.99277 17.7365C9.79092 17.8238 9.57294 17.8708 9.35187 17.8747C9.1308 17.8787 8.91117 17.8395 8.70612 17.7595C8.50106 17.6796 8.3148 17.5604 8.15846 17.4093L2.35644 11.8003C2.19486 11.6548 2.06526 11.4793 1.97538 11.2842C1.88549 11.0892 1.83716 10.8787 1.83326 10.6652C1.82937 10.4518 1.86999 10.2397 1.9527 10.0418C2.03541 9.84379 2.15853 9.66396 2.31469 9.51299C2.47086 9.36203 2.65688 9.24301 2.86165 9.16305C3.06643 9.08309 3.28577 9.04382 3.50659 9.04759C3.7274 9.05135 3.94517 9.09808 4.1469 9.18497C4.34864 9.27187 4.5302 9.39715 4.68075 9.55335L9.27238 13.9901L16.8878 4.61001C16.9015 4.59369 16.9162 4.57812 16.9317 4.56338H16.9295Z' fill='%23CCD7DB'/%3E%3C/svg%3E%0A");
+
+}
+
+.icon-user-blocked-comp {
+    width: 19px;
+    height: 18px;
+    background-image: url("data:image/svg+xml,%3Csvg width='18' height='18' viewBox='0 0 18 18' fill='none' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M15.5989 0.599609H2.39888C1.40477 0.599609 0.598877 1.4055 0.598877 2.39961V15.5996C0.598877 16.5937 1.40477 17.3996 2.39888 17.3996H15.5989C16.593 17.3996 17.3989 16.5937 17.3989 15.5996V2.39961C17.3989 1.4055 16.593 0.599609 15.5989 0.599609Z' fill='%23EFF1F3' stroke='%23C2C8CE' stroke-linejoin='round'/%3E%3C/svg%3E%0A");
+}
+
+.icon-user-has-comp {
+    min-width: 22px;
+    width: 22px;
+    height: 22px;
+    background-image: url("data:image/svg+xml,%3Csvg width='22' height='22' viewBox='0 0 22 22' fill='none' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M16.9295 4.56338C17.2384 4.27909 17.6494 4.12193 18.0759 4.12505C18.5024 4.12817 18.9109 4.29133 19.2153 4.5801C19.5197 4.86887 19.6962 5.26067 19.7074 5.67282C19.7187 6.08497 19.5639 6.48523 19.2757 6.78915L10.5266 17.3669C10.3762 17.5235 10.1946 17.6492 9.99277 17.7365C9.79092 17.8238 9.57294 17.8708 9.35187 17.8747C9.1308 17.8787 8.91117 17.8395 8.70612 17.7595C8.50106 17.6796 8.3148 17.5604 8.15846 17.4093L2.35644 11.8003C2.19486 11.6548 2.06526 11.4793 1.97538 11.2842C1.88549 11.0892 1.83716 10.8787 1.83326 10.6652C1.82937 10.4518 1.86999 10.2397 1.9527 10.0418C2.03541 9.84379 2.15853 9.66396 2.31469 9.51299C2.47086 9.36203 2.65688 9.24301 2.86165 9.16305C3.06643 9.08309 3.28577 9.04382 3.50659 9.04759C3.7274 9.05135 3.94517 9.09808 4.1469 9.18497C4.34864 9.27187 4.5302 9.39715 4.68075 9.55335L9.27238 13.9901L16.8878 4.61001C16.9015 4.59369 16.9162 4.57812 16.9317 4.56338H16.9295Z' fill='%232476CA'/%3E%3C/svg%3E%0A");
+}
+
+.icon-user-is-expert {
+    min-width: 22px;
+    width: 22px;
+    height: 22px;
+    background-image: url("data:image/svg+xml,%3Csvg width='22' height='22' viewBox='0 0 22 22' fill='none' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M3.7477 11.7818V14.3587C3.7477 15.0281 4.11121 15.6517 4.69282 15.9726L9.23664 18.4762C9.7819 18.7788 10.4362 18.7788 10.9815 18.4762L15.5253 15.9726C16.1069 15.6517 16.4704 15.0281 16.4704 14.3587V11.7818L10.9815 14.808C10.4362 15.1106 9.7819 15.1106 9.23664 14.808L3.7477 11.7818ZM9.23664 2.92321L1.57575 7.14158C0.948707 7.49006 0.948707 8.40709 1.57575 8.75557L9.23664 12.9739C9.7819 13.2766 10.4362 13.2766 10.9815 12.9739L18.2879 8.94815V14.3678C18.2879 14.8722 18.6969 15.2849 19.1967 15.2849C19.6965 15.2849 20.1055 14.8722 20.1055 14.3678V8.48963C20.1055 8.15032 19.9237 7.8477 19.6329 7.68264L10.9815 2.92321C10.713 2.77871 10.4134 2.70312 10.1091 2.70312C9.80476 2.70312 9.50514 2.77871 9.23664 2.92321Z' fill='%232476CA'/%3E%3C/svg%3E%0A");
+}
+
+.competence-description-item-text {
+    margin-left: 8px;
+    font-size: 14px;
+    line-height: 19px;
+    color: #525C69;
+    align-self: center;
+}
+
+.competence-description {
+    padding: 15px;
+    border-radius: 10px;
+    border: 1px solid #E5EBED;
+}
+
+.competence-indicators {
+    display: flex;
+    align-items: center;
+    width: 200px;
+    justify-content: end;
+    position: relative;
+}
+
+.ithive_360__competence_ratting {
+    margin: 0 3px 0 30px;
+    color: #8E99A6;
+}
+.ithive_360__competence_ratting > .complete {
+    color: #2476CA;
+}
+
+.icon-user-competence-state {
+    width: 22px;
+    min-width: 22px;
+    height: 22px;
+    margin-left: 5px;
+}
+
+.icon-user-competence-state.received {
+    background-image: url("data:image/svg+xml,%3Csvg width='22' height='22' viewBox='0 0 22 22' fill='none' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M16.9295 4.56338C17.2384 4.27909 17.6494 4.12193 18.0759 4.12505C18.5024 4.12817 18.9109 4.29133 19.2153 4.5801C19.5197 4.86887 19.6962 5.26067 19.7074 5.67282C19.7187 6.08497 19.5639 6.48523 19.2757 6.78915L10.5266 17.3669C10.3762 17.5235 10.1946 17.6492 9.99277 17.7365C9.79092 17.8238 9.57294 17.8708 9.35187 17.8747C9.1308 17.8787 8.91117 17.8395 8.70612 17.7595C8.50106 17.6796 8.3148 17.5604 8.15846 17.4093L2.35644 11.8003C2.19486 11.6548 2.06526 11.4793 1.97538 11.2842C1.88549 11.0892 1.83716 10.8787 1.83326 10.6652C1.82937 10.4518 1.86999 10.2397 1.9527 10.0418C2.03541 9.84379 2.15853 9.66396 2.31469 9.51299C2.47086 9.36203 2.65688 9.24301 2.86165 9.16305C3.06643 9.08309 3.28577 9.04382 3.50659 9.04759C3.7274 9.05135 3.94517 9.09808 4.1469 9.18497C4.34864 9.27187 4.5302 9.39715 4.68075 9.55335L9.27238 13.9901L16.8878 4.61001C16.9015 4.59369 16.9162 4.57812 16.9317 4.56338H16.9295Z' fill='%232476CA'/%3E%3C/svg%3E%0A");
+}
+
+.icon-user-competence-state.not_received {
+    background-image: url("data:image/svg+xml,%3Csvg width='22' height='22' viewBox='0 0 22 22' fill='none' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M16.9294 4.56338C17.2382 4.27909 17.6493 4.12193 18.0758 4.12505C18.5022 4.12817 18.9108 4.29133 19.2152 4.5801C19.5196 4.86887 19.696 5.26067 19.7073 5.67282C19.7186 6.08497 19.5638 6.48523 19.2756 6.78915L10.5265 17.3669C10.3761 17.5235 10.1945 17.6492 9.99265 17.7365C9.7908 17.8238 9.57282 17.8708 9.35175 17.8747C9.13068 17.8787 8.91105 17.8395 8.70599 17.7595C8.50094 17.6796 8.31468 17.5604 8.15834 17.4093L2.35631 11.8003C2.19474 11.6548 2.06514 11.4793 1.97526 11.2842C1.88537 11.0892 1.83704 10.8787 1.83314 10.6652C1.82925 10.4518 1.86987 10.2397 1.95258 10.0418C2.03529 9.84379 2.1584 9.66396 2.31457 9.51299C2.47073 9.36203 2.65675 9.24301 2.86153 9.16305C3.06631 9.08309 3.28565 9.04382 3.50646 9.04759C3.72728 9.05135 3.94505 9.09808 4.14678 9.18497C4.34851 9.27187 4.53007 9.39715 4.68063 9.55335L9.27226 13.9901L16.8877 4.61001C16.9014 4.59369 16.916 4.57812 16.9315 4.56338H16.9294Z' fill='%23CCD7DB'/%3E%3C/svg%3E%0A");
+}
+
+.icon-user-competence-state.provides_support {
+    background-image: url("data:image/svg+xml,%3Csvg width='22' height='22' viewBox='0 0 22 22' fill='none' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M3.7477 11.7818V14.3587C3.7477 15.0281 4.11121 15.6517 4.69282 15.9726L9.23664 18.4762C9.7819 18.7788 10.4362 18.7788 10.9815 18.4762L15.5253 15.9726C16.1069 15.6517 16.4704 15.0281 16.4704 14.3587V11.7818L10.9815 14.808C10.4362 15.1106 9.7819 15.1106 9.23664 14.808L3.7477 11.7818ZM9.23664 2.92321L1.57575 7.14158C0.948707 7.49006 0.948707 8.40709 1.57575 8.75557L9.23664 12.9739C9.7819 13.2766 10.4362 13.2766 10.9815 12.9739L18.2879 8.94815V14.3678C18.2879 14.8722 18.6969 15.2849 19.1967 15.2849C19.6965 15.2849 20.1055 14.8722 20.1055 14.3678V8.48963C20.1055 8.15032 19.9237 7.8477 19.6329 7.68264L10.9815 2.92321C10.713 2.77871 10.4134 2.70312 10.1091 2.70312C9.80476 2.70312 9.50514 2.77871 9.23664 2.92321Z' fill='%232476CA'/%3E%3C/svg%3E%0A");
+}
+
+.competence-score {
+    font-size: 14px;
+    line-height: 19px;
+    border: 1px solid #E5EBED;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.competence-score-header {
+    padding: 15px;
+    font-weight: 600;
+    background: #E5EBED;
+}
+
+.competence-score-content.with-padding {
+    padding: 15px;
+}
+
+.competence-score-warning {
+    padding: 15px;
+    display: flex;
+    border: 2px solid #FFA900;
+    border-radius: 10px;
+}
+
+.competence-score-warning-icon {
+    min-width: 27px;
+    width: 27px;
+    height: 27px;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='27' height='27' viewBox='0 0 27 27' fill='none'%3E%3Cpath d='M13.5 4.5C15.8869 4.5 18.1761 5.44821 19.864 7.13604C21.5518 8.82387 22.5 11.1131 22.5 13.5C22.5 15.8869 21.5518 18.1761 19.864 19.864C18.1761 21.5518 15.8869 22.5 13.5 22.5C11.1131 22.5 8.82387 21.5518 7.13604 19.864C5.44821 18.1761 4.5 15.8869 4.5 13.5C4.5 11.1131 5.44821 8.82387 7.13604 7.13604C8.82387 5.44821 11.1131 4.5 13.5 4.5ZM13.5 2.25C7.28663 2.25 2.25 7.28662 2.25 13.5C2.25 19.7134 7.28663 24.75 13.5 24.75C19.7134 24.75 24.75 19.7134 24.75 13.5C24.75 7.28662 19.7134 2.25 13.5 2.25ZM12.375 9H14.625V6.75H12.375V9ZM12.375 20.25H14.625V11.25H12.375V20.25Z' fill='%23FFA900'/%3E%3C/svg%3E");
+}
+
+.competence-score-warning-content {
+    padding-left: 8px;
+}
+
+.competence-score-table-row {
+    display: flex;
+}
+
+.competence-score-table-heading {
+    font-weight: 600;
+}
+
+.competence-score-table-row > div {
+    padding: 10px 15px;
+    flex: 1;
+}
+
+.competence-score-table-row > div:first-child {
+    border-right: 1px solid #E5EBED;
+    border-bottom: 1px solid #E5EBED;
+}
+
+.competence-score-table-row > div:last-child {
+    border-bottom: 1px solid #E5EBED;
+}
+
+.competence-score-table-row:last-child > div {
+    border-bottom: 0;
+}
+
+.competence-menu {
+    position: relative;
+    width: 14px;
+    min-width: 14px;
+    height: 14px;
+    margin-right: 8px;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='10' viewBox='0 0 14 10' fill='none'%3E%3Crect width='14' height='1.66667' fill='%23C4C4C4'/%3E%3Crect y='4.16699' width='14' height='1.66667' fill='%23C4C4C4'/%3E%3Crect y='8.33301' width='14' height='1.66667' fill='%23C4C4C4'/%3E%3C/svg%3E");
+    background-position: center;
+    background-repeat: no-repeat;
+    transition: .2s;
+    cursor: pointer;
+}
+
+.competence-menu:hover {
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='10' viewBox='0 0 14 10' fill='none'%3E%3Crect width='14' height='1.66667' fill='%23777'/%3E%3Crect y='4.16699' width='14' height='1.66667' fill='%23777'/%3E%3Crect y='8.33301' width='14' height='1.66667' fill='%23777'/%3E%3C/svg%3E");
+}
+
+.competence-actions {
+    position: absolute;
+    top: -17px;
+    left: calc(100% + 12px);
+    background: #fff;
+    padding: 15px;
+    z-index: 1;
+    visibility: hidden;
+    opacity: 0;
+    box-shadow: 0 4px 10px 0 rgba(0, 0, 0, 0.1);
+}
+
+.competence-actions:before {
+    content: '';
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='9' height='17' viewBox='0 0 9 17' fill='none'%3E%3Cpath d='M0 8.5L9 0V17L0 8.5Z' fill='white'/%3E%3C/svg%3E");
+    position: absolute;
+    left: -9px;
+    width: 9px;
+    height: 17px;
+}
+
+.competence-actions.active {
+    visibility: visible;
+    opacity: 1;
+}
+
+.competence-action {
+    display: block;
+    font-size: 13px;
+    line-height: 18px;
+    color: #525C68;
+    user-select: none;
+}
+
+.competence-action:not(:last-child) {
+    margin-bottom: 10px;
+}
+.assessment-item {
+    margin-left: 11px;
+}

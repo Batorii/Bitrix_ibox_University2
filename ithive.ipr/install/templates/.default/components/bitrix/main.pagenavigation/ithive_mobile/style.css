@@ -1,0 +1,30 @@
+/* region common */
+div.navigation {
+    display: flex;
+    justify-content: center;
+    position: center;
+    bottom: 0;
+    margin: 15px 0 0 0;
+}
+span.nav {
+    width: 25px;
+    padding: 10px;
+    border-radius: 1000px;
+    text-align: center;
+    text-decoration: none;
+    color: #A5ADB3;
+    font-family: 'Open Sans', sans-serif;
+    font-style: normal;
+    font-weight: 600;
+    font-size: 14px;
+    line-height: 19px;
+}
+span.nav_current {
+    background-color: #5BCCEF;
+    color: #FFFFFF !important;
+}
+span.nav_previous,
+span.nav_next {
+    border: 1px solid #8C9399 !important;
+}
+/* endregion */

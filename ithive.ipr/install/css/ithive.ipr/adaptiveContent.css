@@ -1,0 +1,6 @@
+/* region Table */
+.adaptive_content__table {
+    width: 80vw;
+    overflow-x: scroll;
+}
+/* endregion */

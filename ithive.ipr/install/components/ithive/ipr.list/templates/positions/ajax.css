@@ -1,0 +1,79 @@
+h1 {
+    font-style: normal !important;
+    font-weight: normal !important;
+    font-size: 27px !important;
+    line-height: 35px !important;
+    color: #535C69 !important;
+    margin: 25px 25px 30px 25px !important;
+}
+.ithive-block {
+    background: #FFFFFF;
+    border-radius: 4px;
+    margin: 0px 25px 96px 25px !important;
+    padding: 16px 20px;
+}
+.ithive-footer {
+    position: fixed;
+    bottom: 0px;
+    padding: 25px 21px;
+    width: 100%;
+    background: #FFFFFF;
+    box-shadow: 0px 1px 14px rgba(0, 0, 0, 0.09);
+}
+
+.tests-cancel {
+    font-size: 13px;
+    line-height: 17px;
+    text-transform: uppercase;
+    color: #525C68;
+    margin-left: 20px;
+    display: inline-block;
+    border-radius: 4px;
+    padding: 10px;
+    cursor: pointer;
+    font-style: normal;
+    font-weight: bold;
+}
+.button-disabled {
+    background: #ffb66a !important;
+    cursor: default !important;
+}
+.tests-button {
+    display: inline-block;
+    background: #FC8507;
+    border-radius: 4px;
+    padding: 10px;
+    color: #fff;
+    cursor: pointer;
+    text-transform: uppercase;
+    font-style: normal;
+    font-weight: bold;
+    font-size: 13px;
+}
+
+.comps_list {
+    margin-top: 19px;
+    font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+    font-style: normal;
+    font-weight: normal;
+    font-size: 14px;
+    line-height: 18px;
+    color: #535C69;
+}
+
+.comps_list_item {
+    display: block;
+    margin-bottom: 10px;
+}
+
+.comps_list_item label {
+    padding-left: 10px;
+}
+
+body {
+    margin: 0px !important;
+}
+
+#ipr-company_competency-error {
+    color: #f42228;
+}

@@ -1,0 +1,17 @@
+<?php
+$MESS["IPR_EVENTS_LIST_COLUMN_NAME"] = "Название";
+$MESS["IPR_EVENTS_LIST_COLUMN_EVENT_DATE"] = "Дата проведения";
+$MESS["IPR_EVENTS_LIST_COLUMN_DURATION"] = "Продолжительность";
+$MESS["IPR_EVENTS_LIST_COLUMN_IMPORTANT_FOR"] = "Обязательно для";
+$MESS["IPR_EVENTS_LIST_COLUMN_RECOMMEND_FOR"] = "Рекомендуется для";
+$MESS["IPR_EVENTS_LIST_COLUMN_ORGANIZER"] = "Организатор";
+$MESS["IPR_EVENTS_LIST_COLUMN_PLACE"] = "Место проведения";
+$MESS["IPR_EVENTS_LIST_COLUMN_DETAIL_TEXT"] = "Описание";
+$MESS["IPR_EVENTS_LIST_COLUMN_DATE_CREATE"] = "Дата создания";
+$MESS["IPR_EVENTS_LIST_COLUMN_CREATED_BY"] = "Кто создал";
+$MESS["IPR_EVENTS_LIST_COLUMN_TIMESTAMP_X"] = "Дата изменения";
+$MESS["IPR_EVENTS_LIST_COLUMN_MODIFIED_BY"] = "Кто изменил";
+$MESS["IPR_EVENTS_LIST_OPEN"] = "Открыть";
+$MESS["IPR_EVENTS_LIST_EDIT"] = "Редактировать";
+$MESS["IPR_EVENTS_LIST_DELETE"] = "Удалить";
+$MESS["IPR_EVENTS_LIST_MORE"] = "Еще";

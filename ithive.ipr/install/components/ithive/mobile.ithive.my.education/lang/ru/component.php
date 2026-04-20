@@ -1,0 +1,30 @@
+<?
+$MESS["SOCNET_MODULE_NOT_INSTALLED"] = "Модуль \"Социальная сеть\" не установлен";
+$MESS["IPR_MODULE_NOT_INSTALLED"] = "Модуль корпоративного университета не установлен";
+$MESS["IPR_NOT_CREATED"] = "Обучение не назначено";
+$MESS["MY_EDUCATION_TYPE_IPR"] = "Индивидуальная программа развития";
+$MESS["MY_EDUCATION_TYPE_PIS"] = "Программа испытательного срока";
+$MESS["MY_EDUCATION_UNEXPECTED_ERROR"] = "Непредвиденная ошибка";
+$MESS["MY_EDUCATION_ACCESS_DENIED"] = "Вы не можете просматривать эту страницу";
+$MESS["MY_EDUCATION_ACTION_DEADLINE"] = "Срок до";
+$MESS["MY_EDUCATION_ACTION_course"] = "Курс";
+$MESS["MY_EDUCATION_ACTION_test"] = "Тест";
+$MESS["MY_EDUCATION_ACTION_task"] = "Задача";
+$MESS["MY_EDUCATION_ACTION_events"] = "Мероприятие";
+$MESS["MY_EDUCATION_ACTION_library"] = "Книга";
+$MESS["MY_EDUCATION_ACTION_others"] = "Встреча с наставником";
+$MESS["MY_EDUCATION_ACTION_project"] = "Проект";
+$MESS["MY_EDUCATION_ACTION_rmactions"] = "Другое";
+$MESS["MY_EDUCATION_ACTION_BUTTON_course"] = "Пройти";
+$MESS["MY_EDUCATION_ACTION_BUTTON_test"] = "Пройти";
+$MESS["MY_EDUCATION_ACTION_BUTTON_task"] = "Начать";
+$MESS["MY_EDUCATION_ACTION_BUTTON_events"] = "Участвовать";
+$MESS["MY_EDUCATION_ACTION_BUTTON_library"] = "Читать";
+$MESS["MY_EDUCATION_ACTION_BUTTON_others"] = "Участвовать";
+$MESS["MY_EDUCATION_ACTION_BUTTON_project"] = "Участвовать";
+$MESS["MY_EDUCATION_ACTION_BUTTON_rmactions"] = "Начать";
+$MESS["MY_EDUCATION_FILTER_ALL"] = "Все";
+$MESS["MY_EDUCATION_FILTER_DEADLINE"] = "Просроченные";
+$MESS["MY_EDUCATION_FILTER_TOODAY"] = "Сегодня";
+$MESS["MY_EDUCATION_FILTER_7DAYS"] = "Следующие 7 дней";
+?>

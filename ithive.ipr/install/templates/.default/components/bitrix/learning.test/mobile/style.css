@@ -1,0 +1,505 @@
+/* region Common */
+body {
+	background-color: #F6F6F8;
+
+}
+div.learn-test-tabs
+{
+	line-height:220%;
+	margin:2px 0 15px;
+}
+.learn-test-nums
+{
+	display: flex;
+	flex-wrap: nowrap;
+}
+div.learn-test-tabs a
+{
+	font-size: 14px;
+	line-height:23px;
+	text-decoration: none;
+	color: #818B9A;
+	border: 1px solid #E9E9E9;
+	padding:3px 3px;
+	margin:0 3px 0 0;
+	border-radius: 4px;
+	background-color: #F5F7F9;
+	width: 28px;
+	height: 28px;
+	text-align: center;
+	display: inline-block;
+	box-sizing: border-box;
+}
+
+div.learn-test-tabs a.selected
+{
+	border: 1px solid #61C4F1;
+	background-color: #61C4F1;
+	color: #fff;
+}
+
+div.learn-test-tabs a.answered
+{
+	background-color:#D9D9D9;
+	border-color: #D9D9D9;
+	color: #fff;
+}
+
+div.learn-test-tabs a.disabled
+{
+	background-color:#EDEDED;
+	border-color: #E3E3E3 #C6C6C6 #C6C6C6 #E3E3E3;
+	color: #A1A1A1;
+}
+
+
+div.learn-test-tabs a.previous, div.learn-test-tabs a.next
+{
+	color: #A1A1A1;
+	font-weight:bold;
+	display: none;
+}
+
+div.learn-test-tabs a.last, div.learn-test-tabs a.first
+{
+	background-color:#E6F6E3;
+	color: #A1A1A1;
+	font-weight:bold;
+	display: none;
+}
+
+
+div.learn-question-cloud
+{
+	font-size:100%;
+	-moz-border-radius: 6px;
+}
+
+div.learn-question-number
+{
+	padding:3px 5px;
+	-moz-border-radius-bottomright: 3px;
+	display: inline-block;
+}
+
+div.learn-question-name
+{
+	position:relative;
+	display: inline-block;
+	color: #1E1D1D;
+	font-family: 'Open Sans', system-ui;
+	font-style: normal;
+	font-weight: 600;
+	font-size: 12px;
+	line-height: 16px;
+	margin-bottom: 20px;
+}
+
+div#learn-test-timer
+{
+	line-height:normal;
+	display:inline;
+	border: 1px solid #5BCCEF;
+	border-radius: 4px;
+	padding:3px 3px;
+	color: #5BCCEF;
+}
+
+div#learn-test-message
+{
+	font-family: 'Open Sans', system-ui;
+	font-style: normal;
+	font-weight: 600;
+	font-size: 12px;
+	line-height: 16px;
+	border: 1px solid #ff0000;
+	background-color: #FFFFFF;
+	border-radius: 4px;
+	padding: 5px;
+	margin-bottom: 10px;
+}
+
+/*Table*/
+table.learn-result-table
+{
+	background-color:#F9FAFB;
+	border-collapse:collapse;
+	font-size:100%;
+}
+
+/*Table head*/
+table.learn-result-table th
+{
+	text-align: left;
+	color:#25639A;
+}
+
+/* Table cells and heads*/
+table.learn-result-table th, table.learn-result-table td
+{
+	border:1px solid #ADC3D5;
+	padding: 3px 5px;
+	vertical-align:top;
+}
+
+/* Only table cells*/
+table.learn-result-table td
+{
+}
+
+/* Sorting*/
+div.sorting, div.ratio
+{
+	font-family: 'Open Sans', system-ui;
+	font-style: normal;
+	font-weight: 600;
+	font-size: 12px;
+	line-height: 16px;
+	color: #1E1D1D;
+	display: flex;
+	padding: 4px 0;
+	justify-content: space-between;
+	align-items: center;
+}
+
+div.sorting select
+{
+	width: 100%;
+	padding: 9px 10px;
+	border-radius: 4px;
+	font-size: 12px;
+}
+
+label.question-image {
+	display: inline-block;
+	width: 100%;
+	margin: 40px 0 0 0;
+}
+
+div.question-image-block {
+	display: inline-block;
+	background-position: center center;
+	background-repeat: no-repeat;
+	width: 290px;
+	height: 225px;
+	margin: 8px 8px 0 0;
+	position: relative;
+}
+
+.question-image-block {
+	display: inline-block;
+}
+
+.hidden {
+	display: none !important;
+}
+
+.images-block-hidden {
+	position: absolute;
+	width: 290px;
+	text-align: center;
+	border: 1px solid #eee;
+	padding: 5px;
+	background: #fff;
+	bottom: -15px;
+}
+
+.images-block-hidden .question-image-block {
+	width: 130px;
+	height: 80px;
+	cursor: pointer;
+}
+
+.control-buttons {
+	display: inline-block;
+}
+.learn-test-tabs > .title {
+	font-family: 'Open Sans';
+	font-style: normal;
+	text-align: center;
+	font-weight: 400;
+	font-size: 16px;
+	line-height: 22px;
+	margin: 0 0 10px 0;
+	color: #1E1D1D;
+}
+textarea[name=answer] {
+	width: 100%;
+}
+.question_type_title {
+	font-family: 'Open Sans';
+	font-style: normal;
+	font-weight: 400;
+	font-size: 12px;
+	line-height: 16px;
+	color: #1E1D1D;
+	margin: 0 0 10px 0;
+}
+input[name=previous],
+input[name=next],
+div.finish-btn {
+	padding: 10px 30px;
+	display: flex;
+	flex-direction: row;
+	justify-content: center;
+	align-items: flex-start;
+	background-color: #5BCCEF;
+	color: #FFFFFF;
+	font-family: 'Roboto', system-ui;
+	font-style: normal;
+	font-weight: 700;
+	font-size: 12px;
+	line-height: 16px;
+	text-transform: uppercase;
+	border: 1px solid #5BCCEF;
+	margin-right: 10px;
+	float: left;
+	cursor: pointer;
+}
+div.finish-btn {
+	margin-top: 10px;
+}
+input[name=previous]:hover, input[name=previous]:active,
+input[name=next]:hover, input[name=next]:active {
+	background-color: #b9e9f8;
+	border: 1px solid #b9e9f8;
+}
+input[name=previous],
+div.finish-btn {
+	background-color: #F6F6F8;
+	color: #525C68;
+	border: 1px solid #525C68;
+	border-radius: 4px;
+	float: left;
+}
+input[name=previous]:hover, input[name=previous]:active,
+div.finish-btn:hover, div.finish-btn:active {
+	color: #FFFFFF;
+	background-color: #525C68;
+}
+.current_result_control {
+	font-family: 'Open Sans';
+	font-style: normal;
+	font-weight: 600;
+	font-size: 12px;
+	line-height: 16px;
+	color: #1E1D1D;
+	margin: 10px 0 10px 0;
+}
+.simple_text, .success_text, .unsuccess_text {
+	font-family: 'Open Sans';
+	font-style: normal;
+	font-weight: 600;
+	font-size: 12px;
+	line-height: 16px;
+	margin: 10px 0 0 0;
+}
+.simple_text {
+	color: #1E1D1D;
+}
+.success_text {
+	color: #7BC623;
+}
+.unsuccess_text {
+	color: #FF3434;
+}
+
+.ithive_test_result {
+	margin: 15px 0 0 0;
+	border-spacing: initial;
+	font-family: 'Open Sans';
+	font-style: normal;
+	font-weight: 600;
+	font-size: 12px;
+	line-height: 16px;
+	width: 100%;
+}
+.ithive_test_result > tbody > tr > td {
+	padding: 10px;
+	width: 50%;
+	text-align: center;
+	background-color: #FFFFFF;
+}
+.ithive_test_result > tbody > tr > td:first-child {
+	border-bottom: 1px solid #E9E9E9;
+	border-right: 1px solid #E9E9E9;
+	border-left: 1px solid #E9E9E9;
+}
+.ithive_test_result > tbody > tr > td:last-child {
+	border-bottom: 1px solid #E9E9E9;
+	border-right: 1px solid #E9E9E9;
+	font-weight: 400;
+}
+.ithive_test_result > tbody > tr:first-child > td:first-child {
+	border-bottom: 1px solid #E9E9E9;
+	border-right: 1px solid #E9E9E9;
+	border-top: 1px solid #E9E9E9;
+	border-radius: 10px 0 0 0;
+}
+.ithive_test_result > tbody > tr:first-child > td:last-child {
+	border-bottom: 1px solid #E9E9E9;
+	border-top: 1px solid #E9E9E9;
+	border-radius: 0 10px 0 0;
+}
+.ithive_test_result > tbody > tr:last-child > td:last-child {
+	border-radius: 0 0 10px 0;
+}
+.ithive_test_result > tbody > tr:last-child > td:first-child {
+	border-right: 1px solid #E9E9E9;
+	border-radius: 0 0 0 10px;
+}
+
+.ithive_mobile_navigation_container {
+	background-color: #EEF1F3;
+	position: fixed;
+	bottom: 0;
+	width: 100%;
+	height: 40px;
+	padding: 10px;
+	z-index: 100;
+	left: 0;
+}
+.navigation > .next {
+	display: flex;
+	width: 100%;
+	margin: 5px 0 0 0;
+}
+.description > .label {
+	font-size: 10px;
+	line-height: 14px;
+	color: #8C9399;
+}
+.description > .name {
+	font-size: 16px;
+	line-height: 22px;
+	color: #1E1D1D;
+	margin: 4px 0 0 0;
+}
+.next > .description {
+	font-family: 'Open Sans', serif;
+	font-style: normal;
+	font-weight: 400;
+}
+.next > .icon {
+	margin: 5px 15px 0 15px;
+}
+.test_result_list {
+	width: 20px;
+	height: 20px;
+	background-image: url("data:image/svg+xml;charset=UTF-8,%3csvg width='20' height='20' viewBox='0 0 20 20' fill='none' xmlns='http://www.w3.org/2000/svg'%3e%3crect x='1' y='2' width='18' height='16' rx='2' fill='%235BCCEF'/%3e%3cpath d='M13.0379 12.3864L11.0879 10.4364C10.9707 10.3192 10.9707 10.1293 11.0879 10.0121L11.5121 9.58787C11.6293 9.4707 11.8192 9.4707 11.9364 9.58787L13.25 10.9015L16.0636 8.08786C16.1808 7.97071 16.3707 7.97071 16.4879 8.08786L16.9121 8.51213C17.0293 8.62928 17.0293 8.81923 16.9121 8.9364L13.4621 12.3864C13.345 12.5036 13.155 12.5036 13.0379 12.3864Z' fill='white'/%3e%3crect x='3.5' y='6' width='5' height='1.5' rx='0.5' fill='white'/%3e%3crect x='3.5' y='9' width='5' height='1.5' rx='0.5' fill='white'/%3e%3crect x='3.5' y='12' width='5' height='1.5' rx='0.5' fill='white'/%3e%3c/svg%3e");
+}
+.question_picture {
+	width: 100%;
+	height: 200px;
+	background-color: #E5EBED;
+	background-image: url("data:image/svg+xml;charset=UTF-8,%3csvg width='368' height='210' viewBox='0 0 368 210' fill='none' xmlns='http://www.w3.org/2000/svg'%3e%3cpath d='M0 10C0 4.47715 4.47715 0 10 0H357.25C362.773 0 367.25 4.47715 367.25 10V210H0V10Z' fill='%23E5EBED'/%3e%3cpath d='M174.25 101.25C174.25 100.753 174.448 100.276 174.799 99.9242C175.151 99.5725 175.628 99.375 176.125 99.375H194.875C195.372 99.375 195.849 99.5725 196.201 99.9242C196.552 100.276 196.75 100.753 196.75 101.25C196.75 101.747 196.552 102.224 196.201 102.576C195.849 102.927 195.372 103.125 194.875 103.125H176.125C175.628 103.125 175.151 102.927 174.799 102.576C174.448 102.224 174.25 101.747 174.25 101.25ZM176.125 110.625H194.875C195.372 110.625 195.849 110.427 196.201 110.076C196.552 109.724 196.75 109.247 196.75 108.75C196.75 108.253 196.552 107.776 196.201 107.424C195.849 107.073 195.372 106.875 194.875 106.875H176.125C175.628 106.875 175.151 107.073 174.799 107.424C174.448 107.776 174.25 108.253 174.25 108.75C174.25 109.247 174.448 109.724 174.799 110.076C175.151 110.427 175.628 110.625 176.125 110.625ZM208 90V118.125C207.994 119.615 207.399 121.042 206.346 122.096C205.292 123.149 203.865 123.744 202.375 123.75H161.125C159.637 123.75 158.21 123.161 157.156 122.111C156.102 121.061 155.506 119.636 155.5 118.148V95.625C155.5 95.1277 155.698 94.6508 156.049 94.2992C156.401 93.9475 156.878 93.75 157.375 93.75C157.872 93.75 158.349 93.9475 158.701 94.2992C159.052 94.6508 159.25 95.1277 159.25 95.625V118.125C159.25 118.622 159.448 119.099 159.799 119.451C160.151 119.802 160.628 120 161.125 120C161.622 120 162.099 119.802 162.451 119.451C162.802 119.099 163 118.622 163 118.125V90C163 89.0054 163.395 88.0516 164.098 87.3483C164.802 86.6451 165.755 86.25 166.75 86.25H204.25C205.245 86.25 206.198 86.6451 206.902 87.3483C207.605 88.0516 208 89.0054 208 90ZM204.25 90H166.75V118.125C166.75 118.764 166.639 119.399 166.422 120H202.375C202.872 120 203.349 119.802 203.701 119.451C204.052 119.099 204.25 118.622 204.25 118.125V90Z' fill='%23ACB1B7'/%3e%3c/svg%3e");
+	background-repeat: no-repeat;
+	background-position: center;
+	border-radius: 10px;
+	margin: 10px 0 10px 0;
+}
+/* endregion */
+/* region Question types */
+/* Sorting */
+select {
+	border: 1px solid #E1E1E1;
+	-moz-appearance: none;
+	-webkit-appearance: none;
+	outline: none;
+}
+select:after {
+	content: ">";
+	display: block;
+	width: 20px;
+	height: 20px;
+}
+.select_icon {
+	margin-left: -22px;
+	width: 14px;
+	height: 14px;
+	background-image: url("data:image/svg+xml;charset=UTF-8,%3csvg width='14' height='14' viewBox='0 0 14 14' fill='none' xmlns='http://www.w3.org/2000/svg'%3e%3cpath d='M3.49912 4.2002L6.99912 7.7002L10.4991 4.2002L11.8991 4.9002L6.99912 9.8002L2.09912 4.9002L3.49912 4.2002Z' fill='%238C8C8C'/%3e%3c/svg%3e ");
+}
+.sorting > .number {
+	margin-right: 5px;
+	font-size: 14px;
+	line-height: 19px;
+}
+/* Ratio */
+div.ratio {
+	display: flex;
+	flex-wrap: wrap;
+	margin: 0 0 20px 0;
+}
+div.ratio > div.item {
+	display: flex;
+	width: 100%;
+}
+div.ratio > div.item > div.number {
+	margin: 10px 8px 0 0;
+}
+div.ratio > div.item > div.original {
+	border: 1px solid #E1E1E1;
+	padding: 10px;
+	background-color: #FFFFFF;
+	width: 100%;
+}
+div.ratio > div.item > div.icon {
+	margin: 22px 4px 0 0;
+	width: 10px;
+	height: 12px;
+	background-image: url("data:image/svg+xml;charset=UTF-8,%3csvg width='10' height='12' viewBox='0 0 10 12' fill='none' xmlns='http://www.w3.org/2000/svg'%3e%3cpath fill-rule='evenodd' clip-rule='evenodd' d='M6.49584 2.64592C6.53806 2.59935 6.58821 2.56241 6.64343 2.5372C6.69865 2.512 6.75784 2.49902 6.81763 2.49902C6.87741 2.49902 6.93661 2.512 6.99183 2.5372C7.04704 2.56241 7.0972 2.59935 7.13942 2.64592L9.86647 5.64592C9.9088 5.69236 9.94238 5.74754 9.96529 5.80828C9.98821 5.86903 10 5.93415 10 5.99992C10 6.06568 9.98821 6.13081 9.96529 6.19155C9.94238 6.2523 9.9088 6.30747 9.86647 6.35392L7.13942 9.35392C7.05408 9.4478 6.93832 9.50055 6.81763 9.50055C6.69693 9.50055 6.58118 9.4478 6.49584 9.35392C6.41049 9.26003 6.36254 9.13269 6.36254 8.99992C6.36254 8.86714 6.41049 8.7398 6.49584 8.64592L8.902 5.99992L6.49584 3.35392C6.45351 3.30747 6.41993 3.2523 6.39701 3.19155C6.3741 3.13081 6.36231 3.06568 6.36231 2.99992C6.36231 2.93415 6.3741 2.86903 6.39701 2.80828C6.41993 2.74754 6.45351 2.69236 6.49584 2.64592Z' fill='black'/%3e%3cpath fill-rule='evenodd' clip-rule='evenodd' d='M2.72705 6C2.72705 5.86739 2.77493 5.74021 2.86017 5.64645C2.94541 5.55268 3.06102 5.5 3.18156 5.5H9.09017C9.21071 5.5 9.32632 5.55268 9.41156 5.64645C9.49679 5.74021 9.54468 5.86739 9.54468 6C9.54468 6.13261 9.49679 6.25979 9.41156 6.35355C9.32632 6.44732 9.21071 6.5 9.09017 6.5H3.18156C3.06102 6.5 2.94541 6.44732 2.86017 6.35355C2.77493 6.25979 2.72705 6.13261 2.72705 6ZM0.454507 12C0.57505 12 0.690657 11.9473 0.775893 11.8536C0.86113 11.7598 0.909016 11.6326 0.909016 11.5V0.5C0.909016 0.367392 0.86113 0.240215 0.775893 0.146447C0.690657 0.0526785 0.57505 0 0.454507 0C0.333963 0 0.218357 0.0526785 0.133121 0.146447C0.047884 0.240215 -1.90735e-06 0.367392 -1.90735e-06 0.5V11.5C-1.90735e-06 11.6326 0.047884 11.7598 0.133121 11.8536C0.218357 11.9473 0.333963 12 0.454507 12Z' fill='black'/%3e%3c/svg%3e ");
+}
+div.ratio > div.item > select {
+	margin: 10px 0 0 4px;
+	width: 100%;
+	padding: 10px 10px 10px 18px;
+}
+div.ratio > div.item > div.select_icon {
+	margin: 22px 6px 0 -20px;
+}
+div.ratio > div.item > .icon_choice {
+	margin: 10px 0 0 18px;
+	position: absolute;
+	width: 12px;
+	height: 36px;
+	background: url("data:image/svg+xml;charset=UTF-8,%3csvg width='12' height='38' viewBox='0 0 12 38' fill='none' xmlns='http://www.w3.org/2000/svg'%3e%3crect x='0.5' y='0.5' width='11' height='37' fill='%23EEF2F4' stroke='%23E1E1E1'/%3e%3cpath d='M6 16C6.55228 16 7 15.5523 7 15C7 14.4477 6.55228 14 6 14C5.44772 14 5 14.4477 5 15C5 15.5523 5.44772 16 6 16Z' fill='%238C8C8C'/%3e%3cpath d='M6 20C6.55228 20 7 19.5523 7 19C7 18.4477 6.55228 18 6 18C5.44772 18 5 18.4477 5 19C5 19.5523 5.44772 20 6 20Z' fill='%238C8C8C'/%3e%3cpath d='M6 24C6.55228 24 7 23.5523 7 23C7 22.4477 6.55228 22 6 22C5.44772 22 5 22.4477 5 23C5 23.5523 5.44772 24 6 24Z' fill='%238C8C8C'/%3e%3c/svg%3e ");
+}
+/* Text */
+textarea {
+	font-family: 'Open Sans', system-ui;
+	font-style: normal;
+	font-weight: 400;
+	font-size: 14px;
+	line-height: 20px;
+	border: 1px solid #E1E1E1;
+}
+/* Picture */
+.question_item_picture {
+	width: 100%;
+	height: 200px;
+	background-color: #E5EBED;
+	background-image: url("data:image/svg+xml;charset=UTF-8,%3csvg width='368' height='210' viewBox='0 0 368 210' fill='none' xmlns='http://www.w3.org/2000/svg'%3e%3cpath d='M0 10C0 4.47715 4.47715 0 10 0H357.25C362.773 0 367.25 4.47715 367.25 10V210H0V10Z' fill='%23E5EBED'/%3e%3cpath d='M174.25 101.25C174.25 100.753 174.448 100.276 174.799 99.9242C175.151 99.5725 175.628 99.375 176.125 99.375H194.875C195.372 99.375 195.849 99.5725 196.201 99.9242C196.552 100.276 196.75 100.753 196.75 101.25C196.75 101.747 196.552 102.224 196.201 102.576C195.849 102.927 195.372 103.125 194.875 103.125H176.125C175.628 103.125 175.151 102.927 174.799 102.576C174.448 102.224 174.25 101.747 174.25 101.25ZM176.125 110.625H194.875C195.372 110.625 195.849 110.427 196.201 110.076C196.552 109.724 196.75 109.247 196.75 108.75C196.75 108.253 196.552 107.776 196.201 107.424C195.849 107.073 195.372 106.875 194.875 106.875H176.125C175.628 106.875 175.151 107.073 174.799 107.424C174.448 107.776 174.25 108.253 174.25 108.75C174.25 109.247 174.448 109.724 174.799 110.076C175.151 110.427 175.628 110.625 176.125 110.625ZM208 90V118.125C207.994 119.615 207.399 121.042 206.346 122.096C205.292 123.149 203.865 123.744 202.375 123.75H161.125C159.637 123.75 158.21 123.161 157.156 122.111C156.102 121.061 155.506 119.636 155.5 118.148V95.625C155.5 95.1277 155.698 94.6508 156.049 94.2992C156.401 93.9475 156.878 93.75 157.375 93.75C157.872 93.75 158.349 93.9475 158.701 94.2992C159.052 94.6508 159.25 95.1277 159.25 95.625V118.125C159.25 118.622 159.448 119.099 159.799 119.451C160.151 119.802 160.628 120 161.125 120C161.622 120 162.099 119.802 162.451 119.451C162.802 119.099 163 118.622 163 118.125V90C163 89.0054 163.395 88.0516 164.098 87.3483C164.802 86.6451 165.755 86.25 166.75 86.25H204.25C205.245 86.25 206.198 86.6451 206.902 87.3483C207.605 88.0516 208 89.0054 208 90ZM204.25 90H166.75V118.125C166.75 118.764 166.639 119.399 166.422 120H202.375C202.872 120 203.349 119.802 203.701 119.451C204.052 119.099 204.25 118.622 204.25 118.125V90Z' fill='%23ACB1B7'/%3e%3c/svg%3e");
+	background-repeat: no-repeat;
+	background-position: center;
+	background-size: cover;
+	margin: 10px 0 10px 0;
+}
+
+[name="learn_test_answer"] label {
+	display: flex;
+	align-items: center;
+	position: relative;
+	font-size: 12px;
+	margin-bottom: 10px;
+}
+[name="learn_test_answer"] label input {
+	margin: 0 5px 0 0 ;
+}
+
+.popup-window.ui-message-box.popup-window-fixed-width.popup-window-fixed-height {
+	min-height: 100px !important;
+}
+
+.popup-window.ui-message-box.popup-window-fixed-width.popup-window-fixed-height .popup-window-content {
+	padding: 20px 20px 5px 20px;
+}

@@ -1,0 +1,5 @@
+<?php
+$MESS["TEXT_NOTIFICATION_AFTER_ADDED_COURSE_TO_PROGRAM"] = "Для сотрудника #USER# добавлен новый курс '#COURSE_NAME#' в #LINK_IPR#.<br> ";
+$MESS["TEXT_NOTIFICATION_AFTER_ADDED_COURSE_TO_NEW_PROGRAM"] = "Для сотрудника #USER# добавлен новый курс '#COURSE_NAME#' и создан #LINK_IPR#.<br> ";
+$MESS["TEXT_NOTIFICATION_AFTER_ADDED_COURSE_PASS_THE"] = "Пройти: ";
+$MESS["TEXT_NOTIFICATION_AFTER_ADDED_COURSE_DEADLINE"] = "дедлайн: ";

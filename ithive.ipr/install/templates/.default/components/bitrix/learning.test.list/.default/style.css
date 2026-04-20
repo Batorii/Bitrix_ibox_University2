@@ -1,0 +1,54 @@
+.test-list-hr {
+	border-top: 1px solid #d1d0d0 !important;
+	width: 100%;
+	font-size: 0;
+	margin: 15px 0;
+    color: #dbe4e8;
+}
+
+.completed-test {
+	color: #7CC623;
+}
+
+.completed-label {
+	background: #7CC623;
+	color: #fff;
+	border-radius: 4px;
+	padding: 5px 10px;
+	text-transform: uppercase;
+	font-weight: bold;
+    margin-left: 5px;
+}
+
+.description-block {
+    margin: 10px 0;
+}
+
+.learn-right-data {
+    color: #aaa;
+    font-size: 1.0rem;
+}
+
+.learn-right-data strong {
+    color: #535c69;
+}
+
+.test-control {
+    display: inline-block;
+}
+
+.test-control input {
+    margin: 0;
+    background: #FC8507;
+    color: #fff;
+}
+
+.test-control input.start {
+    background: #fff;
+    color: #FC8507;
+    border: 1px solid #FC8507;
+}
+
+.ui-btn {
+    border-radius: 4px;
+}

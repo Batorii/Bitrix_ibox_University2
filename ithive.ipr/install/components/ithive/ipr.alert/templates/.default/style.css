@@ -1,0 +1,30 @@
+/* region Common */
+.ipr_alert {
+    display: flex;
+    padding: 15px 15px 20px 15px;
+    border: 1px solid #FFB23E;
+    border-radius: 4px;
+    font-family: 'Open Sans', serif;
+    font-style: normal;
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 20px;
+    color: #535C69;
+    margin-top: 5px;
+}
+.ipr_alert_icon {
+    /**/
+}
+.ipr_alert_content {
+    display: grid;
+    margin: 0 0 0 18px;
+}
+.ipr_alert_content_title {
+    font-weight: 600;
+    font-size: 16px;
+    margin: 0 0 10px 0;
+}
+.ipr_alert_content_description {
+    /**/
+}
+/* endregion */

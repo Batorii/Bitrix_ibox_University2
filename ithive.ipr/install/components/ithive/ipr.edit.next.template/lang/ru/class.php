@@ -1,0 +1,2 @@
+<?php
+$MESS["IPR_EDIT_NEXT_TEMPLATE_ERROR_PROGRAM_ID"] = "Не указан параметр PROGRAM_ID";

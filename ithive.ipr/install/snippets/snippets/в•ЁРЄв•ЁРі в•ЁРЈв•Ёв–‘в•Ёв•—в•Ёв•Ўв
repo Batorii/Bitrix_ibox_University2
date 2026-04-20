@@ -1,0 +1,28 @@
+<div class="ikr-snippet">
+        <div class="header">
+            <h3>Слайдер (4 картинки)</h3>
+        </div>
+        <div class="slider-1 slider" >
+            <div class="next start">
+                <img width="8px" height="15px"  src="/bitrix/images/ithive.ipr/snippets/slider/arrow1.png" alt="">
+            </div>
+            <div class="slides">
+                <div class="slide">
+                    <img src="/bitrix/images/ithive.ipr/snippets/slider/4/1.png" alt="">
+                </div>
+                <div class="slide">
+                    <img src="/bitrix/images/ithive.ipr/snippets/slider/4/2.png" alt="">
+                </div>
+                <div class="slide">
+                    <img src="/bitrix/images/ithive.ipr/snippets/slider/4/3.png" alt="">
+                </div>
+                <div class="slide">
+                    <img src="/bitrix/images/ithive.ipr/snippets/slider/4/4.png" alt="">
+                </div>
+            </div>
+
+            <div class="next end">
+                <img width="8px" height="15px"  src="/bitrix/images/ithive.ipr/snippets/slider/arrow2.png" alt="">
+            </div>
+        </div>
+    </div>

@@ -1,0 +1,81 @@
+/* region Common */
+
+#PositionsList > div {
+    /* z-index: 9 !important;*/
+    outline: none;
+}
+
+div#positions-list-information {
+    height: 20px;
+    background-color: #EEF2F4;
+    position: absolute;
+    z-index: 3;
+    padding: 12px;
+    margin: 1px;
+    font-size: 15px;
+    line-height: 20px;
+    color: #1F2E4D;
+    opacity: 0.9;
+}
+
+#positions-list-hints {
+    background-color: #EEF2F4;
+    position: absolute;
+    z-index: 15;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    border-radius: 6px;
+    font-size: 15px;
+    line-height: 20px;
+    color: #1F2E4D;
+    font-family: Open Sans;
+    font-style: normal;
+    font-weight: normal;
+    cursor: pointer;
+    display: none;
+}
+
+#positions-list-hints.active {
+    display: block;
+}
+
+#positions-list-hints:hover {
+    display: block;
+}
+
+#positions-list-hints > div {
+    padding: 12px;
+}
+
+#positions-list-hints > div:nth-of-type(1) {
+    border-top-right-radius: 6px;
+    border-top-left-radius: 6px;
+}
+
+#positions-list-hints > div:nth-of-type(2) {
+    border-bottom-right-radius: 6px;
+    border-bottom-left-radius: 6px;
+}
+
+#positions-list-hints > hr {
+    border: none;
+    margin: 0 12px;
+    border-bottom: 1px solid #E1E1E1;
+}
+
+#positions-list-hints > div:hover {
+    background-color: #e3e7ec;
+}
+/* endregion */
+
+/* region Customize standard */
+.ui-btn.ui-btn-dropdown:before {
+    content: none;
+}
+.ui-btn-dropdown.ui-btn[class*="ui-btn-icon-"]:not(input):empty {
+    width: 40px;
+}
+.ui-btn:after {
+    left: 7px;
+}
+/* endregion */
+

@@ -1,0 +1,27 @@
+<?
+$MESS["IPR_SHOW"] = "Посмотреть";
+$MESS["IPR_NOTHING"] = "Ничего не найдено";
+$MESS["IPR_RECOMMENDED"] = "Рекомендованные";
+$MESS["IPR_ALL"] = "Все";
+$MESS["IPR_COMP_NOT_FOUND"] = "Компетенции не найдены";
+$MESS["IPR_COMP_CANT_ADD"] = "Эту компетенцию нельзя добавить в данный ИПР.";
+$MESS["IPR_MATERIAL_CATEGORY"] = "Категория учебного материала:";
+$MESS["IPR_EVENT_CATEGORY"] = "Категория мероприятия:";
+$MESS["IPR_CHOOSE_CATEGORY"] = "Выбрать категорию";
+$MESS["IPR_NO_CATEGORY"] = "Без категории";
+$MESS["IPR_MATERIAL_NAME"] = "Название учебного материала:";
+$MESS["IPR_MATERIAL_DESC"] = "Описание учебного материала:";
+$MESS["IPR_MATERIAL_LINK"] = "Ссылка на страницу учебного материала:";
+$MESS["IPR_MATERIAL_COST"] = "Стоимость учебного материала:";
+$MESS["IPR_EVENT_NAME"] = "Название мероприятия:";
+$MESS["IPR_EVENT_DESC"] = "Описание мероприятия:";
+$MESS["IPR_EVENT_LINK"] = "Ссылка на страницу мероприятия:";
+$MESS["IPR_EVENT_COST"] = "Стоимость мероприятия:";
+$MESS["IPR_EVENT_BP_LIBRARY_TEMPLATE_NAME"] = "Модерация предложенной книги";
+$MESS["IPR_NAME"] = "Название:";
+$MESS["IPR_DESC"] = "Описание:";
+$MESS["IPR_LINK"] = "Ссылка:";
+$MESS["IPR_COST"] = "Стоимость:";
+$MESS["WARNING_COMP_LIMIT1"] = "Превышен лимит количества (";
+$MESS["WARNING_COMP_LIMIT2"] = ") включаемых компетенций на одну программу развития";
+$MESS["TASK_WITHOUT_DEADLINE"] = " (без крайнего срока)";

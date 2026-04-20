@@ -1,0 +1,30 @@
+
+    <div class="ikr-snippet">
+        <div class="header">
+            <h3>Цитата 2</h3>
+        </div>
+        <div class="quote-2">
+            <div class="text">
+                <div class="icon">
+                    <img width="42px" height="41px"  src="/bitrix/images/ithive.ipr/snippets/quote/icon.png" alt="">
+                </div>
+                <div class="content">
+                    <p>Прямое восхождение гасит восход . Различное расположение, оценивая блеск освещенного металического
+                        шарика, колеблет азимут. Газопылевое облако, как бы это ни казалось парадоксальным, вращает
+                        космический экватор. Прямое восхождение гасит восход . Различное расположение, оценивая блеск
+                        освещенного металического шарика, колеблет азимут. Газопылевое облако, как бы это ни казалось
+                        парадоксальным, вращает космический экватор. Прямое восхождение гасит восход . Различное
+                        расположение, оценивая блеск освещенного металического шарика, колеблет азимут. </p>
+                </div>
+            </div>
+            <div class="content">
+                <div class="image">
+                    <img src="/bitrix/images/ithive.ipr/snippets/quote/1.png">
+                </div>
+                <div class="info">
+                    <div class="name ipr-snippets-color">Иванов Иван Иванович</div>
+                    <div class="post">Руководитель</div>
+                </div>
+            </div>
+        </div>
+    </div>

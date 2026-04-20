@@ -1,0 +1,190 @@
+table.ll-sum-table {
+    border-collapse: collapse;
+    max-height: 600px;
+}
+
+table.ll-sum-table th {
+    background: #e1f4fd;
+    color: #333;
+    letter-spacing: 0.5px;
+    font-family: "OpenSans",Helvetica,Arial,sans-serif;
+    font-weight: bold;
+    min-width: 95px;
+}
+
+table.ll-sum-table tr.odd th {
+    background: #EEF2F4;
+    font-weight: normal;
+}
+
+table.dataTable thead th {
+    font-weight: normal;
+}
+
+table.ll-sum-table tr.even th {
+    background: #F6F7F7;
+}
+
+table.ll-sum-table td, th {
+    border: 1px solid #fff;
+    text-align: left;
+    font-size: 13px;
+}
+table.ll-sum-table td{
+    background-color: #eef2f4;
+    color:#535c69;
+}
+table.ll-sum-table td.test-approved{
+    background-color: #7CC623;
+    color:#fff;
+    font-weight: bold;
+}
+
+table.ll-sum-table td.test-unapproved{
+    background-color: #FF483F;
+    color:#fff;
+    font-weight: bold;
+}
+
+table.ll-sum-table .labels tr td {
+    background-color: #50aac5;
+    color: #fff;
+    cursor: pointer;
+}
+table.ll-sum-table td.user-title{
+    font-weight: 700;
+}
+
+table.ll-sum-table td.user-title small {
+    font-weight: normal;
+    color: #8C8C8C;
+}
+
+table.ll-sum-table .labels tr td label {
+    display: block;
+    font-weight: bold;
+    cursor: pointer;
+}
+table.ll-sum-table .labels tr td label span{
+    position: relative;
+    border-bottom: 2px solid #fff;
+    border-left: 2px solid #fff;
+    display: inline-block;
+    height:5px;
+    top: -3px;
+}
+table.ll-sum-table a.dep-link{
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24' fill='none'%3E%3Cpath d='M24 14.6C24 15.2 22.8 15.6 21.4 15.8C20.5 14.1 18.7 12.8 16.6 11.9C16.8 11.6 17 11.4 17.2 11.1H18C21.1 11 24 12.9 24 14.6ZM6.8 11H6C2.9 11 0 12.9 0 14.6C0 15.2 1.2 15.6 2.6 15.8C3.5 14.1 5.3 12.8 7.4 11.9L6.8 11ZM12 12C14.2 12 16 10.2 16 8C16 5.8 14.2 4 12 4C9.8 4 8 5.8 8 8C8 10.2 9.8 12 12 12ZM12 13C7.9 13 4 15.6 4 18C4 20 12 20 12 20C12 20 20 20 20 18C20 15.6 16.1 13 12 13ZM17.7 10H18C19.7 10 21 8.7 21 7C21 5.3 19.7 4 18 4C17.5 4 17.1 4.1 16.7 4.3C17.5 5.3 18 6.6 18 8C18 8.7 17.9 9.4 17.7 10ZM6 10H6.3C6.1 9.4 6 8.7 6 8C6 6.6 6.5 5.3 7.3 4.3C6.9 4.1 6.5 4 6 4C4.3 4 3 5.3 3 7C3 8.7 4.3 10 6 10Z' fill='%2361C4F1'/%3E%3C/svg%3E");
+    display: inline-block;
+    width: 24px;
+    height: 20px;
+    margin: 0;
+    padding: 0;
+    position: relative;
+    top: 3px;
+}
+
+
+table.ll-sum-table [data-toggle="toggle"] {
+    display: none;
+}
+table.ll-sum-table .group_owner {
+    background: url(../../images/sprites.png) -66px -328px no-repeat;
+    display: inline-block;
+    width: 16px;
+    height: 16px;
+    margin:0;
+    padding:0;
+    opacity: 0.5;
+}
+#llSumTableOpenAll{
+    margin-bottom: 15px;
+}
+tr.department-row td{
+    background: #ffffff;
+    border-color: #F0F3F5;
+}
+
+tr.department-row {
+    cursor: pointer;
+}
+
+tr.department-row:hover td {
+    background: #ccc;
+}
+
+.show-more {
+    font-weight: bold;
+    cursor: pointer;
+}
+
+table.ll-sum-table tr.show-more td {
+    background: #61C4F1;
+    color: #fff;
+}
+
+.show-more:hover td {
+    background: #ccc;
+}
+
+/*filter*/
+.ll-sum-table-filter{
+    display: block;
+    margin: 10px 0 20px 0;
+    padding: 20px 10px 15px 10px;
+}
+.ll-sum-table-filter-field{
+    display: inline-block;
+    padding: 6px 10px;
+    background: #fff;
+    margin:0px 5px 7px 0px;
+}
+
+.ll-sum-table-filter-field input[type=text]{
+    padding: 11px;
+    border: 1px solid #c6cdd3;
+    border-radius: 5px;
+}
+
+.ll-sum-table-filter-field select[name=department],
+.ll-sum-table-filter-field select[name=user] {
+    width: 250px;
+}
+
+.ll-sum-table-filter-field select[name=work_position] {
+    width: 300px;
+}
+
+.ll-sum-table-filter-field label {
+    font-weight: bold;
+}
+
+.chosen-container-single .chosen-single {
+    height: 40px;
+    line-height: 40px;
+    border-radius: 5px;
+}
+
+.chosen-container-single .chosen-single div {
+    top: -4px;
+}
+
+.ll-sum-table-filter .period-block {
+    vertical-align: bottom;
+}
+
+.ll-sum-table-filter .webform-small-button {
+    border-radius: 5px;
+    margin-left: 15px;
+}
+
+.ll-sum-table-filter .webform-small-button-decline,
+.ll-sum-table-filter .webform-small-button-decline:active,
+.ll-sum-table-filter .webform-small-button-decline:focus {
+    background: none !important;
+    color: #aaa;
+}
+
+.department-row label {
+    cursor: pointer;
+}

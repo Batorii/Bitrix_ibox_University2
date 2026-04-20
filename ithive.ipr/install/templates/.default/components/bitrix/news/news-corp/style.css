@@ -1,0 +1,21 @@
+#life-news-comments-block .feed-comments-block {
+    margin-left: 0;
+}
+
+.back-to-list {
+    position: relative;
+    color: #1e68b4;
+    padding-left: 13px;
+}
+
+.back-to-list:before {
+    content: "";
+    display: block;
+    width: 6px;
+    height: 11px;
+    background: url("images/arrow-left.png") no-repeat;
+    position: absolute;
+    top: 50%;
+    left: 0;
+    margin-top: -6px;
+}

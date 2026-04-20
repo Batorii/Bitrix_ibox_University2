@@ -1,0 +1,30 @@
+/* region common */
+div.blog-page-navigation {
+    display: flex;
+    justify-content: center;
+    position: center;
+    bottom: 0;
+}
+div.blog-page-navigation > a,
+div.blog-page-navigation > span {
+    width: 25px;
+    padding: 15px;
+    border-radius: 1000px;
+    text-align: center;
+    text-decoration: none;
+    color: #A5ADB3;
+    font-family: 'Open Sans', sans-serif;
+    font-style: normal;
+    font-weight: 600;
+    font-size: 14px;
+    line-height: 19px;
+}
+span.blog-page-current {
+    background-color: #5BCCEF;
+    color: #FFFFFF !important;
+}
+a.blog-page-previous,
+a.blog-page-next {
+    border: 1px solid #8C9399 !important;
+}
+/* endregion */

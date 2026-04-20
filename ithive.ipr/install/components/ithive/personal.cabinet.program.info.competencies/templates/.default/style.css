@@ -1,0 +1,69 @@
+.os {
+  font-family: "Open Sans", sans-serif !important;
+  font-weight: bold;
+}
+
+.program-competencies-icons-block {
+  display: flex;
+  align-items: center;
+}
+
+.competence-icon-block {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid #d9d9d9;
+  border-radius: 100px;
+  width: 36px;
+  height: 36px;
+  background: #ffffff;
+}
+
+.competence-icon-block.superposition {
+  margin-left: -8px;
+}
+
+.competence-icon-block.others {
+  font-family: "Open Sans";
+  font-size: 12px;
+  font-weight: 700;
+  font-style: normal;
+  line-height: 11px;
+  color: #a7b4b8;
+}
+
+.dash {
+  margin-right: 11px;
+  margin-left: 11px;
+  font-family: "Open Sans";
+  font-size: 12px;
+  font-weight: 700;
+  font-style: normal;
+  line-height: 11px;
+  color: #a7b4b8;
+}
+
+.fa,
+.fa-brands {
+  color: #d8d8d8;
+}
+
+.fa.white-icon,
+.fa-brands.white-icon {
+  color: #ffffff;
+}
+
+.program-competencies-icons-header {
+  display: flex;
+  margin-bottom: 11px;
+  font-family: "Open Sans";
+  font-size: 12px;
+  font-weight: 600;
+  font-style: normal;
+  line-height: 16px;
+}
+
+.program-competencies-header-count {
+  margin-right: 10px;
+  color: #a7b4b8;
+}

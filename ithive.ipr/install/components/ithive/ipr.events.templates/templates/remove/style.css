@@ -1,0 +1,141 @@
+.ui-slider-page .ui-toolbar {
+    padding: 10px 0;
+    max-height: none;
+}
+
+.ui-toolbar .ui-toolbar-title-item {
+    overflow: visible;
+    height: auto;
+    white-space: normal;
+    text-overflow: initial;
+}
+
+.ipr-events-delete {
+    padding: 20px;
+    background-color: #ffffff;
+}
+
+.ipr-events-delete__container {
+    display: grid;
+    gap: 30px;
+}
+
+:Where(.ipr-events-delete) .ui-alert {
+    margin-bottom: 0;
+}
+
+:Where(.ipr-events-delete) .ui-alert-warning {
+    margin-top: 15px;
+}
+
+.ipr-events-delete__title {
+    margin: 0 0 10px;
+    font-size: 18px;
+    line-height: 135%;
+    color: #333333;
+}
+
+.ipr-events-delete__table {
+    width: 100%;
+}
+
+.ipr-events-delete__col {
+    padding: 14px 15px 14px 0;
+    border-top: 1px solid #eef2f4;
+    width: 50%;
+    color: #535c69;
+}
+
+:where(.ipr-events-delete__tbody .ipr-events-delete__row:last-child) .ipr-events-delete__col {
+    border-bottom: 1px solid #eef2f4;
+}
+
+:where(.ipr-events-delete__iprs) .ipr-events-delete__col {
+    width: calc(100% / 3);
+}
+
+.ipr-events-delete__events {
+    padding-top: 10px;
+    border-top: 1px solid #eef2f4;
+}
+
+.ipr-events-delete__links {
+    column-count: auto;
+    column-width: 130px;
+    column-gap: 20px;
+}
+
+.ipr-events-delete__links_hidden {
+    display: none;
+}
+
+.ipr-events-delete__date {
+    display: block;
+    width: max-content;
+}
+
+.ipr-events-delete__date_gray {
+    color: #828b95;
+}
+
+.ipr-events-user {
+    display: grid;
+    grid-template-columns: 32px auto;
+    gap: 0 10px;
+    align-items: center;
+}
+
+.ipr-events-user::before {
+    display: block;
+    overflow: hidden;
+    margin-right: 10px;
+    border-radius: 50%;
+    width: 32px;
+    height: 32px;
+    background-color: var(--ui-icon-service-bg-color);
+    background-image: var(--ui-icon-service-bg-image);
+    background-position: center;
+    background-size: 100% auto;
+    background-repeat: no-repeat;
+    content: "";
+}
+
+.ipr-events-user__link {
+    font-size: 12px;
+    font-weight: 600;
+    line-height: 135%;
+}
+
+.ipr-events-user__position {
+    display: -webkit-box;
+    -webkit-line-clamp: 1;
+    line-clamp: 1;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+    margin: 0;
+    font-size: 12px;
+    line-height: 135%;
+    color: #838383;
+}
+
+.ipr-events-delete__status {
+    margin: 0;
+    line-height: 140%;
+    color: #979797;
+}
+
+.ipr-events-delete__status_work {
+    color: #61c4f1;
+}
+
+.ipr-events-delete__status_new {
+    color: #979797;
+}
+
+.ipr-events-delete__status_sogl {
+    color: #feab29;
+}
+
+.ipr-events-delete__status_finished {
+    color: #249e17;
+}

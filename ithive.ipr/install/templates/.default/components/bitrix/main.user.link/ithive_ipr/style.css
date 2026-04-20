@@ -1,0 +1,81 @@
+.bx-ipr-user-info-thumbnail img
+{
+	border: 1px solid #E0E0E0;
+}
+
+.bx-ipr-user-info-anchor {
+	white-space: nowrap;
+	cursor: pointer;
+}
+
+.bx-ipr-user-info-anchor-nolink {
+	white-space: nowrap;
+}
+
+table.bx-ipr-user-info-anchor td.bx-ipr-user-info-anchor-cell, table.bx-ipr-user-info-anchor-nolink td.bx-ipr-user-info-anchor-cell {
+	padding: 0px 2px;
+	border: 0px !important;
+	background-color: transparent !important;
+}
+
+.bx-ipr-user-info-data  .bx-ipr-user-info-data-separator{
+	background-color: #E0E0E0;
+	width: 218px;
+	height: 1px!important;
+	margin-top: 5px;
+	margin-bottom: 2px;
+	padding: 0px!important;
+	font-size: 0px!important;
+}
+
+.bx-ipr-user-info-online, .bx-ipr-user-info-offline {
+	height: 11px;
+	width: 11px;
+	display: block;
+}
+
+.bx-ipr-user-info-online {
+	background-image: url(/bitrix/components/bitrix/main.user.link/templates/.default/images/icon_online_small.gif);
+	background-repeat: no-repeat;
+	background-position: 0 0px;
+}
+
+.bx-ipr-user-info-online-cell { margin-top: 5px; }
+.bx-ipr-user-info-name { display: block; zoom: 1;
+
+	font-family: PT Sans;
+	font-style: normal;
+	font-weight: bold;
+	font-size: 16px;
+	line-height: 21px;
+
+}
+
+.ipr-username-name {
+	padding-left: 19px !important;
+}
+
+.user-link-work-position {
+	font-family: "Open Sans";
+	font-style: normal;
+	font-weight: normal;
+	font-size: 14px;
+	line-height: 18px;
+	color: #838383;
+}
+.bx-ipr-user-info-thumbnail img {
+	border: 1px solid #E0E0E0;
+	-webkit-border-radius: 50px;
+	-moz-border-radius: 50px;
+	border-radius: 50px;
+}
+
+@media (max-width: 1770px) {
+	.bx-ipr-user-info-name,
+	.user-link-work-position{
+		width: 130px;
+		white-space: nowrap;
+		overflow: hidden;
+		text-overflow: ellipsis;
+	}
+}

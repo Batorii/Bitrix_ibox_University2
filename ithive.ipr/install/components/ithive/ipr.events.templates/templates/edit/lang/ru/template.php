@@ -1,0 +1,23 @@
+<?php
+$MESS["IPR_EVENTS_EDIT_TITLE"] = "Редактирование мероприятия";
+$MESS["IPR_EVENTS_EDIT_TITLE_ADD"] = "Добавление мероприятия";
+$MESS["IPR_EVENTS_EDIT_ACTIVE"] = "Активность";
+$MESS["IPR_EVENTS_EDIT_ACTIVE_HINT"] = "Деактивированные мероприятия не выводятся для всех пользователей и используются для обработки предложений от пользователей на пополнение справочника мероприятий, поэтому они выводятся в отдельном списке &quot;Предложения&quot;.";
+$MESS["IPR_EVENTS_EDIT_NAME"] = "Название";
+$MESS["IPR_EVENTS_EDIT_DESCRIPTION"] = "Описание";
+$MESS["IPR_EVENTS_EDIT_DATE"] = "Дата проведения";
+$MESS["IPR_EVENTS_EDIT_DATE_ADD"] = "Добавить";
+$MESS["IPR_EVENTS_EDIT_DATE_HINT"] = "Даты проведения &mdash; это события, которые сохраняются в календарях. Связь с конкретным календарем хранится в категории (она же &mdash; раздел соответствующего инфоблока &quot;Мероприятия&quot;). Прошедшие по дате события отображаются серыми.";
+$MESS["IPR_EVENTS_EDIT_DATE_REMOVE"] = "Уверены что хотите удалить соответствующее событие календаря?";
+$MESS["IPR_EVENTS_EDIT_DATE_REMOVE_OK"] = "Удалить";
+$MESS["IPR_EVENTS_EDIT_DATE_REMOVE_CANCEL"] = "Отмена";
+$MESS["IPR_EVENTS_EDIT_DURATION"] = "Продолжительность (мин.)";
+$MESS["IPR_EVENTS_EDIT_REMIND"] = "Напоминание";
+$MESS["IPR_EVENTS_EDIT_HOST"] = "Организатор";
+$MESS["IPR_EVENTS_EDIT_PLACE"] = "Место проведения";
+$MESS["IPR_EVENTS_EDIT_SECTION"] = "Категория";
+$MESS["IPR_EVENTS_EDIT_LINK"] = "Ссылка";
+$MESS["IPR_EVENTS_EDIT_PRICE"] = "Стоимость мероприятия (руб.)";
+$MESS["IPR_EVENTS_EDIT_CREATED"] = "Кто создал";
+$MESS["IPR_EVENTS_EDIT_SAVE"] = "Сохранить";
+$MESS["IPR_EVENTS_EDIT_CANCEL"] = "Отмена";

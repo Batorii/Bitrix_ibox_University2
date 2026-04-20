@@ -1,0 +1,93 @@
+/* region Common */
+
+#workarea-content {
+    height: calc(100% + 50px);
+}
+
+.ipr_position_detail_edit {
+    margin: 0 0 50px 0;
+}
+
+.ipr_block__right {
+    min-width: 400px;
+}
+
+@media (min-width: 800px) {
+    .ipr_block {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 40px;
+    }
+}
+
+.label_title {
+    font-family: Open Sans, sans-serif;
+    font-style: normal;
+    font-weight: normal;
+    font-size: 13px;
+    line-height: 18px;
+    color: #A5ADB3;
+    margin-bottom: 3px;
+}
+
+.ipr_tag_selector {
+    width: 100%;
+}
+
+.ipr_textarea {
+    min-width: 100%;
+    max-width: 100%;
+}
+
+.ui-ctl-textarea textarea.ui-ctl-element {
+    min-height: 40px;
+    min-width: 100%;
+    max-width: 100%;
+}
+
+.adm-fileinput-wrapper-single .adm-fileinput-area {
+    width: 320px;
+    min-width: 200px;
+}
+
+.border_color_red {
+    border-color: red;
+}
+
+.buttons_container {
+    padding: 20px;
+}
+
+.ipr-footer-fixed {
+    padding: 0 !important;
+}
+
+.error_list {
+    padding: 20px;
+    background-color: #FFE8E8;
+    font-weight: 600;
+    color: #FF3434;
+}
+
+.error_field {
+    border: 1px solid red;
+    border-radius: 4px;
+}
+
+.display_none {
+    display: none;
+}
+.ipr_edit_tip__icon {
+    position: relative;
+    transform: translateY(-1px);
+}
+.ipr_edit_hint {
+
+}
+.ipr_position_edit_title {
+    display: flex;
+    align-items: center;
+    gap: 3px;
+    margin-bottom: 0;
+}
+/* endregion */

@@ -1,0 +1,69 @@
+.ui-slider-page .ui-toolbar {
+    padding: 10px 0;
+    max-height: none;
+}
+
+.ui-slider-page .ui-button-panel {
+    padding: 20px 40px;
+}
+
+.ui-toolbar .ui-toolbar-title-item {
+    overflow: visible;
+    height: auto;
+    white-space: normal;
+    text-overflow: initial;
+}
+
+.ipr-events-view {
+    box-sizing: border-box;
+    padding: 20px;
+    background-color: #ffffff;
+}
+
+.ipr-events-view * {
+    box-sizing: border-box;
+}
+
+.ipr-events-view__container {
+    display: grid;
+    gap: 10px 0;
+}
+
+.ipr-events-view__row {
+    display: grid;
+    grid-template-columns: 23.6% 76.4%;
+    gap: 0 10px;
+}
+
+.ipr-events-view__col {
+    margin: 0;
+    line-height: 140%;
+    color: #333333;
+}
+
+.ipr-events-view__col_middle {
+    align-content: center;
+}
+
+.ipr-events-view__date {
+    display: block;
+    width: max-content;
+}
+
+.ipr-events-view__links {
+    column-count: auto;
+    column-width: 104px;
+    column-gap: 20px;
+}
+
+.ipr-events-view__links_large {
+    column-width: 109px;
+}
+
+.ipr-events-view__links_hidden {
+    display: none;
+}
+
+.ipr-events-view__date_gray {
+    color: #828b95;
+}

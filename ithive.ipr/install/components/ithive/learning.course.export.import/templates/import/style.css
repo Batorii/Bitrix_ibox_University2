@@ -1,0 +1,226 @@
+:root {
+    --ithive-import-bcolor: #eef2f4;
+    --ithive-import-tcolor: #828b95;
+    --ithive-import-chekColor: #2066b0;
+}
+
+.ui-page-slider-wrapper.ui-page-slider-padding {
+    display: grid;
+}
+
+.ui-slider-page * {
+    box-sizing: border-box;
+}
+
+.ithive-course-import {
+    display: grid;
+    gap: 10px;
+    padding: 20px;
+    height: calc(100% - 60px);
+}
+
+.ithive-course-import-form {
+    display: grid;
+    align-items: center;
+}
+
+/* step 1 */
+.ithive-course-import-form--1 {
+    margin: auto;
+}
+
+.ithive-course-import-block::before {
+    display: block;
+    margin: 0 auto;
+    width: 100px;
+    height: 100px;
+    background: url("img/icon.svg") center/contain no-repeat;
+    content: "";
+}
+
+.ithive-course-import-block-title {
+    margin: 30px 0;
+    font-size: 36px;
+    font-weight: 300;
+    line-height: 120%;
+    text-align: center;
+    color: var(--ithive-import-tcolor);
+}
+
+.ithive-course-import-label {
+    margin: 0 auto;
+    width: max-content;
+}
+
+.ithive-course-import-file {
+    width: 0;
+    height: 0;
+    font-size: 0;
+}
+/* end step 1 */
+
+/* step 3 */
+.ithive-course-import-form--3 {
+    display: block;
+    margin: 0;
+}
+
+.ithive-course-import-form-row {
+    margin-bottom: 10px;
+}
+
+.ithive-course-import-form-label {
+    display: block;
+    margin-bottom: 5px;
+    padding: 0;
+    line-height: 140%;
+    color: #a5adb3;
+}
+
+.ithive-course-import-form-textbox {
+    display: grid;
+    grid-template-columns: auto 18px;
+    gap: 10px;
+    justify-content: inherit;
+}
+
+.ithive-course-import-form-setLinked {
+    display: grid;
+    align-items: center;
+    height: 100%;
+    cursor: pointer;
+}
+
+.ithive-course-import-form-setLinked::before {
+    display: block;
+    width: 18px;
+    height: 10px;
+    background: #ccd3dd;
+    clip-path: path("M1.71 5C1.71 3.461 2.961 2.21 4.5 2.21H8.1V0.5H4.5C2.016 0.5 0 2.516 0 5C0 7.484 2.016 9.5 4.5 9.5H8.1V7.79H4.5C2.961 7.79 1.71 6.539 1.71 5ZM5.4 5.9H12.6V4.1H5.4V5.9ZM13.5 0.5H9.9V2.21H13.5C15.039 2.21 16.29 3.461 16.29 5C16.29 6.539 15.039 7.79 13.5 7.79H9.9V9.5H13.5C15.984 9.5 18 7.484 18 5C18 2.516 15.984 0.5 13.5 0.5Z");
+    content: "";
+}
+
+.ithive-course-import-form-setLinked.active::before {
+    height: 18px;
+    clip-path: path("M13.5 4.49999H9.9V6.20999H13.5C15.039 6.20999 16.29 7.46099 16.29 8.99999C16.29 10.287 15.408 11.367 14.211 11.682L15.525 12.996C16.992 12.249 18 10.755 18 8.99999C18 6.51599 15.984 4.49999 13.5 4.49999ZM12.6 8.09999H10.629L12.429 9.89999H12.6V8.09999ZM0 2.04299L2.799 4.84199C1.97207 5.17846 1.26416 5.7537 0.765618 6.49429C0.26708 7.23488 0.000532643 8.10723 0 8.99999C0 11.484 2.016 13.5 4.5 13.5H8.1V11.79H4.5C2.961 11.79 1.71 10.539 1.71 8.99999C1.71 7.56899 2.799 6.38999 4.194 6.23699L6.057 8.09999H5.4V9.89999H7.857L9.9 11.943V13.5H11.457L15.066 17.1L16.2 15.966L1.143 0.899994L0 2.04299");
+}
+
+.ithive-course-import-form-hint {
+    width: auto;
+    height: auto;
+    line-height: 140%;
+}
+
+:where(.ithive-course-import-form-hint) .ui-hint-icon {
+    margin: 0;
+    width: 14px;
+    height: 14px;
+    vertical-align: middle;
+}
+
+.ithive-course-import-form-input {
+    border-color: var(--ithive-import-bcolor);
+}
+
+.ithive-course-import-table {
+    margin-top: 20px;
+    margin-bottom: auto;
+    border: 1px solid var(--ithive-import-bcolor);
+    border-radius: 4px;
+    width: 100%;
+}
+
+.ithive-course-import-column {
+    padding: 8px 10px;
+    border-bottom: 1px solid var(--ithive-import-bcolor);
+    width: 62.5%;
+    font-size: 14px;
+    line-height: 140%;
+    vertical-align: top;
+    color: #525c69;
+}
+
+:where(.ithive-course-import-row:last-child) .ithive-course-import-column {
+    border: none;
+}
+
+.ithive-course-import-column-name {
+    padding-right: 20px;
+    width: 37.5%;
+    color: var(--ithive-import-tcolor);
+}
+
+.ithive-course-import-form-checkbox {
+    margin: 20px 0 0;
+    padding: 0;
+    width: max-content;
+    min-height: auto;
+    cursor: pointer;
+}
+
+.ithive-course-import-form-checkbox input.ui-ctl-element {
+    width: 0;
+    height: 0;
+    opacity: 0;
+}
+
+.ithive-course-import-form-text {
+    display: grid;
+    grid-template-columns: repeat(3, max-content);
+    gap: 4px;
+    align-items: center;
+    color: #525c69;
+}
+
+.ithive-course-import-form-text::before {
+    box-sizing: border-box;
+    margin-right: 4px;
+    border: 1px solid #c2c8ce;
+    border-radius: 2px;
+    width: 14px;
+    height: 14px;
+    content: "";
+}
+
+.ithive-course-import-form-checkbox input:checked ~ .ithive-course-import-form-text::before {
+    border-color: var(--ithive-import-chekColor);
+    background: var(--ithive-import-chekColor) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='9' height='8' viewBox='0 0 9 8' fill='none'%3E%3Cpath fill-rule='evenodd' clip-rule='evenodd' d='M6.93627 0.985645C7.07558 0.84755 7.26364 0.769831 7.45979 0.76929C7.65595 0.768749 7.84444 0.845429 7.98451 0.982753C8.12458 1.12008 8.20498 1.30701 8.20832 1.50314C8.21166 1.69927 8.13768 1.88883 8.00237 2.03085L4.02861 6.99805C3.96031 7.07161 3.87789 7.13065 3.78625 7.17162C3.69462 7.2126 3.59567 7.23468 3.49531 7.23653C3.39495 7.23839 3.29525 7.21999 3.20216 7.18244C3.10907 7.14488 3.02452 7.08894 2.95354 7.01796L0.320626 4.38405C0.247276 4.3157 0.188443 4.23328 0.147639 4.1417C0.106834 4.05012 0.0848927 3.95126 0.083124 3.85102C0.0813553 3.75077 0.0997956 3.6512 0.137344 3.55824C0.174893 3.46528 0.230781 3.38083 0.301675 3.30994C0.372568 3.23905 0.457014 3.18316 0.549976 3.14561C0.642937 3.10806 0.74251 3.08962 0.842752 3.09139C0.942995 3.09316 1.04185 3.1151 1.13343 3.1559C1.22501 3.19671 1.30744 3.25554 1.37578 3.32889L3.46022 5.41233L6.91735 1.00754C6.92352 0.999833 6.93017 0.992519 6.93726 0.985645H6.93627Z' fill='white'/%3E%3C/svg%3E") center/9px no-repeat;
+}
+/* end step 3 */
+
+.ithive-course-import-process {
+    align-content: center;
+}
+
+.ui-progressbar-column .ui-progressbar-text-before {
+    padding-bottom: 30px;
+    font-size: 36px;
+    font-weight: 300;
+    line-height: 120%;
+    color: var(--ithive-import-tcolor);
+}
+
+.ui-progressbar-column .ui-progressbar-track {
+    margin: 0 0 8px;
+}
+
+:where(.ithive-course-import-process) .ui-progressbar-track {
+    max-width: calc(100% - 68 * 2px);
+}
+
+.ui-progressbar-column .ui-progressbar-text-after {
+    font-size: 12px;
+    line-height: 135%;
+    color: #535c69;
+}
+
+:where(.ithive-course-import) ~ #ui-button-panel .ui-button-panel {
+    padding: 20px;
+    text-align: left;
+}
+
+/* alert */
+.ithive-course-import .ui-alert {
+    margin-bottom: 20px;
+}
+/* end alert */

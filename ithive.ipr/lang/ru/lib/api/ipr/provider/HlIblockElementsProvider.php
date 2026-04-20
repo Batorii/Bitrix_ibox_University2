@@ -1,0 +1,3 @@
+<?php
+$MESS["INTRANET_ENTITY_SELECTOR_DEPARTMENTS_TAB_TITLE"] = "Элементы";
+?>

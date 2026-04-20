@@ -1,0 +1,40 @@
+.task-form{
+     padding:8px 24px 24px 24px;
+ }
+div.task-additional-block{
+    margin:0;
+}
+.task-additional-alt{
+    margin-top:16px;
+    padding:18px 8px;
+    background:#FFDCA4;
+    font-size:16px;
+    color:#4D515C;
+}
+div.task-options{
+    padding:0;
+    margin:0;
+}
+div.task-options-item{
+    margin:0;
+    padding:9px 0;
+}
+.task-openable-block.task-options{
+    padding:9px 18px;
+    background:#F1F7FA;
+}
+div.task-options-item:last-child{
+    border-bottom:none;
+}
+div.task-options-item-open-inner a{
+    font-size:16px;
+    color:#893C1B;
+    text-decoration:none;
+}
+div.task-additional-alt-promo{
+    overflow:visible;
+    padding-left:26px;
+}
+div.task-additional-alt-more{
+    padding-right:10px;
+}

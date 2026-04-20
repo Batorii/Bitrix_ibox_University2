@@ -1,0 +1,83 @@
+/* region Common */
+.ithive__learning_test_list__mobile {
+    margin: 0 0 25px 0;
+}
+.ithive__learning_test_list__mobile > .container {
+    font-family: 'Open Sans', sans-serif;
+    font-style: normal;
+    color: #333333;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 15px;
+    background-color: #E5EBED;
+    margin: 0 0 15px 0;
+}
+.ithive__learning_test_list__mobile > .container.white {
+    background-color: #FFFFFF;
+    border: 1px solid #CED8D7;
+}
+.ithive__learning_test_list__mobile > .container > .title {
+    font-weight: 600;
+    font-size: 16px;
+    line-height: 24px;
+    margin: 0 0 15px 0;
+    word-break: break-word;
+}
+.ithive__learning_test_list__mobile > .container > .notification {
+    font-weight: 600;
+    font-size: 12px;
+    line-height: 16px;
+    color: #FF3434;
+}
+.ithive__learning_test_list__mobile > .container > .description {
+    font-style: italic;
+    font-weight: 400;
+    font-size: 12px;
+    line-height: 16px;
+}
+.ithive__learning_test_list__mobile > .container > table {
+    display: flex;
+    flex-wrap: nowrap;
+    font-size: 12px;
+    line-height: 16px;
+    border-spacing: 0 15px;
+}
+.ithive__learning_test_list__mobile > .container > table > tbody > tr {
+    vertical-align: baseline;
+}
+.ithive__learning_test_list__mobile > .container > table > tbody > tr > td:nth-child(1) {
+    font-weight: 600;
+    width: 50%;
+}
+.ithive__learning_test_list__mobile > .container > table > tbody > tr > td:nth-child(2) {
+    font-weight: 400;
+    width: 50%;
+}
+.ithive__learning_test_list__mobile > .container > form > input[type=submit] {
+    padding: 10px 30px;
+    border-radius: 4px;
+    background-color: #5BCCEF;
+    color: #FFFFFF;
+    text-transform: uppercase;
+    font-family: 'Roboto', system-ui;
+    font-style: normal;
+    font-weight: 700;
+    font-size: 14px;
+    line-height: 16px;
+}
+.ithive__learning_test_list__mobile > .container > form > input[type=submit]:hover,
+.ithive__learning_test_list__mobile > .container > form > input[type=submit]:active {
+    background-color: #8bdbf4;
+}
+.ithive__learning_test_list__mobile > .container.white > form > input[type=submit] {
+    background-color: #FFFFFF;
+    color: #6D6D6D;
+    border: 1px solid #6D6D6D;
+}
+.ithive__learning_test_list__mobile > .container.white > form > input[type=submit]:hover,
+.ithive__learning_test_list__mobile > .container.white > form > input[type=submit]:active {
+    background-color: #f5f5f5;
+}
+/* endregion */

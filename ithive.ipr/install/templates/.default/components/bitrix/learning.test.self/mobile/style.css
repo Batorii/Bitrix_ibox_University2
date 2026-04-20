@@ -1,0 +1,156 @@
+/* region Common */
+div.ithive__learning_test_self__mobile {
+    font-family: 'Open Sans', system-ui;
+    font-style: normal;
+    font-weight: 400;
+    font-size: 12px;
+    color: #1E1D1D;
+    margin: 0 0 100px 0;
+}
+div.ithive__learning_test_self__mobile > div.question > form > label > input[type=radio] {
+    width: 18px;
+    height: 18px;
+    margin: 3px 3px 0 3px;
+}
+div.ithive__learning_test_self__mobile > div.question > form > label > input[type=checkbox] {
+    width: 18px;
+    height: 18px;
+    margin: 3px 3px 0 3px;
+}
+div.navigation > div.next {
+    margin: 0;
+}
+/* endregion */
+/* region Questions toolbar */
+div.ithive__learning_test_self__mobile > div.title {
+    text-align: center;
+    font-size: 16px;
+}
+div.ithive__learning_test_self__mobile > div.questions {
+    display: flex;
+    margin: 10px 0 15px 0;
+}
+div.ithive__learning_test_self__mobile > div.questions > div.question_icon {
+    border-radius: 4px;
+    padding: 6px 6px;
+    margin: 0 10px 0 0;
+    border: 1px solid #E9E9E9;
+    background-color: #F5F7F9;
+    color: #818B9A;
+    font-weight: 600;
+    font-size: 14px;
+}
+div.ithive__learning_test_self__mobile > div.questions > div.question_icon_selected {
+    border-radius: 4px;
+    padding: 6px 6px;
+    margin: 0 10px 0 0;
+    border: 1px solid #5BCCEF;
+    background-color: #5BCCEF;
+    color: #FFFFFF;
+    font-weight: 600;
+    font-size: 14px;
+}
+/* endregion */
+/* region Question */
+div.ithive__learning_test_self__mobile > div.question > div.title {
+    font-size: 12px;
+    font-weight: 600;
+    margin: 10px 0 0 0;
+}
+div.ithive__learning_test_self__mobile > div.question > form > span.answer {
+    position: absolute;
+    margin: 4px 0 0 4px;
+}
+div.ithive__learning_test_self__mobile > div.question > div.description {
+    font-weight: 400;
+    margin: 10px 0 0 0;
+}
+div.ithive__learning_test_self__mobile > div.question > div.picture {
+    width: 100%;
+    height: 200px;
+    background-color: #E5EBED;
+    background-image: url("data:image/svg+xml;charset=UTF-8,%3csvg width='368' height='210' viewBox='0 0 368 210' fill='none' xmlns='http://www.w3.org/2000/svg'%3e%3cpath d='M0 10C0 4.47715 4.47715 0 10 0H357.25C362.773 0 367.25 4.47715 367.25 10V210H0V10Z' fill='%23E5EBED'/%3e%3cpath d='M174.25 101.25C174.25 100.753 174.448 100.276 174.799 99.9242C175.151 99.5725 175.628 99.375 176.125 99.375H194.875C195.372 99.375 195.849 99.5725 196.201 99.9242C196.552 100.276 196.75 100.753 196.75 101.25C196.75 101.747 196.552 102.224 196.201 102.576C195.849 102.927 195.372 103.125 194.875 103.125H176.125C175.628 103.125 175.151 102.927 174.799 102.576C174.448 102.224 174.25 101.747 174.25 101.25ZM176.125 110.625H194.875C195.372 110.625 195.849 110.427 196.201 110.076C196.552 109.724 196.75 109.247 196.75 108.75C196.75 108.253 196.552 107.776 196.201 107.424C195.849 107.073 195.372 106.875 194.875 106.875H176.125C175.628 106.875 175.151 107.073 174.799 107.424C174.448 107.776 174.25 108.253 174.25 108.75C174.25 109.247 174.448 109.724 174.799 110.076C175.151 110.427 175.628 110.625 176.125 110.625ZM208 90V118.125C207.994 119.615 207.399 121.042 206.346 122.096C205.292 123.149 203.865 123.744 202.375 123.75H161.125C159.637 123.75 158.21 123.161 157.156 122.111C156.102 121.061 155.506 119.636 155.5 118.148V95.625C155.5 95.1277 155.698 94.6508 156.049 94.2992C156.401 93.9475 156.878 93.75 157.375 93.75C157.872 93.75 158.349 93.9475 158.701 94.2992C159.052 94.6508 159.25 95.1277 159.25 95.625V118.125C159.25 118.622 159.448 119.099 159.799 119.451C160.151 119.802 160.628 120 161.125 120C161.622 120 162.099 119.802 162.451 119.451C162.802 119.099 163 118.622 163 118.125V90C163 89.0054 163.395 88.0516 164.098 87.3483C164.802 86.6451 165.755 86.25 166.75 86.25H204.25C205.245 86.25 206.198 86.6451 206.902 87.3483C207.605 88.0516 208 89.0054 208 90ZM204.25 90H166.75V118.125C166.75 118.764 166.639 119.399 166.422 120H202.375C202.872 120 203.349 119.802 203.701 119.451C204.052 119.099 204.25 118.622 204.25 118.125V90Z' fill='%23ACB1B7'/%3e%3c/svg%3e");
+    background-repeat: no-repeat;
+    background-position: center;
+    border-radius: 10px;
+    margin: 10px 0 0 0;
+}
+div.ithive__learning_test_self__mobile > div.question > div.wrong_answer {
+    margin: 10px 0 0 0;
+    color: #FF0000;
+}
+
+div.ithive__learning_test_self__mobile > div.question > div.choice_text {
+    margin: 10px 0 10px 0;
+}
+/* endregion */
+/* region Buttons */
+div.ithive__learning_test_self__mobile > div.question > form > div.buttons {
+    display: flex;
+    flex-wrap: wrap;
+    margin: 20px 0 0 0;
+}
+div.ithive__learning_test_self__mobile > div.question > form > div.buttons > input {
+    padding: 10px 30px;
+	display: flex;
+	flex-direction: row;
+	justify-content: center;
+	align-items: flex-start;
+    font-family: 'Roboto', system-ui;
+	font-style: normal;
+	font-weight: 600;
+	font-size: 14px;
+	line-height: 16px;
+	text-transform: uppercase;
+    margin: 10px 10px 0 0;
+	float: left;
+    border-radius: 4px;
+}
+div.ithive__learning_test_self__mobile > div.question > form > div.buttons > input.submit {
+	background-color: #5BCCEF;
+	color: #FFFFFF;
+	border: 1px solid #5BCCEF;
+}
+div.ithive__learning_test_self__mobile > div.question > form > div.buttons > input.submit:hover,
+div.ithive__learning_test_self__mobile > div.question > form > div.buttons > input.submit:active,
+div.ithive__learning_test_self__mobile > div.question > form > div.buttons > input.submit:disabled {
+    background-color: #b9e9f8;
+    border: 1px solid #b9e9f8;
+}
+div.ithive__learning_test_self__mobile > div.question > form > div.buttons > input.next,
+div.ithive__learning_test_self__mobile > div.question > form > div.buttons > input.back {
+	background-color: rgba(0,0,0,0);
+	color: #525C68;
+	border: 1px solid #525C68;
+}
+div.ithive__learning_test_self__mobile > div.question > form > div.buttons > input.next:hover,
+div.ithive__learning_test_self__mobile > div.question > form > div.buttons > input.next:active,
+div.ithive__learning_test_self__mobile > div.question > form > div.buttons > input.back:hover,
+div.ithive__learning_test_self__mobile > div.question > form > div.buttons > input.back:active {
+    background-color: #525C68;
+	color: #FFFFFF;
+	border: 1px solid #525C68;
+}
+/* endregion */
+/* region Correct & Incorrect answers */
+div.ithive__learning_test_self__mobile > div.question > form > label.correct::before {
+    content: url("data:image/svg+xml;charset=UTF-8,%3csvg width='18' height='18' viewBox='0 0 18 18' fill='none' xmlns='http://www.w3.org/2000/svg'%3e%3cg clip-path='url(%23clip0_6545_10787)'%3e%3cpath d='M7.74 10.62L5.7825 8.6625C5.6175 8.4975 5.4114 8.4189 5.1642 8.4267C4.9164 8.4339 4.71 8.52 4.545 8.685C4.38 8.85 4.2975 9.06 4.2975 9.315C4.2975 9.57 4.38 9.78 4.545 9.945L7.11 12.51C7.275 12.675 7.485 12.7575 7.74 12.7575C7.995 12.7575 8.205 12.675 8.37 12.51L13.4775 7.4025C13.6425 7.2375 13.7214 7.0311 13.7142 6.7833C13.7064 6.5361 13.62 6.33 13.455 6.165C13.29 6 13.08 5.9175 12.825 5.9175C12.57 5.9175 12.36 6 12.195 6.165L7.74 10.62ZM9 18C7.755 18 6.585 17.7636 5.49 17.2908C4.395 16.8186 3.4425 16.1775 2.6325 15.3675C1.8225 14.5575 1.1814 13.605 0.7092 12.51C0.2364 11.415 0 10.245 0 9C0 7.755 0.2364 6.585 0.7092 5.49C1.1814 4.395 1.8225 3.4425 2.6325 2.6325C3.4425 1.8225 4.395 1.1811 5.49 0.7083C6.585 0.2361 7.755 0 9 0C10.245 0 11.415 0.2361 12.51 0.7083C13.605 1.1811 14.5575 1.8225 15.3675 2.6325C16.1775 3.4425 16.8186 4.395 17.2908 5.49C17.7636 6.585 18 7.755 18 9C18 10.245 17.7636 11.415 17.2908 12.51C16.8186 13.605 16.1775 14.5575 15.3675 15.3675C14.5575 16.1775 13.605 16.8186 12.51 17.2908C11.415 17.7636 10.245 18 9 18ZM9 16.2C10.995 16.2 12.6939 15.4989 14.0967 14.0967C15.4989 12.6939 16.2 10.995 16.2 9C16.2 7.005 15.4989 5.3061 14.0967 3.9033C12.6939 2.5011 10.995 1.8 9 1.8C7.005 1.8 5.3064 2.5011 3.9042 3.9033C2.5014 5.3061 1.8 7.005 1.8 9C1.8 10.995 2.5014 12.6939 3.9042 14.0967C5.3064 15.4989 7.005 16.2 9 16.2Z' fill='%239DCF00'/%3e%3c/g%3e%3cdefs%3e%3cclipPath id='clip0_6545_10787'%3e%3crect width='18' height='18' fill='white'/%3e%3c/clipPath%3e%3c/defs%3e%3c/svg%3e ");
+}
+div.ithive__learning_test_self__mobile > div.question > form > label.incorrect::before {
+    content: url("data:image/svg+xml;charset=UTF-8,%3csvg width='18' height='18' viewBox='0 0 18 18' fill='none' xmlns='http://www.w3.org/2000/svg'%3e%3cpath d='M12.551 6.80857C12.6296 6.73529 12.693 6.64725 12.7376 6.54948C12.7822 6.4517 12.807 6.3461 12.8108 6.23871C12.8146 6.13132 12.7971 6.02424 12.7595 5.92358C12.7219 5.82293 12.6648 5.73067 12.5915 5.65207C12.5183 5.57348 12.4302 5.51008 12.3324 5.46551C12.2347 5.42094 12.1291 5.39606 12.0217 5.3923C11.9143 5.38854 11.8072 5.40597 11.7065 5.44359C11.6059 5.48122 11.5136 5.53829 11.435 5.61157L9.04103 7.84357L6.80903 5.44875C6.65968 5.29579 6.4564 5.20736 6.24268 5.20237C6.02896 5.19739 5.82177 5.27625 5.66546 5.42209C5.50915 5.56792 5.41612 5.76914 5.40629 5.9827C5.39645 6.19625 5.4706 6.40517 5.61285 6.56475L7.84485 8.95875L5.45003 11.1908C5.36866 11.2633 5.3026 11.3514 5.25574 11.4498C5.20887 11.5482 5.18215 11.655 5.17714 11.7639C5.17212 11.8728 5.18892 11.9816 5.22654 12.0839C5.26416 12.1862 5.32184 12.28 5.39621 12.3597C5.47057 12.4394 5.56011 12.5034 5.65957 12.548C5.75903 12.5926 5.8664 12.6169 5.97538 12.6195C6.08435 12.622 6.19274 12.6028 6.29417 12.5628C6.3956 12.5229 6.48803 12.4631 6.56603 12.3869L8.96003 10.1558L11.192 12.5498C11.2641 12.6326 11.3521 12.7001 11.4508 12.7483C11.5495 12.7964 11.6569 12.8242 11.7666 12.8299C11.8763 12.8357 11.986 12.8193 12.0892 12.7817C12.1924 12.7442 12.287 12.6862 12.3673 12.6113C12.4477 12.5364 12.5121 12.4461 12.5568 12.3458C12.6015 12.2455 12.6255 12.1372 12.6275 12.0274C12.6294 11.9176 12.6092 11.8085 12.5681 11.7066C12.527 11.6048 12.4658 11.5123 12.3882 11.4346L10.157 9.04057L12.551 6.80857Z' fill='%23E92F2A'/%3e%3cpath fill-rule='evenodd' clip-rule='evenodd' d='M0 9C0 4.02955 4.02955 0 9 0C13.9705 0 18 4.02955 18 9C18 13.9705 13.9705 18 9 18C4.02955 18 0 13.9705 0 9ZM9 16.3636C8.03299 16.3636 7.07546 16.1732 6.18206 15.8031C5.28866 15.4331 4.4769 14.8907 3.79312 14.2069C3.10935 13.5231 2.56694 12.7113 2.19689 11.8179C1.82683 10.9245 1.63636 9.96701 1.63636 9C1.63636 8.03299 1.82683 7.07546 2.19689 6.18206C2.56694 5.28866 3.10935 4.4769 3.79312 3.79312C4.4769 3.10935 5.28866 2.56694 6.18206 2.19689C7.07546 1.82683 8.03299 1.63636 9 1.63636C10.953 1.63636 12.8259 2.41217 14.2069 3.79312C15.5878 5.17407 16.3636 7.04704 16.3636 9C16.3636 10.953 15.5878 12.8259 14.2069 14.2069C12.8259 15.5878 10.953 16.3636 9 16.3636Z' fill='%23E92F2A'/%3e%3c/svg%3e ");
+}
+div.ithive__learning_test_self__mobile > div.question > form > div.sorting > select.correct,
+div.ithive__learning_test_self__mobile > div.question > form > div.ratio > div.item > select.correct {
+    border: 1px solid #9DCF00;
+}
+div.ithive__learning_test_self__mobile > div.question > form > div.ratio > div.item > div.correct {
+    border-right: 2px solid #9DCF00;
+}
+div.ithive__learning_test_self__mobile > div.question > form > div.sorting > select.incorrect,
+div.ithive__learning_test_self__mobile > div.question > form > div.ratio > div.item > select.incorrect {
+    border: 1px solid #E92F2A;
+}
+div.ithive__learning_test_self__mobile > div.question > form > div.ratio > div.item > div.incorrect {
+    border-right: 2px solid #E92F2A;
+}
+/* endregion */

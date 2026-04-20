@@ -1,0 +1,88 @@
+:root {
+    --ithive-export-bcolor: #eef2f4;
+    --ithive-export-tcolor: #828b95;
+}
+
+.ui-page-slider-wrapper.ui-page-slider-padding {
+    display: grid;
+}
+
+.ui-slider-page * {
+    box-sizing: border-box;
+}
+
+.ithive-course-export {
+    display: grid;
+    gap: 10px;
+    padding: 20px;
+    height: calc(100% - 60px);
+}
+
+:where(.ithive-course-export) .ui-alert-message {
+    line-height: 140%;
+}
+
+.ithive-course-export a {
+    color: #2066b0;
+}
+
+.ithive-course-export-table {
+    margin-bottom: auto;
+    border: 1px solid var(--ithive-export-bcolor);
+    border-radius: 4px;
+}
+
+.ithive-course-export-column {
+    padding: 8px 10px;
+    border-bottom: 1px solid var(--ithive-export-bcolor);
+    width: 62.5%;
+    font-size: 14px;
+    line-height: 140%;
+    vertical-align: top;
+    color: #525c69;
+}
+
+:where(.ithive-course-export-row:last-child) .ithive-course-export-column {
+    border: none;
+}
+
+.ithive-course-export-column-name {
+    padding-right: 20px;
+    width: 37.5%;
+    color: var(--ithive-export-tcolor);
+}
+
+.ithive-course-export-dnone {
+    display: none;
+}
+
+.ithive-course-export-process {
+    align-content: center;
+}
+
+.ui-progressbar-column .ui-progressbar-text-before {
+    padding-bottom: 30px;
+    font-size: 36px;
+    font-weight: 300;
+    line-height: 120%;
+    color: var(--ithive-export-tcolor);
+}
+
+.ui-progressbar-column .ui-progressbar-track {
+    margin: 0 0 8px;
+}
+
+:where(.ithive-course-export-process) .ui-progressbar-track {
+    max-width: calc(100% - 68 * 2px);
+}
+
+.ui-progressbar-column .ui-progressbar-text-after {
+    font-size: 12px;
+    line-height: 135%;
+    color: #535c69;
+}
+
+:where(.ithive-course-export) ~ #ui-button-panel .ui-button-panel {
+    padding: 20px;
+    text-align: left;
+}

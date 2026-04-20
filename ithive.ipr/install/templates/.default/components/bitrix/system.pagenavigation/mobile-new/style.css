@@ -1,0 +1,21 @@
+.blog-page-navigation{
+    text-align:center;
+}
+.blog-vert-separator{
+    display:none;
+}
+.blog-page-current{
+    display:inline-block;
+    color:#fff;
+    background:#fab03d;
+    font-size:14px;
+    padding:5px;
+}
+.blog-page-navigation a{
+    display:inline-block;
+    color:#fff;
+    background:#F1980C;
+    font-size:14px;
+    padding:5px;
+    text-decoration:none;
+}

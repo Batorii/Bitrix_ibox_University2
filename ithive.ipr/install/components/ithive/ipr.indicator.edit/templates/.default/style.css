@@ -1,0 +1,134 @@
+#ithive__ipr__competence_list__ .label-title,
+#ithive__ipr__competence_list__ #ipr_tip {
+    display: none;
+}
+.ipr-competency-table-title {
+    font-family: Segoe UI;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 20px;
+    letter-spacing: 0em;
+    text-align: left;
+    color: #a6aaaf;
+    margin-bottom: 3px;
+}
+.ipr_competence_list {
+    padding-left: 0!important;
+    height: unset!important;
+}
+.competence_wrapper {
+    margin-top: 0!important;
+}
+.field {
+    margin-bottom: 15px;
+}
+.ui-ctl-element {
+    resize: none;
+}
+.label-title {
+    font-family: Segoe UI;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 20px;
+    letter-spacing: 0em;
+    text-align: left;
+    color: #A5ADB3;
+}
+.ipr-actions-panel {
+    box-sizing: border-box;
+    position: fixed;
+    padding: 20px;
+    background-color: #fff;
+    width: 100%;
+    bottom: 0;
+    left: 0;
+}
+.ui-side-panel-content {
+    margin-bottom: 79px;
+}
+.ui-ctl-element.error {
+    border-color: red;
+}
+.ui-page-slider-workarea-content-padding {
+    padding: 15px 15px 0!important;
+}
+#ipr_indicator_edit .main-grid-head-title {
+    font-family: Segoe UI;
+    font-size: 12px;
+    font-weight: 600;
+    line-height: 16px;
+    letter-spacing: 0em;
+    text-align: left;
+    color: #535C69;
+    overflow: unset;
+}
+.ui-settings-row {
+    position: relative;
+    padding-left: 22px;
+}
+.ui-settings-row input[type="checkbox"] {
+    position: absolute;
+    left: 0;
+}
+.ui-settings-row .ui-settings-label {
+    width: 348px;
+    display: inline-block;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+.ui-competency-row {
+    display: flex;
+}
+.ui-competency-name {
+    font-family: Segoe UI;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 20px;
+    letter-spacing: 0em;
+    text-align: left;
+    width: 146px;
+    display: inline-block;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+.ui-competency-name-container {
+    display: flex;
+    flex-direction: column;
+    margin-left: 4px;
+}
+.ui-competency-name-container span {
+    font-family: Segoe UI;
+    font-size: 12px;
+    font-weight: 400;
+    line-height: 16px;
+    letter-spacing: 0em;
+    text-align: left;
+    color: #828B95;
+}
+.ui-competency-row.editable {
+    position: revert;
+}
+.ui-competency-row .competence-icon-block {
+    width: 24px;
+    height: 24px;
+}
+.ui-competency-row.editable:before {
+    content: ' ';
+    position: absolute;
+    display: block;
+    background-image: url("data:image/svg+xml,%3Csvg width='11' height='12' viewBox='0 0 11 12' fill='none' xmlns='http://www.w3.org/2000/svg'%3E%3Cg clip-path='url(%23clip0_12391_3602)'%3E%3Cpath d='M5.50013 10.0335C7.72768 10.0335 9.53346 8.22768 9.53346 6.00013C9.53346 3.77258 7.72768 1.9668 5.50013 1.9668C3.27258 1.9668 1.4668 3.77258 1.4668 6.00013C1.4668 8.22768 3.27258 10.0335 5.50013 10.0335Z' fill='%23A7C31C'/%3E%3Cpath d='M5.50104 10.7677C8.1336 10.7677 10.2677 8.6336 10.2677 6.00104C10.2677 3.36848 8.1336 1.23438 5.50104 1.23438C2.86848 1.23438 0.734375 3.36848 0.734375 6.00104C0.734375 8.6336 2.86848 10.7677 5.50104 10.7677Z' stroke='white' stroke-width='1.46667'/%3E%3Cpath d='M7.5387 4.96535L7.20283 4.62802C7.1537 4.57962 7.09577 4.55469 7.0283 4.55469C6.96083 4.55469 6.90363 4.57962 6.85377 4.62802L4.87597 6.60802L4.0715 5.80209C4.0231 5.75295 3.96443 5.72875 3.8977 5.72875C3.83023 5.72875 3.77303 5.75295 3.72317 5.80209L3.38583 6.13942C3.33817 6.18782 3.3125 6.24575 3.3125 6.31322C3.3125 6.38069 3.33817 6.43789 3.38583 6.48775L4.70217 7.80189C4.75057 7.85175 4.8085 7.87522 4.87597 7.87522C4.94197 7.87522 5.00063 7.85175 5.04977 7.80189L7.5387 5.31369C7.58783 5.26455 7.61203 5.20662 7.61203 5.13915C7.61203 5.07169 7.58783 5.01522 7.5387 4.96535Z' fill='white'/%3E%3C/g%3E%3Cdefs%3E%3CclipPath id='clip0_12391_3602'%3E%3Crect width='11' height='11' fill='white' transform='translate(0 0.5)'/%3E%3C/clipPath%3E%3C/defs%3E%3C/svg%3E%0A");
+    width: 11px;
+    height: 11px;
+    left: 14px;
+    top: 20px;
+}
+tr td:nth-child(2) .main-grid-cell-inner {
+    height: 100%;
+    align-items: center;
+}
+tr td:nth-child(2) .main-grid-cell-inner .main-grid-cell-content {
+    margin-top: 0;
+    margin-bottom: 0;
+}

@@ -1,0 +1,28 @@
+.ui-toolbar-title-item {
+    color: #535C69 !important;
+}
+.ui-button-panel {
+    display:flex !important;
+}
+.ui-pinner {
+    box-shadow: unset !important;
+}
+#ui-button-panel-close
+{
+    border:0 !important;
+}
+.ui-icon-common-user
+{
+    width:28px;
+    height: 28px;
+}
+.ui-user-row
+{
+    display: flex;
+    align-content: center;
+    align-items: center;
+    flex-direction: row;
+    gap: 5px;
+    color: #2066B0;
+    cursor: pointer;
+}

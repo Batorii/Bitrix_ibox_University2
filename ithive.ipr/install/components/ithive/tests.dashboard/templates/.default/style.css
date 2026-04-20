@@ -1,0 +1,196 @@
+.status-text-WORK {
+    color: #3BC8F5;
+    white-space: nowrap;
+    font-family: 'Segoe UI'!important;
+    font-weight: 400!important;
+    font-size: 14px!important;
+    line-height: 19.6px!important;
+}
+
+.status-text-NEW {
+    color: #979797;
+}
+
+.status-text-SOGL {
+    color: #FEAB29;
+}
+
+.status-text-FINISHED {
+    color: #249E17;
+}
+
+.main-grid-panel-table {
+    border-collapse: unset !important;
+}
+
+.ui-progressbar-lg {
+    display: flex;
+    justify-content: center;
+    width: 100px;
+    position: relative;
+}
+
+.ipr_progress {
+    position: absolute;
+    top: -2px;
+}
+
+.ipr-graph .item-graf {
+    display: flex;
+    justify-content: space-between;
+}
+
+.days-wrapper {
+    display: flex;
+    margin-left: 4px;
+    min-width: 105px;
+    margin-bottom: 4px;
+}
+
+.ipr-graph .item-graf .month-title {
+    font-family: 'Open Sans';
+    font-style: normal;
+    font-weight: 700;
+    font-size: 10px;
+    line-height: 14px;
+
+    display: flex;
+    align-items: center;
+
+    color: #535C69;
+}
+
+.ipr-week {
+    width: 16px;
+    height: 16px;
+    position: relative;
+    margin-right: 1px;
+    border-bottom: 1px solid rgba(0, 0, 0, 0.2);
+}
+
+.week-shadow {
+    position: absolute;
+    width: 90%;
+    height: 2px;
+    background: #000000;
+    mix-blend-mode: normal;
+    opacity: 0.2;
+    bottom: 0px;
+}
+
+.week-center {
+    width: 1px;
+    height: 2px;
+    margin: auto;
+}
+
+.week-status-0 {
+    background: #DDDDDD;
+}
+
+.week-status-1 {
+    background: #FEAB29;
+}
+
+.week-status-2, .week-status-2 .act-list-marker {
+    background: #FBEE08;
+}
+
+.week-status-3, .week-status-3 .act-list-marker {
+    background: #CAFC08;;
+}
+
+.act-list-marker {
+    width: 15px;
+    height: 15px;
+    display: inline-block;
+    position: absolute;
+    top: 3px;
+}
+
+.act-list-title {
+    font-style: normal;
+    font-weight: bold;
+    font-size: 13px;
+    line-height: 24px;
+    padding: 0 10px 2px 10px;
+    border-bottom: 1px solid #E6E6E6;
+    margin-bottom: 10px;
+}
+
+.act-list-row {
+    font-style: normal;
+    font-weight: normal;
+    font-size: 14px;
+    line-height: 24px;
+    padding: 0 10px 8px 10px;
+    max-width: 400px;
+    position: relative;
+}
+
+.act-list-date {
+    color: #A1A1A1;
+    padding: 0 6px 0 24px;
+}
+
+.main-ui-filter-search {
+    border: 1px solid #E1E1E1 !important;
+}
+
+.grid-field-avatar {
+    max-width: 32px;
+    height: 32px;
+    width: 100%;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.course-selector {
+    color: #333;
+    font-family: Segoe UI;
+    font-size: 18px;
+    font-style: normal;
+    font-weight: 600;
+    line-height: 135%;
+    margin: 0;
+}
+.main-grid-head-title{
+    font-family: 'Segoe UI'!important;
+    font-weight: 600!important;
+    font-size: 12px!important;
+    line-height: 16.2px!important;
+}
+.grid-field-label{
+    font-family: 'Segoe UI'!important;
+    font-weight: 400!important;
+    font-size: 12px!important;
+    line-height: 16.2px!important;
+}
+.grid-field-label-bold{
+    font-family: 'Segoe UI'!important;
+    font-weight: 400!important;
+    font-size: 12px!important;
+    line-height: 16.2px!important;
+    color: #838383;
+}
+.position-text{
+    font-family: 'Segoe UI'!important;
+    font-weight: 400!important;
+    font-size: 14px!important;
+    line-height: 19.6px!important;
+}
+.main-grid-interface-settings-icon{
+    top: 57%!important;
+}
+.main-ui-square{
+    font: unset !important;
+    font-family: 'Segoe UI' !important;
+    font-size: 14px !important;
+    font-weight: 600 !important;
+}
+.main-ui-square-item{
+    color: #535C69 !important;
+    display: flex!important;
+    align-items: center!important;
+    height: 31px;
+}

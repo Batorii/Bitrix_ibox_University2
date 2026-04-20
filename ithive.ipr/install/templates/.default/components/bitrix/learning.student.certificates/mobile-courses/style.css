@@ -1,0 +1,88 @@
+/*Table*/
+table.learn-certificates-table
+{
+	width:100%;
+	background-color:#F9FAFB;
+	border-collapse:collapse;
+	font-size:100%;
+}
+
+/*Table head*/
+table.learn-certificates-table th
+{
+	text-align: left;
+	color:#25639A;
+}
+
+/* Table cells and heads*/
+table.learn-certificates-table th, table.learn-certificates-table td
+{
+	border:1px solid #ADC3D5;
+	padding: 3px 5px;
+	vertical-align:top;
+}
+
+/* Only table cells*/
+table.learn-certificates-table td
+{
+}
+.course-container{
+	background-color: #F7F7F7;
+	padding:25px;
+}
+.course-item{
+	color: #535c69;
+	border-width: 1px;
+	border-color: rgb(238, 242, 244);
+	background-color: rgb(255, 255, 255);
+	box-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.25);
+	margin-bottom: 24px;
+	overflow:hidden;
+}
+.course-item__pic img{
+
+	display:block;
+	max-width:100%;
+}
+.course-item__title{
+	color: #893C1B;
+	font-size:19px;
+	margin-bottom:24px;
+	text-decoration:none;
+}
+.course-item__time{
+	color: #C8C8C8;
+	margin-top:24px;
+	margin-bottom: 24px;
+	font-size: 16px;
+}
+.course-item__line-btn{
+	text-align: right;
+}
+.course-item__text{
+	font-size: 16px;
+}
+.course-item__btn{
+	display: inline-block;
+	font-size: 15px;
+	text-transform: uppercase;
+	color: #fff;
+	font-weight: bold;
+	border-radius: 3px;
+	background: #F1980C;
+	padding: 15px 30px;
+	width:100%;
+	text-align:center;
+	box-sizing: border-box;
+	text-decoration:none;
+	margin:24px 0;
+}
+
+.course-desc {
+	width: 100%;
+}
+div.text-wrap {
+	width: 100%;
+	padding:0 25px;
+	box-sizing: border-box;
+}

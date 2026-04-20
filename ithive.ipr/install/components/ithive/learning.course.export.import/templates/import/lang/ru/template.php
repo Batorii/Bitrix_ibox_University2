@@ -1,0 +1,30 @@
+<?php
+$MESS["ITHIVE_IMPORT_TITLE"] = "Импорт курса";
+$MESS["ITHIVE_IMPORT_ADD_FILE"] = "Выбрать файл";
+$MESS["ITHIVE_IMPORT_READ"] = "Выполняется чтение файла";
+$MESS["ITHIVE_IMPORT_BTN_CLOSE"] = "Отмена";
+$MESS["ITHIVE_IMPORT_BTN_SUB"] = "Импортировать";
+$MESS["ITHIVE_IMPORT_ERROR_TYPE"] = "<b>Внимание!</b> Выбранный файл не соответствует требуемому типу. Импорт поддерживает архивы типов *.tar.gz, *.zip, созданные инструментом экспорта этого же модуля.";
+$MESS["ITHIVE_IMPORT_ERROR_SITE24"] = "<b>Внимание!</b> Для импорта текущего курса необходим установленный модуль «Сайты 24». Без него продолжить операцию невозможно. Установите модуль и повторите операцию.";
+$MESS["ITHIVE_IMPORT_ERROR_REST"] = "<b>Внимание!</b> Для импорта текущего курса необходим установленный модуль «Rest». Без него продолжить операцию невозможно. Установите модуль и повторите операцию.";
+$MESS["ITHIVE_IMPORT_WARNING"] = "<b>Внимание!</b> Символьный код курса должен быть уникален среди всех курсов на данном портале. В случае совпадения кода с другим курсом, к текущему коду будут добавлены случайные символы при его сохранении.";
+$MESS["ITHIVE_IMPORT_NAME_COURSE"] = "Название курса";
+$MESS["ITHIVE_IMPORT_NAME_COURSE_PLACEHOLDER"] = "Введите название";
+$MESS["ITHIVE_IMPORT_CODE_COURSE"] = "Символьный код";
+$MESS["ITHIVE_IMPORT_CODE_COURSE_HINT"] = "Символьный код используется для построения адреса страницы урока/главы. Он должен быть уникальным среди всех других страниц курсов на текущем портале.";
+$MESS["ITHIVE_IMPORT_SITE24_COURSE"] = "Контент модуля &laquo;Сайты 24&raquo;";
+$MESS["ITHIVE_IMPORT_SITE24_YES_COURSE"] = "Обнаружен";
+$MESS["ITHIVE_IMPORT_SITE24_NO_COURSE"] = "Не обнаружен";
+$MESS["ITHIVE_IMPORT_CHAPTERS_COURSE"] = "Главы";
+$MESS["ITHIVE_IMPORT_LESSONS_COURSE"] = "Уроки";
+$MESS["ITHIVE_IMPORT_TESTS_COURSE"] = "Тесты";
+$MESS["ITHIVE_IMPORT_QUESTIONS_COURSE"] = "Вопросы";
+$MESS["ITHIVE_IMPORT_SCORM"] = "SCORM";
+$MESS["ITHIVE_IMPORT_SCORM_HINT"] = "Поддерживается версия курсов SCORM 2004 и можно загружать курсы в архивах с расширениями zip и gz. При загрузке курса в формате SCORM, прогресс, пройденный в таких курсах, не будет учитываться в статистике и анализе курсов.";
+$MESS["ITHIVE_IMPORT_PROCESS"] = "Выполняется экспорт";
+$MESS["ITHIVE_IMPORT_POPUP_TILE"] = "Подтвердите действие";
+$MESS["ITHIVE_IMPORT_POPUP_TEXT"] = "Закрытие страницы прервет текущий процесс импорта.";
+$MESS["ITHIVE_IMPORT_POPUP_BTN"] = "Продолжить импорт";
+$MESS["ITHIVE_IMPORT_POPUP_BTN_CLOSE"] = "Закрыть";
+$MESS["ITHIVE_IMPORT_PROCESS"] = "Выполняется импорт";
+?>

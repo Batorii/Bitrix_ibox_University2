@@ -1,0 +1,339 @@
+/* region Common */
+div#ithive__ipr_actions_grid__default {
+    font-family: 'Segoe UI', system-ui;
+    font-style: normal;
+    font-size: 14px;
+    line-height: 140%;
+}
+
+/* endregion */
+
+/* region switcher toolbar */
+div#ithive__ipr_actions_grid__default div.switcher_toolbar {
+    display: flex;
+    margin: 28px 0 28px 0;
+}
+
+div#ithive__ipr_actions_grid__default div.switcher_toolbar button {
+    border-radius: 100px;
+    border: 1px solid rgba(172, 177, 183, 1);
+    background-color: rgba(255, 255, 255, 1);
+    width: fit-content;
+    padding: 3px 15px 5px;
+    color: rgba(172, 177, 183, 1);
+    cursor: pointer;
+}
+
+div#ithive__ipr_actions_grid__default div.switcher_toolbar button.active {
+    border: 1px solid rgba(32, 102, 176, 1);
+    color: rgba(32, 102, 176, 1);
+}
+
+div#ithive__ipr_actions_grid__default div.switcher_toolbar button:not(:first-child) {
+    margin: 0 0 0 10px;
+}
+
+div#ithive__ipr_actions_grid__default div.separator {
+    width: 1px;
+    background-color: rgba(223, 224, 227, 1);
+    margin: 0 0 0 10px;
+}
+
+/* endregion */
+
+/* region Grid */
+div#ithive__ipr_actions_grid__default .card_container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+div#ithive__ipr_actions_grid__default .data {
+    display: flex;
+    justify-content: space-between;
+    min-height: 140px;
+}
+
+div#ithive__ipr_actions_grid__default .card {
+    border-bottom: 1px solid rgba(223, 224, 227, 1);
+    border-radius: 10px;
+    padding: 20px;
+    text-align: center;
+}
+
+div#ithive__ipr_actions_grid__default .card .info {
+    width: 65%;
+    text-align: left;
+}
+
+div#ithive__ipr_actions_grid__default .card .picture {
+    max-width: 100%;
+    height: auto;
+    position: relative;
+    left: 20px;
+    bottom: 20px;
+    background-size: contain;
+    padding: 20px;
+}
+
+div#ithive__ipr_actions_grid__default .card .picture .image {
+    top: 0;
+    right: 0;
+    background-position: center;
+    border-radius: 10px;
+    width: 170px;
+    height: 90px;
+    background-size: contain;
+    max-width: 100%;
+}
+
+div#ithive__ipr_actions_grid__default .card .label {
+    border: 1px solid rgba(223, 224, 227, 1);
+    border-radius: 0 10px 0 10px;
+    width: fit-content;
+    padding: 4px 15px 6px;
+    margin: 0 19px 0 0;
+    background-color: rgba(255, 255, 255, 1);
+    font-weight: 600;
+    font-size: 12px;
+    position: absolute;
+    right: 0;
+}
+
+div#ithive__ipr_actions_grid__default .card .info .title {
+    color: rgba(51, 51, 51, 1);
+    font-size: 16px;
+    margin: 0 0 10px 0;
+}
+
+div#ithive__ipr_actions_grid__default .card .info .description {
+    color: rgba(172, 177, 183, 1);
+    font-size: 12px;
+    font-weight: 400;
+    height: 40px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    width: 210px;
+}
+
+div#ithive__ipr_actions_grid__default .card .buttons {
+    display: flex;
+}
+
+div#ithive__ipr_actions_grid__default .card span:not(:first-child) button {
+    margin-left: 10px;
+}
+
+div#ithive__ipr_actions_grid__default .card > button {
+    padding: 10px 30px;
+    font-weight: 700;
+}
+
+div#ithive__ipr_actions_grid__default .card .deadline {
+    display: flex;
+    margin: 10px 0 0 20px;
+    font-size: 12px;
+}
+
+div#ithive__ipr_actions_grid__default .card .deadline .icon {
+    width: 16px;
+    height: 16px;
+    margin: 1px 8px 0 0;
+    background-image: url("data:image/svg+xml;charset=UTF-8,%3csvg width='16' height='16' viewBox='0 0 16 16' fill='none' xmlns='http://www.w3.org/2000/svg'%3e%3cg clip-path='url(%23clip0_6312_9599)'%3e%3cpath d='M11 6.5C11 6.36739 11.0527 6.24021 11.1464 6.14645C11.2402 6.05268 11.3674 6 11.5 6H12.5C12.6326 6 12.7598 6.05268 12.8536 6.14645C12.9473 6.24021 13 6.36739 13 6.5V7.5C13 7.63261 12.9473 7.75979 12.8536 7.85355C12.7598 7.94732 12.6326 8 12.5 8H11.5C11.3674 8 11.2402 7.94732 11.1464 7.85355C11.0527 7.75979 11 7.63261 11 7.5V6.5ZM8 6.5C8 6.36739 8.05268 6.24021 8.14645 6.14645C8.24021 6.05268 8.36739 6 8.5 6H9.5C9.63261 6 9.75979 6.05268 9.85355 6.14645C9.94732 6.24021 10 6.36739 10 6.5V7.5C10 7.63261 9.94732 7.75979 9.85355 7.85355C9.75979 7.94732 9.63261 8 9.5 8H8.5C8.36739 8 8.24021 7.94732 8.14645 7.85355C8.05268 7.75979 8 7.63261 8 7.5V6.5ZM3 9.5C3 9.36739 3.05268 9.24021 3.14645 9.14645C3.24021 9.05268 3.36739 9 3.5 9H4.5C4.63261 9 4.75979 9.05268 4.85355 9.14645C4.94732 9.24021 5 9.36739 5 9.5V10.5C5 10.6326 4.94732 10.7598 4.85355 10.8536C4.75979 10.9473 4.63261 11 4.5 11H3.5C3.36739 11 3.24021 10.9473 3.14645 10.8536C3.05268 10.7598 3 10.6326 3 10.5V9.5ZM6 9.5C6 9.36739 6.05268 9.24021 6.14645 9.14645C6.24021 9.05268 6.36739 9 6.5 9H7.5C7.63261 9 7.75979 9.05268 7.85355 9.14645C7.94732 9.24021 8 9.36739 8 9.5V10.5C8 10.6326 7.94732 10.7598 7.85355 10.8536C7.75979 10.9473 7.63261 11 7.5 11H6.5C6.36739 11 6.24021 10.9473 6.14645 10.8536C6.05268 10.7598 6 10.6326 6 10.5V9.5Z' fill='%23ACB1B7'/%3e%3cpath d='M3.5 0C3.63261 0 3.75979 0.0526784 3.85355 0.146447C3.94732 0.240215 4 0.367392 4 0.5V1H12V0.5C12 0.367392 12.0527 0.240215 12.1464 0.146447C12.2402 0.0526784 12.3674 0 12.5 0C12.6326 0 12.7598 0.0526784 12.8536 0.146447C12.9473 0.240215 13 0.367392 13 0.5V1H14C14.5304 1 15.0391 1.21071 15.4142 1.58579C15.7893 1.96086 16 2.46957 16 3V14C16 14.5304 15.7893 15.0391 15.4142 15.4142C15.0391 15.7893 14.5304 16 14 16H2C1.46957 16 0.960859 15.7893 0.585786 15.4142C0.210714 15.0391 0 14.5304 0 14V3C0 2.46957 0.210714 1.96086 0.585786 1.58579C0.960859 1.21071 1.46957 1 2 1H3V0.5C3 0.367392 3.05268 0.240215 3.14645 0.146447C3.24021 0.0526784 3.36739 0 3.5 0V0ZM1 4V14C1 14.2652 1.10536 14.5196 1.29289 14.7071C1.48043 14.8946 1.73478 15 2 15H14C14.2652 15 14.5196 14.8946 14.7071 14.7071C14.8946 14.5196 15 14.2652 15 14V4H1Z' fill='%23ACB1B7'/%3e%3c/g%3e%3cdefs%3e%3cclipPath id='clip0_6312_9599'%3e%3crect width='16' height='16' fill='white'/%3e%3c/clipPath%3e%3c/defs%3e%3c/svg%3e");
+}
+
+div#ithive__ipr_actions_grid__default .card .deadline .to {
+    margin: 0 8px 0 0;
+    color: rgba(172, 177, 183, 1);
+}
+
+div#ithive__ipr_actions_grid__default .card .deadline .date {
+    font-weight: 600;
+    color: rgba(51, 51, 51, 1);
+}
+
+div#ithive__ipr_actions_grid__default .card.hidden {
+    display: none;
+}
+
+.card.warning {
+    background: rgba(255, 0, 0, 0.06);
+}
+.card.warning > .buttons > .ui-btn-primary {
+    border-color: #FF3434;
+    background-color: #FF3434;
+    color: #FFFFFF;
+}
+.card.warning > .buttons > .ui-btn-primary:hover,
+.card.warning > .buttons > .ui-btn-primary:active {
+    background-color: #FF6969;
+    color: #FFFFFF;
+}
+div#ithive__ipr_actions_grid__default .card.warning .deadline .icon {
+   background-image: url("data:image/svg+xml;charset=UTF-8,%3csvg width='16' height='16' viewBox='0 0 16 16' fill='none' xmlns='http://www.w3.org/2000/svg'%3e%3cg clip-path='url(%23clip0_4075_8017)'%3e%3cpath d='M11 6.5C11 6.36739 11.0527 6.24021 11.1464 6.14645C11.2402 6.05268 11.3674 6 11.5 6H12.5C12.6326 6 12.7598 6.05268 12.8536 6.14645C12.9473 6.24021 13 6.36739 13 6.5V7.5C13 7.63261 12.9473 7.75979 12.8536 7.85355C12.7598 7.94732 12.6326 8 12.5 8H11.5C11.3674 8 11.2402 7.94732 11.1464 7.85355C11.0527 7.75979 11 7.63261 11 7.5V6.5ZM8 6.5C8 6.36739 8.05268 6.24021 8.14645 6.14645C8.24021 6.05268 8.36739 6 8.5 6H9.5C9.63261 6 9.75979 6.05268 9.85355 6.14645C9.94732 6.24021 10 6.36739 10 6.5V7.5C10 7.63261 9.94732 7.75979 9.85355 7.85355C9.75979 7.94732 9.63261 8 9.5 8H8.5C8.36739 8 8.24021 7.94732 8.14645 7.85355C8.05268 7.75979 8 7.63261 8 7.5V6.5ZM3 9.5C3 9.36739 3.05268 9.24021 3.14645 9.14645C3.24021 9.05268 3.36739 9 3.5 9H4.5C4.63261 9 4.75979 9.05268 4.85355 9.14645C4.94732 9.24021 5 9.36739 5 9.5V10.5C5 10.6326 4.94732 10.7598 4.85355 10.8536C4.75979 10.9473 4.63261 11 4.5 11H3.5C3.36739 11 3.24021 10.9473 3.14645 10.8536C3.05268 10.7598 3 10.6326 3 10.5V9.5ZM6 9.5C6 9.36739 6.05268 9.24021 6.14645 9.14645C6.24021 9.05268 6.36739 9 6.5 9H7.5C7.63261 9 7.75979 9.05268 7.85355 9.14645C7.94732 9.24021 8 9.36739 8 9.5V10.5C8 10.6326 7.94732 10.7598 7.85355 10.8536C7.75979 10.9473 7.63261 11 7.5 11H6.5C6.36739 11 6.24021 10.9473 6.14645 10.8536C6.05268 10.7598 6 10.6326 6 10.5V9.5Z' fill='%23FF3434'/%3e%3cpath d='M3.5 0C3.63261 0 3.75979 0.0526784 3.85355 0.146447C3.94732 0.240215 4 0.367392 4 0.5V1H12V0.5C12 0.367392 12.0527 0.240215 12.1464 0.146447C12.2402 0.0526784 12.3674 0 12.5 0C12.6326 0 12.7598 0.0526784 12.8536 0.146447C12.9473 0.240215 13 0.367392 13 0.5V1H14C14.5304 1 15.0391 1.21071 15.4142 1.58579C15.7893 1.96086 16 2.46957 16 3V14C16 14.5304 15.7893 15.0391 15.4142 15.4142C15.0391 15.7893 14.5304 16 14 16H2C1.46957 16 0.960859 15.7893 0.585786 15.4142C0.210714 15.0391 0 14.5304 0 14V3C0 2.46957 0.210714 1.96086 0.585786 1.58579C0.960859 1.21071 1.46957 1 2 1H3V0.5C3 0.367392 3.05268 0.240215 3.14645 0.146447C3.24021 0.0526784 3.36739 0 3.5 0V0ZM1 4V14C1 14.2652 1.10536 14.5196 1.29289 14.7071C1.48043 14.8946 1.73478 15 2 15H14C14.2652 15 14.5196 14.8946 14.7071 14.7071C14.8946 14.5196 15 14.2652 15 14V4H1Z' fill='%23FF3434'/%3e%3c/g%3e%3cdefs%3e%3cclipPath id='clip0_4075_8017'%3e%3crect width='16' height='16' fill='white'/%3e%3c/clipPath%3e%3c/defs%3e%3c/svg%3e ");
+}
+div#ithive__ipr_actions_grid__default .card.warning .deadline .to,
+div#ithive__ipr_actions_grid__default .card.warning .deadline .date {
+    color: red;
+}
+
+/* endregion */
+
+/* region Pagination */
+div#ithive__ipr_actions_grid__default .pagination {
+    margin: 20px 0 0 0;
+    display: flex;
+    justify-content: left;
+    align-items: center;
+    padding: 5px;
+    gap: 10px;
+    user-select: none;
+}
+
+div#ithive__ipr_actions_grid__default .navigation_items {
+    display: flex;
+    gap: 10px;
+}
+
+div#ithive__ipr_actions_grid__default .pagination__item {
+    cursor: pointer;
+    padding: 5px;
+    background-color: #F5F7F9;
+    border-radius: 50%;
+    width: 20px;
+    height: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-repeat: no-repeat;
+    background-position: center;
+    font-weight: 600;
+    font-size: 14px;
+    line-height: 19px;
+}
+
+div#ithive__ipr_actions_grid__default .pagination__item.active {
+    background-color: #5BCCEF;;
+    color: #FFFFFF;
+    border-color: #5BCCEF;;
+}
+div#ithive__ipr_actions_grid__default .pagination__item.back {
+    border: 1px solid #E3E3E3;
+    background-color: #FFFFFF;
+    background-image: url("data:image/svg+xml;charset=UTF-8,%3csvg width='16' height='16' viewBox='0 0 16 16' fill='none' xmlns='http://www.w3.org/2000/svg'%3e%3cpath d='M11.2 4.00002L7.20005 8.00002L11.2 12L10.4 13.6L4.80005 8.00002L10.4 2.40002L11.2 4.00002Z' fill='%23A5ADB3'/%3e%3c/svg%3e");
+}
+div#ithive__ipr_actions_grid__default .pagination__item.next {
+    border: 1px solid #E3E3E3;
+    background-color: #FFFFFF;
+    background-image: url("data:image/svg+xml;charset=UTF-8,%3csvg width='16' height='16' viewBox='0 0 16 16' fill='none' xmlns='http://www.w3.org/2000/svg'%3e%3cpath d='M4.79995 4.00002L8.79995 8.00002L4.79995 12L5.59995 13.6L11.2 8.00002L5.59995 2.40002L4.79995 4.00002Z' fill='%23A5ADB3'/%3e%3c/svg%3e");
+}
+/* endregion */
+
+/* region Popup - addToIprAction */
+#addToIprAction {
+    background-color: #EEF2F4;
+}
+.ipr_alert {
+    background-color: #FFFFFF;
+}
+.popup_title {
+    margin: 20px 0 0 20px;
+    font-family: 'Segoe UI', system-ui;
+    font-style: normal;
+    font-weight: 300;
+    font-size: 24px;
+    line-height: 32px;
+    color: #535C69;
+}
+/* endregion */
+
+/* region Mobile */
+div#ithive__ipr_actions_grid__default div.switcher_toolbar.mobile {
+    display: block;
+    margin: 0 0 20px 0;
+}
+div#ithive__ipr_actions_grid__default div.switcher_toolbar.mobile > .switcher_buttons.part_1 {
+    display: flex;
+    justify-content: space-between;
+}
+div#ithive__ipr_actions_grid__default div.switcher_toolbar.mobile > .switcher_buttons.part_2 {
+    display: flex;
+    flex-wrap: wrap;
+}
+div#ithive__ipr_actions_grid__default div.switcher_toolbar.mobile > .switcher_buttons > button {
+    font-size: 14px;
+    padding: 0 16px 0 16px;
+    height: 30px;
+    margin: 10px 4px 0 4px;
+    width: fit-content;
+}
+div#ithive__ipr_actions_grid__default div.switcher_toolbar.mobile > .separator {
+    height: 1px;
+    width: 100%;
+    background-color: rgba(223, 224, 227, 1);
+    margin: 10px 0 10px 0;
+}
+div#ithive__ipr_actions_grid__default .card_container.mobile {
+    display: block;
+}
+div#ithive__ipr_actions_grid__default .card.mobile {
+    border-bottom: 1px solid rgba(223, 224, 227, 1);
+    border-radius: 10px;
+    text-align: left;
+    margin: 20px 0 0 0;
+    padding: 10px 0 10px 0;
+}
+div#ithive__ipr_actions_grid__default .card .label.mobile {
+    border: 1px solid rgba(223, 224, 227, 1);
+    border-radius: 0 10px 0 10px;
+    width: fit-content;
+    padding: 4px 15px 6px;
+    margin: 0 0 0 0;
+    background-color: rgba(255, 255, 255, 1);
+    font-weight: 600;
+    font-size: 12px;
+    position: absolute;
+    right: 0;
+}
+div#ithive__ipr_actions_grid__default .card .picture.mobile {
+    max-width: 100%;
+    position: relative;
+    background-size: contain;
+    left: 0;
+    padding: 0;
+}
+div#ithive__ipr_actions_grid__default .card .picture .image.mobile {
+    background-position: center;
+    border-radius: 10px 10px 0 0;
+    height: 160px;
+    background-size: contain;
+    width: 100%;
+}
+div#ithive__ipr_actions_grid__default .data.mobile {
+    display: block;
+    justify-content: left;
+    min-height: fit-content;
+    padding: 0 10px 0 10px;
+}
+div#ithive__ipr_actions_grid__default .card .info.mobile {
+    width: 100%;
+    text-align: left;
+}
+div#ithive__ipr_actions_grid__default .card .deadline.mobile {
+    display: flex;
+    font-size: 12px;
+    margin: 10px 0 0 0;
+}
+div#ithive__ipr_actions_grid__default .card.mobile .buttons {
+    margin: 10px 0 0 0;
+}
+div#ithive__ipr_actions_grid__default .card.mobile button {
+    border-radius: 5px;
+}
+div#ithive__ipr_actions_grid__default .card .info .title.shift_top {
+    margin-top: 20px;
+}
+/* endregion */

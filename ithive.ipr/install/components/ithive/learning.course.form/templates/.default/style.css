@@ -1,0 +1,265 @@
+.learning-course-view-container {
+    padding: 21px;
+    font-style: normal;
+    font-weight: normal;
+    font-family: 'Segoe UI', sans-serif;
+    font-size: 14px;
+    line-height: 18px;
+    color: #333333;
+    background: #FFFFFF;
+    border-radius: 4px;
+    padding: 20px;
+    position: relative;
+    margin-bottom: 68px;
+}
+
+.learning-course-view-container .field {
+    margin-bottom: 15px;
+}
+
+.learning-course-view-container .label-title {
+    font-family: 'Segoe UI';
+    font-style: normal;
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 140%;
+    color: #A5ADB3;
+    display: flex;
+    align-items: center;
+    min-height: 26px;
+}
+
+.learning-course-view-container .view-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+}
+
+.learning-course-view-container .view-indicator-grid-row {
+    display: grid;
+    grid-template-columns: 1fr 60px 40px 20px;
+    gap: 20px;
+}
+
+.learning-course-view-container .view-indicator-grid-row-4 {
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.learning-course-view-container .view-indicator-grid-row-3 {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.learning-course-view-container .view-indicator-grid-row.view-indicator-grid-row-inputs {
+    margin-bottom: 5px;
+}
+
+.learning-course-view-container .field-ICON {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+}
+
+div[data-logic="option_content"] {
+    z-index: 100;
+    background-color: #FFF;
+    position: absolute;
+    max-height: 200px;
+    overflow-y: scroll;
+}
+
+.border_button {
+    border-bottom: 1px solid #E1E1E1;
+}
+
+.block_input_header {
+    display: flex;
+    gap: 20px;
+    margin-bottom: 10px;
+}
+
+.ipr_link__action {
+    font-family: 'Segoe UI';
+    font-style: normal;
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 140%;
+    color: #2067B0;
+    border-bottom: 1px dashed;
+    text-decoration: none !important;
+    cursor: pointer;
+}
+
+.ipr_link__action_clean {
+    font-family: 'Segoe UI';
+    font-style: normal;
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 140%;
+    color: #A5ADB3;
+    cursor: pointer;
+
+}
+
+.ipe__option {
+    padding: 10px 10px 10px 12px;
+    border-left: 1px solid #E1E1E1;
+    border-right: 1px solid #E1E1E1;
+    border-top: 1px solid #E1E1E1;
+    background-color: #F6F7F7;
+    z-index: 1000;
+    cursor: pointer;
+    position: relative;
+}
+
+.block_input {
+    margin-bottom: 20px;
+}
+.learning-course-view-container .ui-ctl-element{
+    border-radius: 4px;
+    linear-gradient(0deg, #FFFFFF, #FFFFFF);
+    border: 1px solid rgba(229, 229, 229, 1);
+}
+.learning-course-view-container .ui-ctl-element.error {
+    border: 1px solid #ff0000;
+}
+
+.ipr-footer-fixed {
+    box-shadow: 0 -2px 4px 0 #c6c9cb;
+    overflow: hidden;
+    position: fixed;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    z-index: 999;
+    padding: 15px;
+    background: #fff;
+    text-align: left;
+    margin: 15px 0 0;
+}
+
+.learning-course-view-container .block_input h3{
+    display: none;
+}
+.learning-course-view-container .block_input strong{
+    padding: 15px 15px 15px 57px;
+    width: 100%;
+    background: #FFFFFF;
+    border: 2px solid #FFA900;
+    border-radius: 10px;
+    box-sizing: border-box;
+    position: relative;
+    min-height: 57px;
+    display: block;
+    font-family: Segoe UI;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 20px;
+    letter-spacing: 0em;
+    text-align: left;
+}
+.learning-course-view-container .block_input strong::before{
+    content: '';
+    position: absolute;
+    top: 17px;
+    left: 17px;
+    width: 23px;
+    height: 23px;
+    background-image: url("data:image/svg+xml,%3Csvg width='23' height='23' viewBox='0 0 23 23' fill='none' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M11.5 2.5C13.8869 2.5 16.1761 3.44821 17.864 5.13604C19.5518 6.82387 20.5 9.11305 20.5 11.5C20.5 13.8869 19.5518 16.1761 17.864 17.864C16.1761 19.5518 13.8869 20.5 11.5 20.5C9.11305 20.5 6.82387 19.5518 5.13604 17.864C3.44821 16.1761 2.5 13.8869 2.5 11.5C2.5 9.11305 3.44821 6.82387 5.13604 5.13604C6.82387 3.44821 9.11305 2.5 11.5 2.5ZM11.5 0.25C5.28663 0.25 0.25 5.28662 0.25 11.5C0.25 17.7134 5.28663 22.75 11.5 22.75C17.7134 22.75 22.75 17.7134 22.75 11.5C22.75 5.28662 17.7134 0.25 11.5 0.25ZM10.375 7H12.625V4.75H10.375V7ZM10.375 18.25H12.625V9.25H10.375V18.25Z' fill='%23FFA900'/%3E%3C/svg%3E%0A");
+}
+#LESSON_RIGHTS_table{
+    padding: 0;
+    margin: 0;
+    color: #333333;
+    border-collapse: collapse;
+    border-spacing: 10px;
+}
+#LESSON_RIGHTS_table tr > td{
+    text-align: left;
+    padding: 5px 0;
+}
+#LESSON_RIGHTS_table > tbody > tr > td{
+
+}
+#LESSON_RIGHTS_table a{
+    border-bottom: 1px dashed rgba(31, 103, 176, .5);
+    line-height: 18px;
+}
+#LESSON_RIGHTS_table div{
+    width: auto!important;
+    min-width: inherit!important;
+}
+#LESSON_RIGHTS_table select{
+    border-radius: 4px;
+    border: 1px solid rgba(229, 229, 229, 1);
+    padding: 0 11px;
+    box-sizing: border-box;
+    margin: 0;
+
+    height: 39px;
+    vertical-align: middle;
+    text-align: left;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    transition: border .3s ease, background-color .3s ease, color .3s ease, padding .3s ease;
+    flex: 1;
+    position: relative;
+    outline: none;
+}
+#LESSON_RIGHTS_table select::before{
+    content: "";
+    position: absolute;
+    top: 1px;
+    z-index: 10;
+    display: block;
+    border: none;
+    background-color: transparent;
+    width: 39px;
+    height: calc(39px - 2px);
+    right: -2px;
+    transition: 250ms linear opacity;
+    background-size: 26px auto;
+    pointer-events: none;
+    font-style: normal;
+    font-weight: normal;
+    font-family: 'Open Sans';
+    font-size: 13px;
+    line-height: 18px;
+    color: #525C69;
+    background-image: url("data:image/svg+xml,%3Csvg width='26' height='26' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='%23828B95'%3E%3Cpath d='M7.071 10.858l1.414-1.414 5.657 5.656-1.414 1.414z'/%3E%3Cpath d='M16.97 9.444l1.415 1.414-5.657 5.657-1.414-1.415z'/%3E%3C/g%3E%3C/svg%3E");
+}
+.learning-course-view-container .feed-add-post{
+    linear-gradient(0deg, #DFE0E3, #DFE0E3);
+    border: 1px solid rgba(223, 224, 227, 1);
+    border-radius: 10px;
+    padding: 10px;
+}
+.learning-course-view-container .ipr_alert {
+    display: flex;
+    padding: 15px;
+    border: 2px solid #FFB23E;
+    border-radius: 10px;
+    font-family: 'Open Sans', serif;
+    font-style: normal;
+    font-weight: 400;
+    font-size: 14px;
+    color: #333333 ;
+    margin-top: 20px;
+}
+.learning-course-view-container .ipr_alert_content {
+    display: grid;
+    margin: 0 0 0 15px;
+    font-weight: 400;
+}
+.learning-course-view-container .ipr_alert_content_description,
+.learning-course-view-container .ipr_alert_icon{
+    display: flex;
+    align-items: center;
+}
+.ithive-reverse {
+    flex-direction: row-reverse;
+}

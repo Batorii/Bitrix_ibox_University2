@@ -1,0 +1,56 @@
+body * {
+    box-sizing: border-box;
+}
+body.ui-page-slider-wrapper {
+    height: 100vh!important;
+}
+.ui-page-slider-workarea {
+    background-color: #fff;
+    padding: 20px;
+    margin: 0 0 90px;
+    flex-grow: 1;
+}
+.workarea-row {
+    display: flex;
+    margin-bottom: 10px;
+}
+.workarea-row:last-of-type {
+    margin-bottom: 0;
+}
+.row-title {
+    min-width: 130px;
+    max-width: 130px;
+    margin-right: 10px;
+    margin-left: 5px;
+}
+.row-data {
+    flex-grow: 1;
+}
+.row-title,
+.row-data {
+    font-family: Segoe UI;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 20px;
+    letter-spacing: 0;
+    text-align: left;
+}
+.competency-row > .row-title {
+    margin-top: 4px;
+    margin-bottom: 4px;
+}
+.ui-bottom-panel {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    background-color: #fff;
+    padding: 21px 20px;
+    box-shadow: 0 -3px 16px #cdcdcd;
+}
+/*#menu-popup-book_toolbar */.menu-popup {
+    padding: 0!important;
+}
+/*#menu-popup-book_toolbar*/.popup-window {
+    border-radius: 0!important;
+}

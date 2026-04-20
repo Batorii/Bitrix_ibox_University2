@@ -1,0 +1,35 @@
+.grid-select-item-description {
+    font-family: 'Open Sans';
+    font-style: normal;
+    font-weight: 600;
+    font-size: 12px;
+    line-height: 22px;
+    color: #6D7683;
+    margin: 10px;
+}
+
+.main-grid-empty-image.book-date-not-found {
+    width: 101px;
+    height: 99px;
+    background-image: url("data:image/svg+xml,%3Csvg width='101' height='99' viewBox='0 0 101 99' fill='none' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath fill-rule='evenodd' clip-rule='evenodd' d='M50.5 0C77.839 0 100 22.161 100 49.499C100 76.837 77.839 99 50.5 99C23.161 99 1 76.837 1 49.499C1 22.16 23.161 0 50.5 0ZM50.5 2.999C24.818 2.999 3.999 23.815 3.999 49.499C3.999 75.179 24.819 95.999 50.5 95.999C76.184 95.999 97.001 75.179 97.001 49.499C97.001 23.815 76.184 2.999 50.5 2.999V2.999Z' fill='%23FF3434'/%3E%3Cpath fill-rule='evenodd' clip-rule='evenodd' d='M33.5919 29.9081L31.4706 32.0294L48.4411 49L31.4706 65.9706L33.5919 68.0919L50.5624 51.1213L67.533 68.0919L69.6543 65.9706L52.6838 49L69.6543 32.0294L67.533 29.9081L50.5624 46.8787L33.5919 29.9081Z' fill='%23FF3434'/%3E%3C/svg%3E%0A");
+}
+
+.ipr-footer-fixed {
+    box-shadow: 0px 1px 14px rgba(0, 0, 0, 0.09);
+    overflow: hidden;
+    position: fixed;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    z-index: 99;
+    padding: 15px;
+    background: #fff;
+    text-align: left;
+    margin: 15px 0 0;
+}
+
+.main-grid-row .main-grid-cell-action .main-grid-cell-content {
+    top: -3px;
+    margin-right: 0;
+    margin-left: 0;
+}
